@@ -1,0 +1,5001 @@
+payment_id,order_id,payment_method,payment_status
+1,1,Cartão de Crédito,Aprovado
+2,2,Boleto,Aprovado
+3,3,Boleto,Aprovado
+4,4,Cartão de Crédito,Recusado
+5,5,Boleto,Aprovado
+6,6,PIX,Recusado
+7,7,PayPal,Aprovado
+8,8,Boleto,Recusado
+9,9,Cartão de Crédito,Aprovado
+10,10,PIX,Recusado
+11,11,PIX,Aprovado
+12,12,Cartão de Crédito,Recusado
+13,13,Boleto,Recusado
+14,14,PayPal,Recusado
+15,15,PayPal,Recusado
+16,16,PIX,Aprovado
+17,17,Cartão de Crédito,Recusado
+18,18,Boleto,Aprovado
+19,19,Cartão de Crédito,Recusado
+20,20,PayPal,Recusado
+21,21,PayPal,Recusado
+22,22,Cartão de Crédito,Recusado
+23,23,Boleto,Aprovado
+24,24,Cartão de Crédito,Aprovado
+25,25,PayPal,Recusado
+26,26,Cartão de Crédito,Aprovado
+27,27,PayPal,Aprovado
+28,28,Boleto,Aprovado
+29,29,Boleto,Recusado
+30,30,Boleto,Recusado
+31,31,Cartão de Crédito,Recusado
+32,32,Cartão de Crédito,Aprovado
+33,33,PayPal,Recusado
+34,34,Boleto,Recusado
+35,35,PIX,Aprovado
+36,36,PIX,Aprovado
+37,37,Cartão de Crédito,Recusado
+38,38,PIX,Recusado
+39,39,PayPal,Aprovado
+40,40,PIX,Aprovado
+41,41,Cartão de Crédito,Aprovado
+42,42,PayPal,Recusado
+43,43,Cartão de Crédito,Aprovado
+44,44,PayPal,Aprovado
+45,45,Cartão de Crédito,Recusado
+46,46,PIX,Aprovado
+47,47,Cartão de Crédito,Recusado
+48,48,PIX,Aprovado
+49,49,Cartão de Crédito,Aprovado
+50,50,PIX,Recusado
+51,51,Boleto,Aprovado
+52,52,Cartão de Crédito,Aprovado
+53,53,PayPal,Recusado
+54,54,Cartão de Crédito,Recusado
+55,55,PIX,Aprovado
+56,56,Boleto,Recusado
+57,57,PayPal,Aprovado
+58,58,PayPal,Recusado
+59,59,Boleto,Recusado
+60,60,Boleto,Recusado
+61,61,PIX,Aprovado
+62,62,PIX,Recusado
+63,63,Boleto,Recusado
+64,64,PayPal,Aprovado
+65,65,PIX,Aprovado
+66,66,Boleto,Aprovado
+67,67,PayPal,Recusado
+68,68,PIX,Aprovado
+69,69,PayPal,Recusado
+70,70,Cartão de Crédito,Recusado
+71,71,Cartão de Crédito,Recusado
+72,72,Cartão de Crédito,Recusado
+73,73,Cartão de Crédito,Aprovado
+74,74,Boleto,Recusado
+75,75,PayPal,Aprovado
+76,76,Boleto,Recusado
+77,77,PayPal,Aprovado
+78,78,PIX,Recusado
+79,79,Cartão de Crédito,Aprovado
+80,80,PayPal,Aprovado
+81,81,Boleto,Recusado
+82,82,PIX,Recusado
+83,83,Cartão de Crédito,Recusado
+84,84,Cartão de Crédito,Aprovado
+85,85,Cartão de Crédito,Recusado
+86,86,PayPal,Recusado
+87,87,PIX,Recusado
+88,88,Cartão de Crédito,Recusado
+89,89,Cartão de Crédito,Recusado
+90,90,PIX,Recusado
+91,91,PayPal,Aprovado
+92,92,Boleto,Recusado
+93,93,Boleto,Recusado
+94,94,PIX,Recusado
+95,95,PayPal,Recusado
+96,96,PIX,Recusado
+97,97,Cartão de Crédito,Recusado
+98,98,PIX,Recusado
+99,99,PIX,Recusado
+100,100,Cartão de Crédito,Aprovado
+101,101,PIX,Aprovado
+102,102,Cartão de Crédito,Recusado
+103,103,Cartão de Crédito,Aprovado
+104,104,Cartão de Crédito,Aprovado
+105,105,Cartão de Crédito,Aprovado
+106,106,PayPal,Aprovado
+107,107,PayPal,Aprovado
+108,108,PayPal,Recusado
+109,109,PIX,Recusado
+110,110,Cartão de Crédito,Recusado
+111,111,PayPal,Aprovado
+112,112,PayPal,Aprovado
+113,113,PayPal,Aprovado
+114,114,Boleto,Recusado
+115,115,Cartão de Crédito,Aprovado
+116,116,PIX,Recusado
+117,117,PIX,Aprovado
+118,118,Cartão de Crédito,Recusado
+119,119,Cartão de Crédito,Recusado
+120,120,Cartão de Crédito,Recusado
+121,121,PIX,Aprovado
+122,122,Boleto,Recusado
+123,123,Cartão de Crédito,Aprovado
+124,124,Cartão de Crédito,Recusado
+125,125,Cartão de Crédito,Recusado
+126,126,Cartão de Crédito,Aprovado
+127,127,Boleto,Aprovado
+128,128,Cartão de Crédito,Recusado
+129,129,PayPal,Recusado
+130,130,Boleto,Recusado
+131,131,PayPal,Aprovado
+132,132,Cartão de Crédito,Recusado
+133,133,Cartão de Crédito,Aprovado
+134,134,Boleto,Recusado
+135,135,Boleto,Recusado
+136,136,Cartão de Crédito,Recusado
+137,137,PIX,Recusado
+138,138,Cartão de Crédito,Recusado
+139,139,Boleto,Recusado
+140,140,PayPal,Aprovado
+141,141,PayPal,Recusado
+142,142,Cartão de Crédito,Aprovado
+143,143,PIX,Recusado
+144,144,PIX,Aprovado
+145,145,Boleto,Aprovado
+146,146,PayPal,Aprovado
+147,147,Cartão de Crédito,Aprovado
+148,148,Boleto,Aprovado
+149,149,Boleto,Recusado
+150,150,PayPal,Aprovado
+151,151,Boleto,Aprovado
+152,152,PayPal,Aprovado
+153,153,Boleto,Recusado
+154,154,Cartão de Crédito,Aprovado
+155,155,Cartão de Crédito,Recusado
+156,156,Cartão de Crédito,Recusado
+157,157,Boleto,Aprovado
+158,158,Boleto,Aprovado
+159,159,Cartão de Crédito,Aprovado
+160,160,Cartão de Crédito,Recusado
+161,161,PIX,Recusado
+162,162,Cartão de Crédito,Recusado
+163,163,Boleto,Recusado
+164,164,Boleto,Recusado
+165,165,Cartão de Crédito,Recusado
+166,166,PIX,Recusado
+167,167,PayPal,Aprovado
+168,168,PayPal,Aprovado
+169,169,PayPal,Aprovado
+170,170,Cartão de Crédito,Recusado
+171,171,PayPal,Aprovado
+172,172,Cartão de Crédito,Recusado
+173,173,Boleto,Aprovado
+174,174,Boleto,Aprovado
+175,175,PIX,Recusado
+176,176,PIX,Aprovado
+177,177,PIX,Recusado
+178,178,Boleto,Aprovado
+179,179,Boleto,Aprovado
+180,180,PIX,Aprovado
+181,181,Cartão de Crédito,Aprovado
+182,182,Boleto,Aprovado
+183,183,PayPal,Recusado
+184,184,PayPal,Aprovado
+185,185,Boleto,Aprovado
+186,186,PayPal,Aprovado
+187,187,PayPal,Aprovado
+188,188,Cartão de Crédito,Aprovado
+189,189,Cartão de Crédito,Recusado
+190,190,Boleto,Recusado
+191,191,PIX,Aprovado
+192,192,PayPal,Aprovado
+193,193,Cartão de Crédito,Recusado
+194,194,Boleto,Recusado
+195,195,Cartão de Crédito,Recusado
+196,196,PIX,Recusado
+197,197,PIX,Aprovado
+198,198,Cartão de Crédito,Recusado
+199,199,Cartão de Crédito,Recusado
+200,200,Boleto,Aprovado
+201,201,PIX,Recusado
+202,202,PIX,Aprovado
+203,203,PayPal,Recusado
+204,204,PayPal,Aprovado
+205,205,Boleto,Recusado
+206,206,PayPal,Recusado
+207,207,PIX,Recusado
+208,208,Boleto,Recusado
+209,209,PayPal,Aprovado
+210,210,Cartão de Crédito,Recusado
+211,211,Boleto,Recusado
+212,212,PayPal,Aprovado
+213,213,Cartão de Crédito,Aprovado
+214,214,PIX,Aprovado
+215,215,PayPal,Aprovado
+216,216,PayPal,Aprovado
+217,217,PIX,Aprovado
+218,218,PIX,Aprovado
+219,219,PIX,Aprovado
+220,220,Cartão de Crédito,Aprovado
+221,221,Cartão de Crédito,Aprovado
+222,222,Boleto,Aprovado
+223,223,PIX,Aprovado
+224,224,Boleto,Recusado
+225,225,Cartão de Crédito,Aprovado
+226,226,PayPal,Recusado
+227,227,PIX,Recusado
+228,228,Cartão de Crédito,Recusado
+229,229,PayPal,Aprovado
+230,230,Boleto,Recusado
+231,231,Boleto,Aprovado
+232,232,Boleto,Recusado
+233,233,PayPal,Recusado
+234,234,Boleto,Aprovado
+235,235,PayPal,Recusado
+236,236,PIX,Recusado
+237,237,Cartão de Crédito,Recusado
+238,238,PayPal,Aprovado
+239,239,PIX,Aprovado
+240,240,Cartão de Crédito,Recusado
+241,241,PIX,Aprovado
+242,242,PayPal,Aprovado
+243,243,PIX,Aprovado
+244,244,Cartão de Crédito,Aprovado
+245,245,PIX,Recusado
+246,246,PIX,Aprovado
+247,247,PIX,Recusado
+248,248,Boleto,Aprovado
+249,249,Boleto,Aprovado
+250,250,PayPal,Aprovado
+251,251,Cartão de Crédito,Aprovado
+252,252,Cartão de Crédito,Recusado
+253,253,PIX,Recusado
+254,254,PayPal,Recusado
+255,255,Boleto,Aprovado
+256,256,PIX,Aprovado
+257,257,Boleto,Recusado
+258,258,PayPal,Recusado
+259,259,Boleto,Recusado
+260,260,Cartão de Crédito,Recusado
+261,261,Cartão de Crédito,Aprovado
+262,262,PayPal,Recusado
+263,263,PayPal,Recusado
+264,264,Boleto,Aprovado
+265,265,PIX,Aprovado
+266,266,PIX,Aprovado
+267,267,Boleto,Recusado
+268,268,Cartão de Crédito,Recusado
+269,269,PIX,Recusado
+270,270,Boleto,Recusado
+271,271,Boleto,Recusado
+272,272,Boleto,Recusado
+273,273,PIX,Recusado
+274,274,PIX,Recusado
+275,275,Boleto,Recusado
+276,276,Cartão de Crédito,Aprovado
+277,277,PIX,Recusado
+278,278,Cartão de Crédito,Recusado
+279,279,PIX,Recusado
+280,280,PayPal,Aprovado
+281,281,Cartão de Crédito,Recusado
+282,282,Boleto,Recusado
+283,283,PayPal,Aprovado
+284,284,Cartão de Crédito,Aprovado
+285,285,Cartão de Crédito,Aprovado
+286,286,PayPal,Recusado
+287,287,PayPal,Aprovado
+288,288,PayPal,Recusado
+289,289,Cartão de Crédito,Aprovado
+290,290,PIX,Aprovado
+291,291,PayPal,Recusado
+292,292,PIX,Aprovado
+293,293,PayPal,Aprovado
+294,294,Cartão de Crédito,Aprovado
+295,295,Boleto,Aprovado
+296,296,Cartão de Crédito,Recusado
+297,297,Boleto,Recusado
+298,298,PayPal,Aprovado
+299,299,Cartão de Crédito,Recusado
+300,300,PayPal,Recusado
+301,301,Boleto,Recusado
+302,302,PayPal,Aprovado
+303,303,Boleto,Recusado
+304,304,Boleto,Aprovado
+305,305,Cartão de Crédito,Recusado
+306,306,Boleto,Aprovado
+307,307,Boleto,Aprovado
+308,308,Boleto,Aprovado
+309,309,PayPal,Recusado
+310,310,Cartão de Crédito,Aprovado
+311,311,PIX,Aprovado
+312,312,Cartão de Crédito,Aprovado
+313,313,Boleto,Recusado
+314,314,Cartão de Crédito,Recusado
+315,315,Cartão de Crédito,Aprovado
+316,316,Boleto,Aprovado
+317,317,PIX,Aprovado
+318,318,PayPal,Aprovado
+319,319,PayPal,Aprovado
+320,320,Boleto,Aprovado
+321,321,PayPal,Aprovado
+322,322,PIX,Recusado
+323,323,Cartão de Crédito,Recusado
+324,324,Boleto,Recusado
+325,325,Boleto,Recusado
+326,326,Boleto,Recusado
+327,327,PIX,Recusado
+328,328,Boleto,Recusado
+329,329,Boleto,Recusado
+330,330,PIX,Recusado
+331,331,PayPal,Recusado
+332,332,Boleto,Aprovado
+333,333,PIX,Recusado
+334,334,PayPal,Aprovado
+335,335,Cartão de Crédito,Recusado
+336,336,PayPal,Aprovado
+337,337,Boleto,Recusado
+338,338,PayPal,Recusado
+339,339,Boleto,Aprovado
+340,340,PIX,Aprovado
+341,341,PIX,Recusado
+342,342,PIX,Aprovado
+343,343,Boleto,Recusado
+344,344,PayPal,Aprovado
+345,345,Cartão de Crédito,Recusado
+346,346,PayPal,Aprovado
+347,347,Boleto,Aprovado
+348,348,Boleto,Aprovado
+349,349,PayPal,Recusado
+350,350,Cartão de Crédito,Aprovado
+351,351,Boleto,Aprovado
+352,352,PayPal,Recusado
+353,353,PayPal,Aprovado
+354,354,PayPal,Aprovado
+355,355,PIX,Aprovado
+356,356,Cartão de Crédito,Recusado
+357,357,Cartão de Crédito,Recusado
+358,358,PayPal,Aprovado
+359,359,Cartão de Crédito,Recusado
+360,360,PIX,Recusado
+361,361,Cartão de Crédito,Recusado
+362,362,PIX,Recusado
+363,363,Boleto,Aprovado
+364,364,Cartão de Crédito,Aprovado
+365,365,PayPal,Recusado
+366,366,PayPal,Aprovado
+367,367,Boleto,Recusado
+368,368,PayPal,Recusado
+369,369,PIX,Recusado
+370,370,PayPal,Aprovado
+371,371,Boleto,Aprovado
+372,372,PayPal,Recusado
+373,373,Boleto,Recusado
+374,374,PayPal,Recusado
+375,375,Boleto,Recusado
+376,376,PIX,Aprovado
+377,377,PayPal,Aprovado
+378,378,Cartão de Crédito,Aprovado
+379,379,PayPal,Recusado
+380,380,Boleto,Aprovado
+381,381,Boleto,Aprovado
+382,382,PIX,Recusado
+383,383,Cartão de Crédito,Recusado
+384,384,Cartão de Crédito,Aprovado
+385,385,PIX,Recusado
+386,386,PIX,Recusado
+387,387,Boleto,Recusado
+388,388,Cartão de Crédito,Recusado
+389,389,PayPal,Aprovado
+390,390,PayPal,Recusado
+391,391,Cartão de Crédito,Recusado
+392,392,PIX,Aprovado
+393,393,PIX,Recusado
+394,394,PayPal,Recusado
+395,395,PayPal,Aprovado
+396,396,Boleto,Recusado
+397,397,PIX,Recusado
+398,398,PIX,Aprovado
+399,399,PayPal,Aprovado
+400,400,PIX,Recusado
+401,401,PIX,Aprovado
+402,402,PIX,Aprovado
+403,403,Boleto,Recusado
+404,404,Cartão de Crédito,Recusado
+405,405,PayPal,Recusado
+406,406,PIX,Recusado
+407,407,PayPal,Aprovado
+408,408,PayPal,Aprovado
+409,409,PayPal,Recusado
+410,410,PayPal,Aprovado
+411,411,PIX,Aprovado
+412,412,PIX,Recusado
+413,413,PayPal,Aprovado
+414,414,PayPal,Aprovado
+415,415,PayPal,Recusado
+416,416,PIX,Recusado
+417,417,PayPal,Aprovado
+418,418,PayPal,Aprovado
+419,419,Boleto,Aprovado
+420,420,PayPal,Aprovado
+421,421,Cartão de Crédito,Aprovado
+422,422,Boleto,Recusado
+423,423,PIX,Aprovado
+424,424,PayPal,Aprovado
+425,425,PayPal,Aprovado
+426,426,Cartão de Crédito,Recusado
+427,427,Cartão de Crédito,Aprovado
+428,428,Boleto,Recusado
+429,429,PIX,Recusado
+430,430,Boleto,Recusado
+431,431,Boleto,Aprovado
+432,432,PIX,Aprovado
+433,433,PayPal,Aprovado
+434,434,Boleto,Aprovado
+435,435,Boleto,Recusado
+436,436,Cartão de Crédito,Aprovado
+437,437,PIX,Recusado
+438,438,Boleto,Recusado
+439,439,Cartão de Crédito,Recusado
+440,440,PIX,Aprovado
+441,441,Boleto,Aprovado
+442,442,Boleto,Aprovado
+443,443,PIX,Recusado
+444,444,Boleto,Aprovado
+445,445,Cartão de Crédito,Recusado
+446,446,Cartão de Crédito,Aprovado
+447,447,Cartão de Crédito,Aprovado
+448,448,Boleto,Aprovado
+449,449,PIX,Recusado
+450,450,PIX,Recusado
+451,451,Cartão de Crédito,Recusado
+452,452,PIX,Aprovado
+453,453,Boleto,Aprovado
+454,454,PIX,Recusado
+455,455,Boleto,Aprovado
+456,456,PayPal,Recusado
+457,457,Cartão de Crédito,Recusado
+458,458,PIX,Aprovado
+459,459,PayPal,Aprovado
+460,460,Boleto,Recusado
+461,461,PayPal,Recusado
+462,462,PayPal,Aprovado
+463,463,Cartão de Crédito,Aprovado
+464,464,Boleto,Recusado
+465,465,PIX,Aprovado
+466,466,Cartão de Crédito,Aprovado
+467,467,PIX,Recusado
+468,468,Cartão de Crédito,Recusado
+469,469,PayPal,Recusado
+470,470,Boleto,Recusado
+471,471,PayPal,Aprovado
+472,472,Cartão de Crédito,Aprovado
+473,473,PIX,Recusado
+474,474,PayPal,Aprovado
+475,475,Boleto,Recusado
+476,476,Cartão de Crédito,Aprovado
+477,477,PayPal,Recusado
+478,478,Cartão de Crédito,Aprovado
+479,479,Boleto,Recusado
+480,480,PIX,Recusado
+481,481,PayPal,Aprovado
+482,482,Cartão de Crédito,Recusado
+483,483,Boleto,Aprovado
+484,484,Cartão de Crédito,Recusado
+485,485,Cartão de Crédito,Recusado
+486,486,Cartão de Crédito,Recusado
+487,487,Cartão de Crédito,Aprovado
+488,488,Boleto,Recusado
+489,489,PayPal,Recusado
+490,490,Cartão de Crédito,Aprovado
+491,491,PIX,Aprovado
+492,492,PayPal,Aprovado
+493,493,Cartão de Crédito,Aprovado
+494,494,Boleto,Aprovado
+495,495,Cartão de Crédito,Recusado
+496,496,PIX,Recusado
+497,497,PIX,Recusado
+498,498,Cartão de Crédito,Aprovado
+499,499,PayPal,Recusado
+500,500,Boleto,Recusado
+501,501,Boleto,Recusado
+502,502,PIX,Recusado
+503,503,PIX,Aprovado
+504,504,PIX,Aprovado
+505,505,Boleto,Aprovado
+506,506,PayPal,Aprovado
+507,507,PIX,Recusado
+508,508,PIX,Aprovado
+509,509,PIX,Recusado
+510,510,PIX,Recusado
+511,511,Boleto,Aprovado
+512,512,Boleto,Recusado
+513,513,PayPal,Recusado
+514,514,Boleto,Recusado
+515,515,PIX,Aprovado
+516,516,Cartão de Crédito,Aprovado
+517,517,PayPal,Recusado
+518,518,PIX,Aprovado
+519,519,Boleto,Recusado
+520,520,Cartão de Crédito,Aprovado
+521,521,Boleto,Aprovado
+522,522,Cartão de Crédito,Aprovado
+523,523,PIX,Aprovado
+524,524,PayPal,Aprovado
+525,525,Cartão de Crédito,Aprovado
+526,526,PIX,Aprovado
+527,527,PayPal,Aprovado
+528,528,PayPal,Aprovado
+529,529,Boleto,Recusado
+530,530,PIX,Recusado
+531,531,Cartão de Crédito,Aprovado
+532,532,PayPal,Recusado
+533,533,PIX,Recusado
+534,534,PIX,Aprovado
+535,535,Boleto,Recusado
+536,536,Cartão de Crédito,Aprovado
+537,537,PIX,Aprovado
+538,538,Boleto,Aprovado
+539,539,PIX,Aprovado
+540,540,PayPal,Recusado
+541,541,Cartão de Crédito,Aprovado
+542,542,Boleto,Aprovado
+543,543,PIX,Recusado
+544,544,PIX,Aprovado
+545,545,PayPal,Recusado
+546,546,Boleto,Recusado
+547,547,Cartão de Crédito,Recusado
+548,548,Cartão de Crédito,Recusado
+549,549,Cartão de Crédito,Aprovado
+550,550,PIX,Aprovado
+551,551,Boleto,Aprovado
+552,552,PayPal,Aprovado
+553,553,PIX,Aprovado
+554,554,Cartão de Crédito,Aprovado
+555,555,PIX,Aprovado
+556,556,PayPal,Recusado
+557,557,Boleto,Aprovado
+558,558,Boleto,Aprovado
+559,559,Cartão de Crédito,Recusado
+560,560,Boleto,Aprovado
+561,561,Boleto,Recusado
+562,562,Boleto,Recusado
+563,563,Cartão de Crédito,Aprovado
+564,564,Boleto,Aprovado
+565,565,Boleto,Aprovado
+566,566,PIX,Aprovado
+567,567,Cartão de Crédito,Recusado
+568,568,PIX,Recusado
+569,569,Cartão de Crédito,Recusado
+570,570,PIX,Recusado
+571,571,Cartão de Crédito,Aprovado
+572,572,PIX,Recusado
+573,573,Boleto,Aprovado
+574,574,PIX,Aprovado
+575,575,PIX,Aprovado
+576,576,Cartão de Crédito,Recusado
+577,577,Boleto,Aprovado
+578,578,Cartão de Crédito,Recusado
+579,579,Cartão de Crédito,Aprovado
+580,580,PayPal,Recusado
+581,581,Cartão de Crédito,Recusado
+582,582,PayPal,Aprovado
+583,583,PayPal,Recusado
+584,584,PIX,Recusado
+585,585,Cartão de Crédito,Recusado
+586,586,Boleto,Aprovado
+587,587,PayPal,Recusado
+588,588,PayPal,Recusado
+589,589,Cartão de Crédito,Aprovado
+590,590,PayPal,Recusado
+591,591,PayPal,Recusado
+592,592,Cartão de Crédito,Aprovado
+593,593,Cartão de Crédito,Aprovado
+594,594,PayPal,Recusado
+595,595,PayPal,Aprovado
+596,596,PIX,Aprovado
+597,597,PIX,Recusado
+598,598,Boleto,Recusado
+599,599,PayPal,Aprovado
+600,600,Cartão de Crédito,Recusado
+601,601,Cartão de Crédito,Aprovado
+602,602,Cartão de Crédito,Recusado
+603,603,PIX,Recusado
+604,604,PayPal,Aprovado
+605,605,PayPal,Recusado
+606,606,Boleto,Aprovado
+607,607,PayPal,Recusado
+608,608,Boleto,Aprovado
+609,609,Boleto,Recusado
+610,610,PayPal,Aprovado
+611,611,Cartão de Crédito,Aprovado
+612,612,Cartão de Crédito,Aprovado
+613,613,PayPal,Aprovado
+614,614,PIX,Recusado
+615,615,Boleto,Aprovado
+616,616,Cartão de Crédito,Recusado
+617,617,PayPal,Recusado
+618,618,Cartão de Crédito,Recusado
+619,619,Boleto,Recusado
+620,620,PayPal,Aprovado
+621,621,PayPal,Aprovado
+622,622,PayPal,Aprovado
+623,623,Boleto,Aprovado
+624,624,Cartão de Crédito,Aprovado
+625,625,Cartão de Crédito,Aprovado
+626,626,Cartão de Crédito,Recusado
+627,627,PayPal,Recusado
+628,628,PIX,Aprovado
+629,629,Cartão de Crédito,Recusado
+630,630,PIX,Aprovado
+631,631,PayPal,Aprovado
+632,632,Cartão de Crédito,Aprovado
+633,633,Cartão de Crédito,Recusado
+634,634,PayPal,Aprovado
+635,635,PIX,Aprovado
+636,636,Boleto,Aprovado
+637,637,Boleto,Aprovado
+638,638,Cartão de Crédito,Aprovado
+639,639,Boleto,Aprovado
+640,640,Boleto,Recusado
+641,641,PIX,Recusado
+642,642,Boleto,Aprovado
+643,643,Cartão de Crédito,Recusado
+644,644,Cartão de Crédito,Aprovado
+645,645,Boleto,Recusado
+646,646,Cartão de Crédito,Recusado
+647,647,Boleto,Aprovado
+648,648,Cartão de Crédito,Recusado
+649,649,Cartão de Crédito,Recusado
+650,650,Cartão de Crédito,Recusado
+651,651,PayPal,Aprovado
+652,652,PayPal,Recusado
+653,653,PayPal,Aprovado
+654,654,PayPal,Recusado
+655,655,Cartão de Crédito,Recusado
+656,656,PayPal,Recusado
+657,657,PayPal,Recusado
+658,658,PIX,Recusado
+659,659,PayPal,Aprovado
+660,660,Cartão de Crédito,Recusado
+661,661,Boleto,Aprovado
+662,662,PayPal,Recusado
+663,663,PIX,Recusado
+664,664,Boleto,Aprovado
+665,665,PayPal,Aprovado
+666,666,PayPal,Recusado
+667,667,Boleto,Aprovado
+668,668,PayPal,Aprovado
+669,669,PIX,Aprovado
+670,670,PayPal,Recusado
+671,671,Cartão de Crédito,Recusado
+672,672,Cartão de Crédito,Aprovado
+673,673,Boleto,Recusado
+674,674,Cartão de Crédito,Recusado
+675,675,PayPal,Aprovado
+676,676,PayPal,Recusado
+677,677,Cartão de Crédito,Aprovado
+678,678,PayPal,Aprovado
+679,679,PIX,Recusado
+680,680,Cartão de Crédito,Recusado
+681,681,PayPal,Aprovado
+682,682,PayPal,Aprovado
+683,683,Boleto,Recusado
+684,684,PayPal,Recusado
+685,685,PayPal,Recusado
+686,686,PayPal,Recusado
+687,687,PIX,Recusado
+688,688,PIX,Aprovado
+689,689,PIX,Recusado
+690,690,PayPal,Aprovado
+691,691,PayPal,Recusado
+692,692,Cartão de Crédito,Aprovado
+693,693,PIX,Aprovado
+694,694,PayPal,Aprovado
+695,695,Cartão de Crédito,Recusado
+696,696,PIX,Recusado
+697,697,Boleto,Recusado
+698,698,Boleto,Aprovado
+699,699,Cartão de Crédito,Recusado
+700,700,Cartão de Crédito,Recusado
+701,701,Cartão de Crédito,Recusado
+702,702,PayPal,Aprovado
+703,703,Boleto,Recusado
+704,704,Cartão de Crédito,Recusado
+705,705,Cartão de Crédito,Aprovado
+706,706,Boleto,Aprovado
+707,707,PayPal,Aprovado
+708,708,PIX,Recusado
+709,709,PIX,Recusado
+710,710,Boleto,Aprovado
+711,711,Cartão de Crédito,Aprovado
+712,712,PayPal,Aprovado
+713,713,Boleto,Recusado
+714,714,Boleto,Aprovado
+715,715,PayPal,Aprovado
+716,716,PIX,Aprovado
+717,717,PIX,Aprovado
+718,718,Cartão de Crédito,Aprovado
+719,719,PayPal,Aprovado
+720,720,PIX,Recusado
+721,721,Cartão de Crédito,Recusado
+722,722,PIX,Aprovado
+723,723,Cartão de Crédito,Aprovado
+724,724,PIX,Recusado
+725,725,PIX,Recusado
+726,726,PIX,Recusado
+727,727,Cartão de Crédito,Recusado
+728,728,PIX,Aprovado
+729,729,PayPal,Recusado
+730,730,PayPal,Recusado
+731,731,PayPal,Aprovado
+732,732,Boleto,Recusado
+733,733,Cartão de Crédito,Recusado
+734,734,PIX,Aprovado
+735,735,Cartão de Crédito,Recusado
+736,736,PayPal,Recusado
+737,737,PIX,Recusado
+738,738,Cartão de Crédito,Aprovado
+739,739,Cartão de Crédito,Aprovado
+740,740,Cartão de Crédito,Aprovado
+741,741,PIX,Recusado
+742,742,PIX,Recusado
+743,743,PIX,Aprovado
+744,744,PayPal,Recusado
+745,745,Boleto,Aprovado
+746,746,PayPal,Recusado
+747,747,Boleto,Aprovado
+748,748,Cartão de Crédito,Recusado
+749,749,PayPal,Aprovado
+750,750,PayPal,Recusado
+751,751,Cartão de Crédito,Recusado
+752,752,Cartão de Crédito,Recusado
+753,753,Boleto,Recusado
+754,754,PIX,Recusado
+755,755,PayPal,Aprovado
+756,756,PIX,Aprovado
+757,757,PIX,Aprovado
+758,758,PayPal,Recusado
+759,759,Cartão de Crédito,Aprovado
+760,760,PayPal,Aprovado
+761,761,PayPal,Recusado
+762,762,Boleto,Aprovado
+763,763,Boleto,Aprovado
+764,764,PayPal,Aprovado
+765,765,Cartão de Crédito,Aprovado
+766,766,Boleto,Recusado
+767,767,PayPal,Recusado
+768,768,Cartão de Crédito,Recusado
+769,769,PayPal,Recusado
+770,770,Boleto,Aprovado
+771,771,Boleto,Recusado
+772,772,PIX,Aprovado
+773,773,Boleto,Recusado
+774,774,Cartão de Crédito,Recusado
+775,775,Boleto,Recusado
+776,776,Cartão de Crédito,Aprovado
+777,777,PIX,Aprovado
+778,778,Cartão de Crédito,Recusado
+779,779,Boleto,Recusado
+780,780,PayPal,Recusado
+781,781,PayPal,Recusado
+782,782,PayPal,Aprovado
+783,783,PIX,Aprovado
+784,784,Boleto,Recusado
+785,785,PayPal,Recusado
+786,786,PayPal,Aprovado
+787,787,Boleto,Recusado
+788,788,PIX,Recusado
+789,789,Boleto,Recusado
+790,790,PIX,Aprovado
+791,791,PayPal,Recusado
+792,792,Boleto,Aprovado
+793,793,Cartão de Crédito,Recusado
+794,794,PayPal,Recusado
+795,795,PIX,Recusado
+796,796,Cartão de Crédito,Aprovado
+797,797,Boleto,Recusado
+798,798,Boleto,Aprovado
+799,799,PIX,Recusado
+800,800,Cartão de Crédito,Aprovado
+801,801,PIX,Aprovado
+802,802,Boleto,Recusado
+803,803,PIX,Recusado
+804,804,PIX,Recusado
+805,805,PIX,Aprovado
+806,806,Boleto,Aprovado
+807,807,PayPal,Aprovado
+808,808,Cartão de Crédito,Recusado
+809,809,PayPal,Aprovado
+810,810,Cartão de Crédito,Aprovado
+811,811,Cartão de Crédito,Aprovado
+812,812,PIX,Aprovado
+813,813,PayPal,Aprovado
+814,814,PayPal,Recusado
+815,815,Cartão de Crédito,Recusado
+816,816,Boleto,Recusado
+817,817,PIX,Aprovado
+818,818,Boleto,Aprovado
+819,819,PIX,Recusado
+820,820,Cartão de Crédito,Recusado
+821,821,PIX,Recusado
+822,822,Boleto,Recusado
+823,823,Cartão de Crédito,Recusado
+824,824,PayPal,Recusado
+825,825,Cartão de Crédito,Aprovado
+826,826,PIX,Recusado
+827,827,Cartão de Crédito,Aprovado
+828,828,Boleto,Aprovado
+829,829,Cartão de Crédito,Recusado
+830,830,Cartão de Crédito,Recusado
+831,831,PayPal,Aprovado
+832,832,PayPal,Aprovado
+833,833,Boleto,Aprovado
+834,834,Boleto,Aprovado
+835,835,PayPal,Aprovado
+836,836,Boleto,Recusado
+837,837,PIX,Recusado
+838,838,PayPal,Aprovado
+839,839,Cartão de Crédito,Aprovado
+840,840,PayPal,Recusado
+841,841,PayPal,Recusado
+842,842,PayPal,Aprovado
+843,843,Boleto,Aprovado
+844,844,Cartão de Crédito,Aprovado
+845,845,Cartão de Crédito,Aprovado
+846,846,PIX,Recusado
+847,847,PIX,Recusado
+848,848,PIX,Aprovado
+849,849,Cartão de Crédito,Recusado
+850,850,Cartão de Crédito,Recusado
+851,851,PIX,Recusado
+852,852,Boleto,Aprovado
+853,853,Cartão de Crédito,Recusado
+854,854,Cartão de Crédito,Aprovado
+855,855,PayPal,Recusado
+856,856,Cartão de Crédito,Aprovado
+857,857,Cartão de Crédito,Aprovado
+858,858,Boleto,Recusado
+859,859,Boleto,Aprovado
+860,860,Cartão de Crédito,Aprovado
+861,861,Boleto,Aprovado
+862,862,PayPal,Recusado
+863,863,PIX,Aprovado
+864,864,PayPal,Aprovado
+865,865,Cartão de Crédito,Aprovado
+866,866,Cartão de Crédito,Aprovado
+867,867,Cartão de Crédito,Aprovado
+868,868,Boleto,Aprovado
+869,869,PayPal,Aprovado
+870,870,Cartão de Crédito,Recusado
+871,871,PayPal,Recusado
+872,872,Boleto,Aprovado
+873,873,PayPal,Aprovado
+874,874,PayPal,Aprovado
+875,875,Boleto,Aprovado
+876,876,PIX,Recusado
+877,877,PIX,Aprovado
+878,878,Boleto,Recusado
+879,879,Boleto,Aprovado
+880,880,PIX,Aprovado
+881,881,PayPal,Recusado
+882,882,PIX,Recusado
+883,883,PayPal,Recusado
+884,884,Cartão de Crédito,Aprovado
+885,885,Boleto,Aprovado
+886,886,Cartão de Crédito,Recusado
+887,887,Boleto,Recusado
+888,888,Boleto,Recusado
+889,889,PIX,Aprovado
+890,890,PIX,Recusado
+891,891,Boleto,Aprovado
+892,892,PayPal,Recusado
+893,893,PIX,Aprovado
+894,894,Cartão de Crédito,Aprovado
+895,895,Boleto,Recusado
+896,896,Boleto,Recusado
+897,897,Cartão de Crédito,Aprovado
+898,898,Boleto,Recusado
+899,899,PayPal,Recusado
+900,900,Boleto,Aprovado
+901,901,PIX,Aprovado
+902,902,PIX,Recusado
+903,903,PayPal,Recusado
+904,904,Cartão de Crédito,Aprovado
+905,905,Boleto,Recusado
+906,906,PayPal,Aprovado
+907,907,PIX,Recusado
+908,908,Cartão de Crédito,Recusado
+909,909,PayPal,Aprovado
+910,910,PIX,Aprovado
+911,911,PayPal,Recusado
+912,912,Cartão de Crédito,Recusado
+913,913,Boleto,Recusado
+914,914,Cartão de Crédito,Recusado
+915,915,PayPal,Aprovado
+916,916,Boleto,Aprovado
+917,917,PIX,Aprovado
+918,918,PIX,Recusado
+919,919,PIX,Aprovado
+920,920,PIX,Aprovado
+921,921,PIX,Recusado
+922,922,PayPal,Recusado
+923,923,Boleto,Recusado
+924,924,PayPal,Recusado
+925,925,Boleto,Aprovado
+926,926,Cartão de Crédito,Aprovado
+927,927,PayPal,Recusado
+928,928,PIX,Aprovado
+929,929,Boleto,Recusado
+930,930,PayPal,Recusado
+931,931,PIX,Aprovado
+932,932,PIX,Recusado
+933,933,Boleto,Recusado
+934,934,PayPal,Aprovado
+935,935,PayPal,Recusado
+936,936,PIX,Recusado
+937,937,PIX,Aprovado
+938,938,PayPal,Aprovado
+939,939,Boleto,Recusado
+940,940,PayPal,Aprovado
+941,941,PayPal,Recusado
+942,942,Boleto,Aprovado
+943,943,PIX,Recusado
+944,944,PayPal,Recusado
+945,945,PIX,Aprovado
+946,946,PayPal,Aprovado
+947,947,PayPal,Recusado
+948,948,Boleto,Recusado
+949,949,PayPal,Aprovado
+950,950,Cartão de Crédito,Aprovado
+951,951,PayPal,Aprovado
+952,952,Cartão de Crédito,Aprovado
+953,953,PayPal,Recusado
+954,954,PayPal,Aprovado
+955,955,PayPal,Aprovado
+956,956,PIX,Aprovado
+957,957,PIX,Recusado
+958,958,Cartão de Crédito,Recusado
+959,959,Cartão de Crédito,Aprovado
+960,960,Cartão de Crédito,Aprovado
+961,961,PayPal,Recusado
+962,962,Boleto,Recusado
+963,963,PayPal,Aprovado
+964,964,PayPal,Aprovado
+965,965,PIX,Aprovado
+966,966,Boleto,Aprovado
+967,967,PIX,Aprovado
+968,968,PayPal,Aprovado
+969,969,PIX,Recusado
+970,970,PayPal,Aprovado
+971,971,PIX,Recusado
+972,972,PIX,Recusado
+973,973,PayPal,Recusado
+974,974,Boleto,Aprovado
+975,975,PIX,Aprovado
+976,976,PIX,Aprovado
+977,977,Cartão de Crédito,Aprovado
+978,978,Boleto,Recusado
+979,979,PIX,Recusado
+980,980,Boleto,Aprovado
+981,981,Boleto,Aprovado
+982,982,PayPal,Recusado
+983,983,Cartão de Crédito,Recusado
+984,984,PayPal,Recusado
+985,985,PIX,Recusado
+986,986,Boleto,Aprovado
+987,987,PIX,Recusado
+988,988,Cartão de Crédito,Recusado
+989,989,PayPal,Aprovado
+990,990,PayPal,Aprovado
+991,991,PayPal,Aprovado
+992,992,PIX,Aprovado
+993,993,Boleto,Recusado
+994,994,Cartão de Crédito,Aprovado
+995,995,Cartão de Crédito,Aprovado
+996,996,Cartão de Crédito,Recusado
+997,997,Boleto,Recusado
+998,998,PayPal,Recusado
+999,999,PIX,Aprovado
+1000,1000,Boleto,Recusado
+1001,1001,Boleto,Aprovado
+1002,1002,Boleto,Recusado
+1003,1003,PayPal,Aprovado
+1004,1004,Boleto,Aprovado
+1005,1005,Cartão de Crédito,Recusado
+1006,1006,Cartão de Crédito,Recusado
+1007,1007,Cartão de Crédito,Recusado
+1008,1008,Cartão de Crédito,Recusado
+1009,1009,PIX,Aprovado
+1010,1010,PayPal,Aprovado
+1011,1011,Boleto,Recusado
+1012,1012,Cartão de Crédito,Recusado
+1013,1013,PIX,Aprovado
+1014,1014,PIX,Recusado
+1015,1015,Cartão de Crédito,Recusado
+1016,1016,Cartão de Crédito,Aprovado
+1017,1017,PIX,Recusado
+1018,1018,Cartão de Crédito,Recusado
+1019,1019,PIX,Aprovado
+1020,1020,Boleto,Aprovado
+1021,1021,Boleto,Recusado
+1022,1022,Cartão de Crédito,Aprovado
+1023,1023,Boleto,Aprovado
+1024,1024,Boleto,Aprovado
+1025,1025,Cartão de Crédito,Recusado
+1026,1026,Cartão de Crédito,Recusado
+1027,1027,Boleto,Aprovado
+1028,1028,PayPal,Recusado
+1029,1029,PayPal,Recusado
+1030,1030,Boleto,Recusado
+1031,1031,PayPal,Aprovado
+1032,1032,Cartão de Crédito,Aprovado
+1033,1033,PIX,Aprovado
+1034,1034,PayPal,Aprovado
+1035,1035,Cartão de Crédito,Aprovado
+1036,1036,PIX,Recusado
+1037,1037,Boleto,Recusado
+1038,1038,PIX,Aprovado
+1039,1039,PIX,Recusado
+1040,1040,Cartão de Crédito,Recusado
+1041,1041,Boleto,Recusado
+1042,1042,PayPal,Aprovado
+1043,1043,PIX,Aprovado
+1044,1044,PayPal,Recusado
+1045,1045,PIX,Aprovado
+1046,1046,PayPal,Aprovado
+1047,1047,Boleto,Recusado
+1048,1048,PayPal,Recusado
+1049,1049,PayPal,Aprovado
+1050,1050,PayPal,Aprovado
+1051,1051,PIX,Recusado
+1052,1052,Cartão de Crédito,Aprovado
+1053,1053,PIX,Recusado
+1054,1054,Cartão de Crédito,Recusado
+1055,1055,Boleto,Aprovado
+1056,1056,Boleto,Recusado
+1057,1057,PIX,Recusado
+1058,1058,PIX,Recusado
+1059,1059,Cartão de Crédito,Aprovado
+1060,1060,Boleto,Recusado
+1061,1061,PayPal,Recusado
+1062,1062,PIX,Recusado
+1063,1063,Boleto,Aprovado
+1064,1064,PayPal,Recusado
+1065,1065,PIX,Recusado
+1066,1066,PIX,Aprovado
+1067,1067,Cartão de Crédito,Recusado
+1068,1068,PIX,Recusado
+1069,1069,Boleto,Aprovado
+1070,1070,PIX,Recusado
+1071,1071,Cartão de Crédito,Aprovado
+1072,1072,Cartão de Crédito,Recusado
+1073,1073,Boleto,Recusado
+1074,1074,PIX,Aprovado
+1075,1075,PayPal,Recusado
+1076,1076,Cartão de Crédito,Aprovado
+1077,1077,Cartão de Crédito,Aprovado
+1078,1078,PIX,Recusado
+1079,1079,PayPal,Recusado
+1080,1080,Cartão de Crédito,Aprovado
+1081,1081,PIX,Recusado
+1082,1082,PayPal,Aprovado
+1083,1083,Boleto,Aprovado
+1084,1084,PIX,Recusado
+1085,1085,Boleto,Recusado
+1086,1086,Boleto,Recusado
+1087,1087,Boleto,Aprovado
+1088,1088,Boleto,Aprovado
+1089,1089,Cartão de Crédito,Recusado
+1090,1090,Cartão de Crédito,Recusado
+1091,1091,PIX,Aprovado
+1092,1092,PayPal,Recusado
+1093,1093,PIX,Recusado
+1094,1094,PayPal,Aprovado
+1095,1095,Cartão de Crédito,Recusado
+1096,1096,PayPal,Aprovado
+1097,1097,Boleto,Aprovado
+1098,1098,PIX,Recusado
+1099,1099,Cartão de Crédito,Aprovado
+1100,1100,PIX,Recusado
+1101,1101,Cartão de Crédito,Aprovado
+1102,1102,Boleto,Aprovado
+1103,1103,PIX,Recusado
+1104,1104,Cartão de Crédito,Aprovado
+1105,1105,PIX,Aprovado
+1106,1106,PIX,Recusado
+1107,1107,Boleto,Recusado
+1108,1108,PIX,Recusado
+1109,1109,Boleto,Aprovado
+1110,1110,PayPal,Recusado
+1111,1111,Cartão de Crédito,Aprovado
+1112,1112,PIX,Aprovado
+1113,1113,Boleto,Recusado
+1114,1114,PIX,Aprovado
+1115,1115,Cartão de Crédito,Aprovado
+1116,1116,PIX,Aprovado
+1117,1117,Boleto,Recusado
+1118,1118,Boleto,Aprovado
+1119,1119,PayPal,Recusado
+1120,1120,PayPal,Aprovado
+1121,1121,PIX,Recusado
+1122,1122,PIX,Recusado
+1123,1123,PIX,Aprovado
+1124,1124,PIX,Aprovado
+1125,1125,PayPal,Aprovado
+1126,1126,PIX,Recusado
+1127,1127,Cartão de Crédito,Aprovado
+1128,1128,Boleto,Recusado
+1129,1129,Cartão de Crédito,Recusado
+1130,1130,PayPal,Aprovado
+1131,1131,PayPal,Aprovado
+1132,1132,Boleto,Recusado
+1133,1133,PayPal,Recusado
+1134,1134,PIX,Recusado
+1135,1135,PIX,Recusado
+1136,1136,PIX,Aprovado
+1137,1137,Boleto,Aprovado
+1138,1138,PayPal,Recusado
+1139,1139,PayPal,Recusado
+1140,1140,PIX,Aprovado
+1141,1141,Cartão de Crédito,Aprovado
+1142,1142,Cartão de Crédito,Recusado
+1143,1143,PIX,Recusado
+1144,1144,Cartão de Crédito,Aprovado
+1145,1145,PIX,Recusado
+1146,1146,Boleto,Aprovado
+1147,1147,PayPal,Recusado
+1148,1148,Boleto,Aprovado
+1149,1149,Cartão de Crédito,Aprovado
+1150,1150,PIX,Aprovado
+1151,1151,PayPal,Recusado
+1152,1152,PIX,Recusado
+1153,1153,PayPal,Aprovado
+1154,1154,PayPal,Aprovado
+1155,1155,PIX,Aprovado
+1156,1156,Cartão de Crédito,Aprovado
+1157,1157,Boleto,Recusado
+1158,1158,Boleto,Recusado
+1159,1159,Boleto,Aprovado
+1160,1160,Boleto,Recusado
+1161,1161,Cartão de Crédito,Recusado
+1162,1162,Cartão de Crédito,Aprovado
+1163,1163,PIX,Recusado
+1164,1164,Cartão de Crédito,Recusado
+1165,1165,PIX,Aprovado
+1166,1166,Cartão de Crédito,Recusado
+1167,1167,PIX,Recusado
+1168,1168,PIX,Recusado
+1169,1169,PayPal,Aprovado
+1170,1170,PayPal,Aprovado
+1171,1171,PIX,Recusado
+1172,1172,PayPal,Recusado
+1173,1173,PayPal,Recusado
+1174,1174,Cartão de Crédito,Aprovado
+1175,1175,PayPal,Recusado
+1176,1176,Boleto,Recusado
+1177,1177,Boleto,Aprovado
+1178,1178,Cartão de Crédito,Recusado
+1179,1179,PayPal,Aprovado
+1180,1180,PIX,Recusado
+1181,1181,PayPal,Aprovado
+1182,1182,PIX,Recusado
+1183,1183,PIX,Recusado
+1184,1184,Cartão de Crédito,Recusado
+1185,1185,Boleto,Aprovado
+1186,1186,PayPal,Recusado
+1187,1187,PayPal,Recusado
+1188,1188,PayPal,Aprovado
+1189,1189,PIX,Recusado
+1190,1190,Cartão de Crédito,Recusado
+1191,1191,PayPal,Recusado
+1192,1192,PIX,Aprovado
+1193,1193,Boleto,Recusado
+1194,1194,PIX,Aprovado
+1195,1195,Cartão de Crédito,Recusado
+1196,1196,Cartão de Crédito,Recusado
+1197,1197,PIX,Aprovado
+1198,1198,PayPal,Aprovado
+1199,1199,Cartão de Crédito,Aprovado
+1200,1200,Boleto,Aprovado
+1201,1201,PIX,Aprovado
+1202,1202,Cartão de Crédito,Recusado
+1203,1203,PIX,Aprovado
+1204,1204,PIX,Recusado
+1205,1205,PayPal,Recusado
+1206,1206,PayPal,Recusado
+1207,1207,Boleto,Recusado
+1208,1208,Boleto,Aprovado
+1209,1209,PayPal,Aprovado
+1210,1210,Boleto,Aprovado
+1211,1211,Boleto,Recusado
+1212,1212,PayPal,Aprovado
+1213,1213,PayPal,Aprovado
+1214,1214,Cartão de Crédito,Recusado
+1215,1215,Cartão de Crédito,Aprovado
+1216,1216,Boleto,Aprovado
+1217,1217,Boleto,Aprovado
+1218,1218,PIX,Recusado
+1219,1219,PIX,Aprovado
+1220,1220,Cartão de Crédito,Aprovado
+1221,1221,Boleto,Aprovado
+1222,1222,PIX,Aprovado
+1223,1223,Cartão de Crédito,Recusado
+1224,1224,PayPal,Aprovado
+1225,1225,Cartão de Crédito,Recusado
+1226,1226,PayPal,Recusado
+1227,1227,Boleto,Recusado
+1228,1228,PayPal,Aprovado
+1229,1229,Boleto,Recusado
+1230,1230,Cartão de Crédito,Aprovado
+1231,1231,PayPal,Recusado
+1232,1232,PayPal,Aprovado
+1233,1233,PIX,Aprovado
+1234,1234,Boleto,Aprovado
+1235,1235,PayPal,Recusado
+1236,1236,PIX,Aprovado
+1237,1237,PayPal,Recusado
+1238,1238,Cartão de Crédito,Recusado
+1239,1239,Boleto,Aprovado
+1240,1240,Boleto,Recusado
+1241,1241,PayPal,Recusado
+1242,1242,PIX,Aprovado
+1243,1243,Boleto,Aprovado
+1244,1244,PayPal,Recusado
+1245,1245,PayPal,Recusado
+1246,1246,Boleto,Aprovado
+1247,1247,PIX,Recusado
+1248,1248,PayPal,Aprovado
+1249,1249,Cartão de Crédito,Recusado
+1250,1250,Cartão de Crédito,Recusado
+1251,1251,PayPal,Recusado
+1252,1252,Cartão de Crédito,Recusado
+1253,1253,PIX,Aprovado
+1254,1254,Boleto,Aprovado
+1255,1255,PIX,Recusado
+1256,1256,Boleto,Aprovado
+1257,1257,Cartão de Crédito,Aprovado
+1258,1258,PayPal,Aprovado
+1259,1259,Cartão de Crédito,Recusado
+1260,1260,Cartão de Crédito,Recusado
+1261,1261,PIX,Aprovado
+1262,1262,PIX,Aprovado
+1263,1263,Boleto,Recusado
+1264,1264,Boleto,Recusado
+1265,1265,Cartão de Crédito,Recusado
+1266,1266,Cartão de Crédito,Aprovado
+1267,1267,Boleto,Recusado
+1268,1268,PIX,Aprovado
+1269,1269,Cartão de Crédito,Recusado
+1270,1270,Cartão de Crédito,Aprovado
+1271,1271,Boleto,Aprovado
+1272,1272,Boleto,Aprovado
+1273,1273,PIX,Aprovado
+1274,1274,PayPal,Recusado
+1275,1275,Cartão de Crédito,Recusado
+1276,1276,Boleto,Aprovado
+1277,1277,Cartão de Crédito,Aprovado
+1278,1278,Cartão de Crédito,Recusado
+1279,1279,Boleto,Recusado
+1280,1280,Cartão de Crédito,Aprovado
+1281,1281,Boleto,Recusado
+1282,1282,PIX,Aprovado
+1283,1283,PIX,Aprovado
+1284,1284,Cartão de Crédito,Aprovado
+1285,1285,Boleto,Recusado
+1286,1286,Boleto,Aprovado
+1287,1287,PIX,Aprovado
+1288,1288,Cartão de Crédito,Recusado
+1289,1289,Cartão de Crédito,Aprovado
+1290,1290,Cartão de Crédito,Recusado
+1291,1291,PIX,Aprovado
+1292,1292,Cartão de Crédito,Aprovado
+1293,1293,Boleto,Aprovado
+1294,1294,PIX,Aprovado
+1295,1295,Cartão de Crédito,Aprovado
+1296,1296,Boleto,Recusado
+1297,1297,PayPal,Recusado
+1298,1298,PayPal,Recusado
+1299,1299,Cartão de Crédito,Recusado
+1300,1300,PIX,Aprovado
+1301,1301,Boleto,Recusado
+1302,1302,Cartão de Crédito,Recusado
+1303,1303,PayPal,Aprovado
+1304,1304,Cartão de Crédito,Recusado
+1305,1305,PayPal,Aprovado
+1306,1306,PayPal,Aprovado
+1307,1307,Cartão de Crédito,Aprovado
+1308,1308,Cartão de Crédito,Recusado
+1309,1309,Boleto,Aprovado
+1310,1310,Boleto,Recusado
+1311,1311,Boleto,Recusado
+1312,1312,Cartão de Crédito,Aprovado
+1313,1313,Cartão de Crédito,Aprovado
+1314,1314,PIX,Recusado
+1315,1315,PIX,Aprovado
+1316,1316,Cartão de Crédito,Aprovado
+1317,1317,Cartão de Crédito,Aprovado
+1318,1318,Cartão de Crédito,Recusado
+1319,1319,PIX,Recusado
+1320,1320,PayPal,Aprovado
+1321,1321,PIX,Aprovado
+1322,1322,PIX,Recusado
+1323,1323,PIX,Aprovado
+1324,1324,Cartão de Crédito,Recusado
+1325,1325,PayPal,Recusado
+1326,1326,PIX,Aprovado
+1327,1327,Boleto,Aprovado
+1328,1328,PIX,Aprovado
+1329,1329,PIX,Aprovado
+1330,1330,Boleto,Recusado
+1331,1331,Cartão de Crédito,Recusado
+1332,1332,Boleto,Recusado
+1333,1333,PayPal,Aprovado
+1334,1334,PIX,Aprovado
+1335,1335,Boleto,Recusado
+1336,1336,Boleto,Aprovado
+1337,1337,PayPal,Recusado
+1338,1338,Cartão de Crédito,Aprovado
+1339,1339,Cartão de Crédito,Aprovado
+1340,1340,Cartão de Crédito,Recusado
+1341,1341,PIX,Recusado
+1342,1342,PayPal,Aprovado
+1343,1343,PIX,Aprovado
+1344,1344,PayPal,Recusado
+1345,1345,Boleto,Aprovado
+1346,1346,Cartão de Crédito,Recusado
+1347,1347,Cartão de Crédito,Aprovado
+1348,1348,Cartão de Crédito,Aprovado
+1349,1349,Boleto,Aprovado
+1350,1350,Cartão de Crédito,Aprovado
+1351,1351,PayPal,Aprovado
+1352,1352,Cartão de Crédito,Recusado
+1353,1353,PayPal,Recusado
+1354,1354,Cartão de Crédito,Recusado
+1355,1355,PayPal,Recusado
+1356,1356,Cartão de Crédito,Aprovado
+1357,1357,PIX,Recusado
+1358,1358,Boleto,Aprovado
+1359,1359,PIX,Aprovado
+1360,1360,Boleto,Recusado
+1361,1361,PIX,Recusado
+1362,1362,PIX,Aprovado
+1363,1363,PayPal,Aprovado
+1364,1364,PIX,Recusado
+1365,1365,Cartão de Crédito,Aprovado
+1366,1366,Cartão de Crédito,Recusado
+1367,1367,PIX,Aprovado
+1368,1368,Boleto,Recusado
+1369,1369,PayPal,Aprovado
+1370,1370,PIX,Aprovado
+1371,1371,PIX,Aprovado
+1372,1372,Cartão de Crédito,Recusado
+1373,1373,Cartão de Crédito,Aprovado
+1374,1374,PayPal,Aprovado
+1375,1375,PIX,Recusado
+1376,1376,Boleto,Aprovado
+1377,1377,Boleto,Aprovado
+1378,1378,PIX,Aprovado
+1379,1379,PayPal,Recusado
+1380,1380,PIX,Recusado
+1381,1381,Boleto,Aprovado
+1382,1382,Cartão de Crédito,Recusado
+1383,1383,Cartão de Crédito,Recusado
+1384,1384,Boleto,Aprovado
+1385,1385,PayPal,Aprovado
+1386,1386,Cartão de Crédito,Recusado
+1387,1387,PayPal,Recusado
+1388,1388,Cartão de Crédito,Recusado
+1389,1389,PayPal,Aprovado
+1390,1390,PayPal,Aprovado
+1391,1391,Boleto,Aprovado
+1392,1392,Cartão de Crédito,Recusado
+1393,1393,PayPal,Aprovado
+1394,1394,PIX,Aprovado
+1395,1395,PayPal,Recusado
+1396,1396,PayPal,Aprovado
+1397,1397,Cartão de Crédito,Recusado
+1398,1398,PIX,Aprovado
+1399,1399,PIX,Aprovado
+1400,1400,PIX,Recusado
+1401,1401,PIX,Aprovado
+1402,1402,Cartão de Crédito,Recusado
+1403,1403,PIX,Aprovado
+1404,1404,PayPal,Aprovado
+1405,1405,Boleto,Aprovado
+1406,1406,Cartão de Crédito,Aprovado
+1407,1407,PayPal,Recusado
+1408,1408,PIX,Aprovado
+1409,1409,PayPal,Aprovado
+1410,1410,Boleto,Recusado
+1411,1411,PIX,Recusado
+1412,1412,Boleto,Recusado
+1413,1413,PayPal,Recusado
+1414,1414,Boleto,Aprovado
+1415,1415,PIX,Recusado
+1416,1416,PIX,Aprovado
+1417,1417,Cartão de Crédito,Recusado
+1418,1418,Boleto,Aprovado
+1419,1419,Cartão de Crédito,Recusado
+1420,1420,Cartão de Crédito,Recusado
+1421,1421,PIX,Aprovado
+1422,1422,Boleto,Aprovado
+1423,1423,Cartão de Crédito,Aprovado
+1424,1424,PayPal,Recusado
+1425,1425,Cartão de Crédito,Aprovado
+1426,1426,Boleto,Recusado
+1427,1427,PayPal,Aprovado
+1428,1428,PayPal,Recusado
+1429,1429,PIX,Aprovado
+1430,1430,PayPal,Recusado
+1431,1431,PIX,Recusado
+1432,1432,Cartão de Crédito,Recusado
+1433,1433,Cartão de Crédito,Recusado
+1434,1434,Boleto,Recusado
+1435,1435,Cartão de Crédito,Recusado
+1436,1436,Cartão de Crédito,Aprovado
+1437,1437,Boleto,Recusado
+1438,1438,PIX,Aprovado
+1439,1439,Boleto,Aprovado
+1440,1440,Boleto,Aprovado
+1441,1441,PayPal,Aprovado
+1442,1442,PIX,Recusado
+1443,1443,Cartão de Crédito,Recusado
+1444,1444,PIX,Recusado
+1445,1445,PayPal,Aprovado
+1446,1446,Boleto,Recusado
+1447,1447,Boleto,Aprovado
+1448,1448,PayPal,Recusado
+1449,1449,PIX,Aprovado
+1450,1450,PayPal,Recusado
+1451,1451,Cartão de Crédito,Aprovado
+1452,1452,PIX,Aprovado
+1453,1453,Boleto,Recusado
+1454,1454,Cartão de Crédito,Aprovado
+1455,1455,PIX,Aprovado
+1456,1456,PayPal,Recusado
+1457,1457,PayPal,Aprovado
+1458,1458,Cartão de Crédito,Aprovado
+1459,1459,Cartão de Crédito,Aprovado
+1460,1460,PIX,Aprovado
+1461,1461,PIX,Aprovado
+1462,1462,PayPal,Recusado
+1463,1463,PayPal,Aprovado
+1464,1464,Boleto,Aprovado
+1465,1465,Boleto,Aprovado
+1466,1466,Cartão de Crédito,Recusado
+1467,1467,Boleto,Aprovado
+1468,1468,Boleto,Aprovado
+1469,1469,PayPal,Aprovado
+1470,1470,PIX,Aprovado
+1471,1471,Cartão de Crédito,Aprovado
+1472,1472,Cartão de Crédito,Recusado
+1473,1473,PayPal,Recusado
+1474,1474,Cartão de Crédito,Recusado
+1475,1475,PIX,Recusado
+1476,1476,PIX,Aprovado
+1477,1477,PIX,Aprovado
+1478,1478,Boleto,Aprovado
+1479,1479,PayPal,Aprovado
+1480,1480,Boleto,Recusado
+1481,1481,PayPal,Aprovado
+1482,1482,PIX,Aprovado
+1483,1483,PIX,Recusado
+1484,1484,PIX,Aprovado
+1485,1485,Cartão de Crédito,Recusado
+1486,1486,PIX,Aprovado
+1487,1487,Boleto,Aprovado
+1488,1488,Boleto,Aprovado
+1489,1489,PIX,Recusado
+1490,1490,Boleto,Aprovado
+1491,1491,PIX,Recusado
+1492,1492,PayPal,Aprovado
+1493,1493,Cartão de Crédito,Recusado
+1494,1494,Cartão de Crédito,Recusado
+1495,1495,PayPal,Recusado
+1496,1496,Boleto,Recusado
+1497,1497,Boleto,Aprovado
+1498,1498,PIX,Recusado
+1499,1499,PIX,Aprovado
+1500,1500,Cartão de Crédito,Aprovado
+1501,1501,Cartão de Crédito,Recusado
+1502,1502,PayPal,Aprovado
+1503,1503,PIX,Aprovado
+1504,1504,PayPal,Recusado
+1505,1505,Boleto,Recusado
+1506,1506,PIX,Aprovado
+1507,1507,Cartão de Crédito,Aprovado
+1508,1508,Cartão de Crédito,Recusado
+1509,1509,PIX,Aprovado
+1510,1510,Boleto,Recusado
+1511,1511,PIX,Aprovado
+1512,1512,Cartão de Crédito,Recusado
+1513,1513,PIX,Recusado
+1514,1514,PayPal,Aprovado
+1515,1515,Cartão de Crédito,Aprovado
+1516,1516,PayPal,Aprovado
+1517,1517,PayPal,Aprovado
+1518,1518,PIX,Recusado
+1519,1519,PIX,Recusado
+1520,1520,PayPal,Aprovado
+1521,1521,PIX,Recusado
+1522,1522,Boleto,Aprovado
+1523,1523,PayPal,Aprovado
+1524,1524,Cartão de Crédito,Aprovado
+1525,1525,PIX,Recusado
+1526,1526,Cartão de Crédito,Recusado
+1527,1527,Cartão de Crédito,Recusado
+1528,1528,PIX,Recusado
+1529,1529,PayPal,Aprovado
+1530,1530,Cartão de Crédito,Recusado
+1531,1531,PayPal,Recusado
+1532,1532,Boleto,Recusado
+1533,1533,Boleto,Aprovado
+1534,1534,Boleto,Aprovado
+1535,1535,Boleto,Recusado
+1536,1536,PIX,Recusado
+1537,1537,PIX,Aprovado
+1538,1538,Boleto,Aprovado
+1539,1539,Cartão de Crédito,Aprovado
+1540,1540,PayPal,Aprovado
+1541,1541,Boleto,Aprovado
+1542,1542,Cartão de Crédito,Recusado
+1543,1543,Cartão de Crédito,Recusado
+1544,1544,Cartão de Crédito,Recusado
+1545,1545,PayPal,Aprovado
+1546,1546,PayPal,Recusado
+1547,1547,Boleto,Recusado
+1548,1548,Boleto,Aprovado
+1549,1549,Boleto,Recusado
+1550,1550,Cartão de Crédito,Recusado
+1551,1551,Cartão de Crédito,Recusado
+1552,1552,Cartão de Crédito,Aprovado
+1553,1553,Cartão de Crédito,Recusado
+1554,1554,Boleto,Recusado
+1555,1555,Cartão de Crédito,Recusado
+1556,1556,PIX,Recusado
+1557,1557,PIX,Recusado
+1558,1558,PIX,Recusado
+1559,1559,Cartão de Crédito,Recusado
+1560,1560,Boleto,Aprovado
+1561,1561,PayPal,Aprovado
+1562,1562,Cartão de Crédito,Recusado
+1563,1563,Boleto,Recusado
+1564,1564,Boleto,Aprovado
+1565,1565,Boleto,Aprovado
+1566,1566,Boleto,Recusado
+1567,1567,Boleto,Recusado
+1568,1568,PayPal,Recusado
+1569,1569,PayPal,Recusado
+1570,1570,PayPal,Recusado
+1571,1571,PIX,Aprovado
+1572,1572,Boleto,Recusado
+1573,1573,Cartão de Crédito,Recusado
+1574,1574,PayPal,Aprovado
+1575,1575,Boleto,Aprovado
+1576,1576,Cartão de Crédito,Recusado
+1577,1577,Boleto,Recusado
+1578,1578,Boleto,Recusado
+1579,1579,PIX,Aprovado
+1580,1580,PIX,Aprovado
+1581,1581,Boleto,Recusado
+1582,1582,Cartão de Crédito,Aprovado
+1583,1583,PayPal,Recusado
+1584,1584,Boleto,Recusado
+1585,1585,PIX,Recusado
+1586,1586,Boleto,Recusado
+1587,1587,Cartão de Crédito,Aprovado
+1588,1588,PayPal,Aprovado
+1589,1589,Boleto,Recusado
+1590,1590,Boleto,Recusado
+1591,1591,Cartão de Crédito,Aprovado
+1592,1592,Boleto,Aprovado
+1593,1593,Cartão de Crédito,Aprovado
+1594,1594,PayPal,Aprovado
+1595,1595,Cartão de Crédito,Aprovado
+1596,1596,PIX,Aprovado
+1597,1597,Boleto,Recusado
+1598,1598,PIX,Recusado
+1599,1599,Cartão de Crédito,Aprovado
+1600,1600,PIX,Aprovado
+1601,1601,PIX,Recusado
+1602,1602,Boleto,Aprovado
+1603,1603,Cartão de Crédito,Recusado
+1604,1604,PIX,Aprovado
+1605,1605,PIX,Aprovado
+1606,1606,PIX,Recusado
+1607,1607,Cartão de Crédito,Recusado
+1608,1608,Boleto,Recusado
+1609,1609,Cartão de Crédito,Recusado
+1610,1610,PIX,Aprovado
+1611,1611,PayPal,Aprovado
+1612,1612,PayPal,Aprovado
+1613,1613,PayPal,Aprovado
+1614,1614,PIX,Aprovado
+1615,1615,Boleto,Aprovado
+1616,1616,Boleto,Recusado
+1617,1617,Cartão de Crédito,Recusado
+1618,1618,PayPal,Aprovado
+1619,1619,PayPal,Aprovado
+1620,1620,PayPal,Aprovado
+1621,1621,PIX,Aprovado
+1622,1622,Cartão de Crédito,Aprovado
+1623,1623,Cartão de Crédito,Recusado
+1624,1624,PayPal,Recusado
+1625,1625,Cartão de Crédito,Aprovado
+1626,1626,Boleto,Aprovado
+1627,1627,Cartão de Crédito,Recusado
+1628,1628,Cartão de Crédito,Recusado
+1629,1629,Boleto,Aprovado
+1630,1630,PIX,Recusado
+1631,1631,PayPal,Recusado
+1632,1632,PIX,Recusado
+1633,1633,Cartão de Crédito,Recusado
+1634,1634,Boleto,Aprovado
+1635,1635,PayPal,Aprovado
+1636,1636,Cartão de Crédito,Recusado
+1637,1637,Boleto,Recusado
+1638,1638,PIX,Recusado
+1639,1639,Boleto,Recusado
+1640,1640,Boleto,Aprovado
+1641,1641,Cartão de Crédito,Aprovado
+1642,1642,Boleto,Recusado
+1643,1643,Boleto,Recusado
+1644,1644,PIX,Aprovado
+1645,1645,PIX,Aprovado
+1646,1646,PayPal,Recusado
+1647,1647,Boleto,Aprovado
+1648,1648,PayPal,Aprovado
+1649,1649,PayPal,Recusado
+1650,1650,Boleto,Aprovado
+1651,1651,Boleto,Aprovado
+1652,1652,PIX,Recusado
+1653,1653,Cartão de Crédito,Aprovado
+1654,1654,PIX,Recusado
+1655,1655,PIX,Recusado
+1656,1656,PayPal,Aprovado
+1657,1657,Boleto,Aprovado
+1658,1658,Cartão de Crédito,Recusado
+1659,1659,Boleto,Recusado
+1660,1660,PayPal,Recusado
+1661,1661,Cartão de Crédito,Recusado
+1662,1662,Boleto,Recusado
+1663,1663,Cartão de Crédito,Recusado
+1664,1664,Boleto,Aprovado
+1665,1665,Cartão de Crédito,Aprovado
+1666,1666,Cartão de Crédito,Aprovado
+1667,1667,PayPal,Aprovado
+1668,1668,PIX,Aprovado
+1669,1669,PayPal,Aprovado
+1670,1670,Boleto,Aprovado
+1671,1671,Cartão de Crédito,Aprovado
+1672,1672,PIX,Aprovado
+1673,1673,Cartão de Crédito,Recusado
+1674,1674,PIX,Aprovado
+1675,1675,Boleto,Aprovado
+1676,1676,Cartão de Crédito,Aprovado
+1677,1677,Boleto,Aprovado
+1678,1678,Boleto,Recusado
+1679,1679,Boleto,Aprovado
+1680,1680,PayPal,Aprovado
+1681,1681,PayPal,Aprovado
+1682,1682,PIX,Aprovado
+1683,1683,PayPal,Aprovado
+1684,1684,PIX,Aprovado
+1685,1685,Boleto,Recusado
+1686,1686,PIX,Aprovado
+1687,1687,Cartão de Crédito,Aprovado
+1688,1688,PIX,Recusado
+1689,1689,Cartão de Crédito,Recusado
+1690,1690,PIX,Aprovado
+1691,1691,PIX,Recusado
+1692,1692,PayPal,Aprovado
+1693,1693,PayPal,Recusado
+1694,1694,Cartão de Crédito,Recusado
+1695,1695,Boleto,Recusado
+1696,1696,Cartão de Crédito,Recusado
+1697,1697,PIX,Recusado
+1698,1698,Boleto,Aprovado
+1699,1699,PayPal,Aprovado
+1700,1700,PayPal,Recusado
+1701,1701,Cartão de Crédito,Aprovado
+1702,1702,PIX,Recusado
+1703,1703,PayPal,Recusado
+1704,1704,PayPal,Aprovado
+1705,1705,PIX,Aprovado
+1706,1706,PayPal,Recusado
+1707,1707,PayPal,Aprovado
+1708,1708,Boleto,Recusado
+1709,1709,Boleto,Aprovado
+1710,1710,PIX,Recusado
+1711,1711,PayPal,Aprovado
+1712,1712,PIX,Aprovado
+1713,1713,Cartão de Crédito,Recusado
+1714,1714,PIX,Aprovado
+1715,1715,PayPal,Recusado
+1716,1716,Boleto,Recusado
+1717,1717,PIX,Aprovado
+1718,1718,Cartão de Crédito,Aprovado
+1719,1719,Boleto,Aprovado
+1720,1720,Cartão de Crédito,Aprovado
+1721,1721,Cartão de Crédito,Recusado
+1722,1722,Boleto,Recusado
+1723,1723,Cartão de Crédito,Recusado
+1724,1724,Cartão de Crédito,Recusado
+1725,1725,Boleto,Aprovado
+1726,1726,Cartão de Crédito,Recusado
+1727,1727,Cartão de Crédito,Recusado
+1728,1728,PIX,Recusado
+1729,1729,Boleto,Aprovado
+1730,1730,Cartão de Crédito,Aprovado
+1731,1731,Boleto,Aprovado
+1732,1732,Boleto,Recusado
+1733,1733,Cartão de Crédito,Recusado
+1734,1734,PayPal,Aprovado
+1735,1735,PIX,Aprovado
+1736,1736,Boleto,Aprovado
+1737,1737,Boleto,Aprovado
+1738,1738,Boleto,Aprovado
+1739,1739,Cartão de Crédito,Aprovado
+1740,1740,Cartão de Crédito,Aprovado
+1741,1741,PayPal,Aprovado
+1742,1742,Boleto,Aprovado
+1743,1743,Boleto,Recusado
+1744,1744,PIX,Recusado
+1745,1745,Cartão de Crédito,Aprovado
+1746,1746,Boleto,Aprovado
+1747,1747,Boleto,Recusado
+1748,1748,Cartão de Crédito,Recusado
+1749,1749,Cartão de Crédito,Recusado
+1750,1750,Cartão de Crédito,Aprovado
+1751,1751,PIX,Aprovado
+1752,1752,Cartão de Crédito,Recusado
+1753,1753,PIX,Aprovado
+1754,1754,PayPal,Aprovado
+1755,1755,PIX,Aprovado
+1756,1756,Cartão de Crédito,Recusado
+1757,1757,PIX,Aprovado
+1758,1758,Boleto,Aprovado
+1759,1759,Cartão de Crédito,Recusado
+1760,1760,Boleto,Recusado
+1761,1761,PayPal,Aprovado
+1762,1762,PayPal,Aprovado
+1763,1763,Cartão de Crédito,Aprovado
+1764,1764,PIX,Aprovado
+1765,1765,PIX,Recusado
+1766,1766,Boleto,Recusado
+1767,1767,PayPal,Aprovado
+1768,1768,PayPal,Recusado
+1769,1769,PayPal,Aprovado
+1770,1770,Cartão de Crédito,Recusado
+1771,1771,Boleto,Recusado
+1772,1772,Boleto,Recusado
+1773,1773,Boleto,Recusado
+1774,1774,PayPal,Aprovado
+1775,1775,Cartão de Crédito,Aprovado
+1776,1776,Boleto,Recusado
+1777,1777,Boleto,Recusado
+1778,1778,PayPal,Aprovado
+1779,1779,PayPal,Recusado
+1780,1780,PIX,Recusado
+1781,1781,Boleto,Aprovado
+1782,1782,PIX,Aprovado
+1783,1783,Cartão de Crédito,Aprovado
+1784,1784,PayPal,Aprovado
+1785,1785,PIX,Aprovado
+1786,1786,PIX,Aprovado
+1787,1787,PIX,Recusado
+1788,1788,PayPal,Aprovado
+1789,1789,Cartão de Crédito,Recusado
+1790,1790,PIX,Aprovado
+1791,1791,PIX,Aprovado
+1792,1792,Boleto,Recusado
+1793,1793,PayPal,Recusado
+1794,1794,Boleto,Recusado
+1795,1795,Boleto,Aprovado
+1796,1796,PayPal,Aprovado
+1797,1797,PIX,Recusado
+1798,1798,Boleto,Aprovado
+1799,1799,Cartão de Crédito,Aprovado
+1800,1800,Boleto,Recusado
+1801,1801,Cartão de Crédito,Recusado
+1802,1802,Boleto,Aprovado
+1803,1803,Cartão de Crédito,Recusado
+1804,1804,PayPal,Aprovado
+1805,1805,PIX,Aprovado
+1806,1806,PIX,Aprovado
+1807,1807,Cartão de Crédito,Recusado
+1808,1808,Cartão de Crédito,Aprovado
+1809,1809,PIX,Recusado
+1810,1810,PIX,Aprovado
+1811,1811,PIX,Recusado
+1812,1812,Boleto,Recusado
+1813,1813,Cartão de Crédito,Aprovado
+1814,1814,PayPal,Aprovado
+1815,1815,PayPal,Recusado
+1816,1816,PIX,Recusado
+1817,1817,Cartão de Crédito,Recusado
+1818,1818,Boleto,Aprovado
+1819,1819,Cartão de Crédito,Aprovado
+1820,1820,Cartão de Crédito,Recusado
+1821,1821,Boleto,Recusado
+1822,1822,Cartão de Crédito,Aprovado
+1823,1823,PIX,Aprovado
+1824,1824,PayPal,Aprovado
+1825,1825,PayPal,Recusado
+1826,1826,PayPal,Aprovado
+1827,1827,PayPal,Aprovado
+1828,1828,PIX,Recusado
+1829,1829,Boleto,Aprovado
+1830,1830,PIX,Aprovado
+1831,1831,PayPal,Recusado
+1832,1832,PIX,Aprovado
+1833,1833,PIX,Recusado
+1834,1834,Cartão de Crédito,Aprovado
+1835,1835,PayPal,Recusado
+1836,1836,PIX,Aprovado
+1837,1837,Cartão de Crédito,Recusado
+1838,1838,Boleto,Aprovado
+1839,1839,Boleto,Aprovado
+1840,1840,Cartão de Crédito,Aprovado
+1841,1841,Cartão de Crédito,Recusado
+1842,1842,PIX,Recusado
+1843,1843,Boleto,Recusado
+1844,1844,Cartão de Crédito,Aprovado
+1845,1845,PIX,Aprovado
+1846,1846,Boleto,Aprovado
+1847,1847,PIX,Aprovado
+1848,1848,PayPal,Recusado
+1849,1849,PayPal,Recusado
+1850,1850,Cartão de Crédito,Recusado
+1851,1851,Cartão de Crédito,Aprovado
+1852,1852,Cartão de Crédito,Aprovado
+1853,1853,PayPal,Aprovado
+1854,1854,Cartão de Crédito,Aprovado
+1855,1855,PIX,Recusado
+1856,1856,Boleto,Recusado
+1857,1857,PIX,Aprovado
+1858,1858,PayPal,Aprovado
+1859,1859,Cartão de Crédito,Aprovado
+1860,1860,PayPal,Recusado
+1861,1861,Cartão de Crédito,Aprovado
+1862,1862,PayPal,Recusado
+1863,1863,Cartão de Crédito,Aprovado
+1864,1864,PIX,Recusado
+1865,1865,Cartão de Crédito,Aprovado
+1866,1866,Cartão de Crédito,Recusado
+1867,1867,PayPal,Recusado
+1868,1868,Boleto,Recusado
+1869,1869,PayPal,Aprovado
+1870,1870,PIX,Recusado
+1871,1871,Boleto,Recusado
+1872,1872,PIX,Recusado
+1873,1873,Cartão de Crédito,Aprovado
+1874,1874,Cartão de Crédito,Recusado
+1875,1875,PIX,Recusado
+1876,1876,Boleto,Recusado
+1877,1877,Cartão de Crédito,Recusado
+1878,1878,Cartão de Crédito,Aprovado
+1879,1879,Cartão de Crédito,Aprovado
+1880,1880,PayPal,Aprovado
+1881,1881,Boleto,Aprovado
+1882,1882,PayPal,Aprovado
+1883,1883,PIX,Recusado
+1884,1884,PayPal,Aprovado
+1885,1885,Cartão de Crédito,Aprovado
+1886,1886,PayPal,Recusado
+1887,1887,Boleto,Aprovado
+1888,1888,PIX,Aprovado
+1889,1889,Cartão de Crédito,Aprovado
+1890,1890,Cartão de Crédito,Aprovado
+1891,1891,PayPal,Aprovado
+1892,1892,PayPal,Recusado
+1893,1893,Boleto,Aprovado
+1894,1894,Cartão de Crédito,Recusado
+1895,1895,PIX,Aprovado
+1896,1896,Cartão de Crédito,Recusado
+1897,1897,Cartão de Crédito,Aprovado
+1898,1898,PIX,Aprovado
+1899,1899,Cartão de Crédito,Recusado
+1900,1900,Boleto,Recusado
+1901,1901,Cartão de Crédito,Aprovado
+1902,1902,Boleto,Recusado
+1903,1903,PayPal,Aprovado
+1904,1904,Boleto,Aprovado
+1905,1905,Cartão de Crédito,Recusado
+1906,1906,Boleto,Recusado
+1907,1907,PIX,Aprovado
+1908,1908,Cartão de Crédito,Recusado
+1909,1909,Cartão de Crédito,Aprovado
+1910,1910,Cartão de Crédito,Aprovado
+1911,1911,Cartão de Crédito,Recusado
+1912,1912,Boleto,Recusado
+1913,1913,Boleto,Recusado
+1914,1914,Boleto,Aprovado
+1915,1915,Boleto,Recusado
+1916,1916,PIX,Aprovado
+1917,1917,PIX,Recusado
+1918,1918,Cartão de Crédito,Aprovado
+1919,1919,Boleto,Aprovado
+1920,1920,PayPal,Recusado
+1921,1921,PIX,Recusado
+1922,1922,PayPal,Aprovado
+1923,1923,PIX,Recusado
+1924,1924,PIX,Recusado
+1925,1925,Boleto,Aprovado
+1926,1926,PIX,Aprovado
+1927,1927,PIX,Aprovado
+1928,1928,PayPal,Recusado
+1929,1929,PIX,Aprovado
+1930,1930,PayPal,Recusado
+1931,1931,PayPal,Recusado
+1932,1932,Cartão de Crédito,Recusado
+1933,1933,Cartão de Crédito,Recusado
+1934,1934,PayPal,Recusado
+1935,1935,Cartão de Crédito,Aprovado
+1936,1936,Cartão de Crédito,Aprovado
+1937,1937,Boleto,Recusado
+1938,1938,PIX,Aprovado
+1939,1939,PayPal,Aprovado
+1940,1940,PIX,Recusado
+1941,1941,PIX,Aprovado
+1942,1942,Boleto,Recusado
+1943,1943,PayPal,Aprovado
+1944,1944,Boleto,Aprovado
+1945,1945,Boleto,Aprovado
+1946,1946,Boleto,Aprovado
+1947,1947,Boleto,Aprovado
+1948,1948,Cartão de Crédito,Recusado
+1949,1949,Cartão de Crédito,Aprovado
+1950,1950,PayPal,Aprovado
+1951,1951,PIX,Aprovado
+1952,1952,Boleto,Recusado
+1953,1953,PayPal,Aprovado
+1954,1954,PayPal,Recusado
+1955,1955,PIX,Aprovado
+1956,1956,Cartão de Crédito,Aprovado
+1957,1957,Boleto,Aprovado
+1958,1958,Cartão de Crédito,Aprovado
+1959,1959,Boleto,Aprovado
+1960,1960,Boleto,Recusado
+1961,1961,Boleto,Aprovado
+1962,1962,Boleto,Aprovado
+1963,1963,PayPal,Recusado
+1964,1964,Cartão de Crédito,Aprovado
+1965,1965,Boleto,Aprovado
+1966,1966,Cartão de Crédito,Aprovado
+1967,1967,PayPal,Recusado
+1968,1968,Cartão de Crédito,Recusado
+1969,1969,PIX,Aprovado
+1970,1970,Cartão de Crédito,Recusado
+1971,1971,PayPal,Recusado
+1972,1972,PayPal,Aprovado
+1973,1973,Cartão de Crédito,Aprovado
+1974,1974,Cartão de Crédito,Aprovado
+1975,1975,PayPal,Aprovado
+1976,1976,PIX,Aprovado
+1977,1977,PIX,Aprovado
+1978,1978,PayPal,Recusado
+1979,1979,PIX,Aprovado
+1980,1980,PIX,Recusado
+1981,1981,PIX,Recusado
+1982,1982,PIX,Recusado
+1983,1983,Boleto,Recusado
+1984,1984,PIX,Recusado
+1985,1985,Boleto,Aprovado
+1986,1986,PIX,Recusado
+1987,1987,Cartão de Crédito,Aprovado
+1988,1988,PIX,Recusado
+1989,1989,PIX,Aprovado
+1990,1990,Boleto,Aprovado
+1991,1991,PIX,Recusado
+1992,1992,Boleto,Aprovado
+1993,1993,PIX,Aprovado
+1994,1994,PIX,Aprovado
+1995,1995,PIX,Aprovado
+1996,1996,PayPal,Recusado
+1997,1997,Boleto,Aprovado
+1998,1998,PIX,Aprovado
+1999,1999,PayPal,Aprovado
+2000,2000,PayPal,Aprovado
+2001,2001,PIX,Recusado
+2002,2002,Boleto,Aprovado
+2003,2003,PIX,Aprovado
+2004,2004,PayPal,Aprovado
+2005,2005,PayPal,Recusado
+2006,2006,PIX,Aprovado
+2007,2007,Cartão de Crédito,Aprovado
+2008,2008,Cartão de Crédito,Recusado
+2009,2009,Boleto,Aprovado
+2010,2010,Cartão de Crédito,Aprovado
+2011,2011,PIX,Recusado
+2012,2012,PayPal,Aprovado
+2013,2013,PayPal,Aprovado
+2014,2014,Boleto,Aprovado
+2015,2015,PayPal,Aprovado
+2016,2016,Boleto,Aprovado
+2017,2017,PIX,Recusado
+2018,2018,PayPal,Recusado
+2019,2019,PayPal,Aprovado
+2020,2020,PIX,Aprovado
+2021,2021,Cartão de Crédito,Recusado
+2022,2022,Cartão de Crédito,Aprovado
+2023,2023,Cartão de Crédito,Recusado
+2024,2024,PIX,Aprovado
+2025,2025,Cartão de Crédito,Recusado
+2026,2026,Cartão de Crédito,Recusado
+2027,2027,PIX,Recusado
+2028,2028,Boleto,Aprovado
+2029,2029,PayPal,Aprovado
+2030,2030,PayPal,Recusado
+2031,2031,Boleto,Recusado
+2032,2032,Boleto,Aprovado
+2033,2033,PayPal,Recusado
+2034,2034,Boleto,Recusado
+2035,2035,PIX,Aprovado
+2036,2036,PayPal,Recusado
+2037,2037,PIX,Aprovado
+2038,2038,Cartão de Crédito,Aprovado
+2039,2039,Cartão de Crédito,Aprovado
+2040,2040,Cartão de Crédito,Aprovado
+2041,2041,PayPal,Recusado
+2042,2042,Cartão de Crédito,Recusado
+2043,2043,Boleto,Recusado
+2044,2044,Boleto,Aprovado
+2045,2045,Boleto,Recusado
+2046,2046,Boleto,Aprovado
+2047,2047,Cartão de Crédito,Aprovado
+2048,2048,Boleto,Recusado
+2049,2049,Cartão de Crédito,Recusado
+2050,2050,Boleto,Recusado
+2051,2051,PIX,Aprovado
+2052,2052,PayPal,Aprovado
+2053,2053,PayPal,Aprovado
+2054,2054,Cartão de Crédito,Recusado
+2055,2055,PIX,Aprovado
+2056,2056,PIX,Recusado
+2057,2057,Cartão de Crédito,Recusado
+2058,2058,PIX,Aprovado
+2059,2059,PayPal,Recusado
+2060,2060,Cartão de Crédito,Recusado
+2061,2061,PayPal,Aprovado
+2062,2062,Boleto,Recusado
+2063,2063,PIX,Recusado
+2064,2064,Cartão de Crédito,Aprovado
+2065,2065,Boleto,Recusado
+2066,2066,PIX,Aprovado
+2067,2067,PayPal,Recusado
+2068,2068,Cartão de Crédito,Recusado
+2069,2069,PayPal,Aprovado
+2070,2070,Cartão de Crédito,Recusado
+2071,2071,PayPal,Aprovado
+2072,2072,PayPal,Aprovado
+2073,2073,PIX,Recusado
+2074,2074,Boleto,Aprovado
+2075,2075,Boleto,Aprovado
+2076,2076,Cartão de Crédito,Recusado
+2077,2077,Cartão de Crédito,Aprovado
+2078,2078,PayPal,Aprovado
+2079,2079,Boleto,Recusado
+2080,2080,PIX,Aprovado
+2081,2081,PIX,Aprovado
+2082,2082,PayPal,Aprovado
+2083,2083,PIX,Aprovado
+2084,2084,PayPal,Recusado
+2085,2085,Boleto,Aprovado
+2086,2086,Cartão de Crédito,Recusado
+2087,2087,PIX,Recusado
+2088,2088,PayPal,Recusado
+2089,2089,PayPal,Aprovado
+2090,2090,PayPal,Aprovado
+2091,2091,Cartão de Crédito,Recusado
+2092,2092,Boleto,Aprovado
+2093,2093,PIX,Aprovado
+2094,2094,Boleto,Recusado
+2095,2095,PIX,Recusado
+2096,2096,Boleto,Recusado
+2097,2097,PayPal,Aprovado
+2098,2098,PayPal,Aprovado
+2099,2099,PIX,Recusado
+2100,2100,Cartão de Crédito,Recusado
+2101,2101,Cartão de Crédito,Aprovado
+2102,2102,PayPal,Recusado
+2103,2103,Cartão de Crédito,Recusado
+2104,2104,Cartão de Crédito,Recusado
+2105,2105,Boleto,Aprovado
+2106,2106,PIX,Recusado
+2107,2107,Boleto,Aprovado
+2108,2108,PayPal,Recusado
+2109,2109,Boleto,Recusado
+2110,2110,Cartão de Crédito,Aprovado
+2111,2111,Cartão de Crédito,Aprovado
+2112,2112,Cartão de Crédito,Recusado
+2113,2113,PIX,Aprovado
+2114,2114,PIX,Aprovado
+2115,2115,PIX,Recusado
+2116,2116,Boleto,Recusado
+2117,2117,Boleto,Recusado
+2118,2118,PayPal,Recusado
+2119,2119,Boleto,Recusado
+2120,2120,PayPal,Recusado
+2121,2121,Boleto,Aprovado
+2122,2122,Boleto,Aprovado
+2123,2123,PayPal,Recusado
+2124,2124,PayPal,Aprovado
+2125,2125,Boleto,Aprovado
+2126,2126,PayPal,Aprovado
+2127,2127,PIX,Aprovado
+2128,2128,Boleto,Aprovado
+2129,2129,PIX,Aprovado
+2130,2130,Cartão de Crédito,Aprovado
+2131,2131,Cartão de Crédito,Aprovado
+2132,2132,PIX,Recusado
+2133,2133,PayPal,Recusado
+2134,2134,PIX,Aprovado
+2135,2135,PayPal,Recusado
+2136,2136,Cartão de Crédito,Aprovado
+2137,2137,Cartão de Crédito,Recusado
+2138,2138,Cartão de Crédito,Aprovado
+2139,2139,PIX,Aprovado
+2140,2140,PayPal,Recusado
+2141,2141,Cartão de Crédito,Recusado
+2142,2142,PayPal,Aprovado
+2143,2143,PIX,Aprovado
+2144,2144,PIX,Recusado
+2145,2145,Boleto,Recusado
+2146,2146,PayPal,Aprovado
+2147,2147,Cartão de Crédito,Recusado
+2148,2148,PayPal,Aprovado
+2149,2149,Boleto,Aprovado
+2150,2150,Boleto,Aprovado
+2151,2151,PIX,Recusado
+2152,2152,Boleto,Recusado
+2153,2153,Boleto,Recusado
+2154,2154,PIX,Recusado
+2155,2155,PIX,Aprovado
+2156,2156,Boleto,Aprovado
+2157,2157,PIX,Recusado
+2158,2158,Boleto,Recusado
+2159,2159,PayPal,Aprovado
+2160,2160,Boleto,Recusado
+2161,2161,Boleto,Aprovado
+2162,2162,Cartão de Crédito,Recusado
+2163,2163,Cartão de Crédito,Recusado
+2164,2164,PayPal,Aprovado
+2165,2165,PayPal,Aprovado
+2166,2166,Cartão de Crédito,Aprovado
+2167,2167,PayPal,Recusado
+2168,2168,PayPal,Recusado
+2169,2169,PIX,Recusado
+2170,2170,Boleto,Aprovado
+2171,2171,PIX,Aprovado
+2172,2172,PayPal,Recusado
+2173,2173,PIX,Aprovado
+2174,2174,Cartão de Crédito,Aprovado
+2175,2175,PIX,Aprovado
+2176,2176,Cartão de Crédito,Aprovado
+2177,2177,PayPal,Recusado
+2178,2178,Boleto,Recusado
+2179,2179,PayPal,Recusado
+2180,2180,PIX,Aprovado
+2181,2181,PayPal,Aprovado
+2182,2182,Cartão de Crédito,Recusado
+2183,2183,Boleto,Recusado
+2184,2184,Cartão de Crédito,Recusado
+2185,2185,Cartão de Crédito,Aprovado
+2186,2186,Boleto,Recusado
+2187,2187,Boleto,Recusado
+2188,2188,PIX,Recusado
+2189,2189,Boleto,Recusado
+2190,2190,PayPal,Aprovado
+2191,2191,Cartão de Crédito,Aprovado
+2192,2192,PIX,Recusado
+2193,2193,Cartão de Crédito,Recusado
+2194,2194,PayPal,Recusado
+2195,2195,Cartão de Crédito,Recusado
+2196,2196,PIX,Recusado
+2197,2197,PIX,Recusado
+2198,2198,PIX,Recusado
+2199,2199,Boleto,Aprovado
+2200,2200,Boleto,Aprovado
+2201,2201,Cartão de Crédito,Recusado
+2202,2202,Boleto,Aprovado
+2203,2203,Boleto,Aprovado
+2204,2204,PIX,Recusado
+2205,2205,PayPal,Recusado
+2206,2206,PIX,Aprovado
+2207,2207,PayPal,Recusado
+2208,2208,Cartão de Crédito,Aprovado
+2209,2209,Boleto,Recusado
+2210,2210,Cartão de Crédito,Recusado
+2211,2211,PayPal,Aprovado
+2212,2212,PIX,Recusado
+2213,2213,Boleto,Aprovado
+2214,2214,PayPal,Aprovado
+2215,2215,Boleto,Recusado
+2216,2216,Boleto,Recusado
+2217,2217,PIX,Aprovado
+2218,2218,PayPal,Aprovado
+2219,2219,PayPal,Recusado
+2220,2220,PayPal,Recusado
+2221,2221,PayPal,Aprovado
+2222,2222,PayPal,Aprovado
+2223,2223,PayPal,Aprovado
+2224,2224,Boleto,Recusado
+2225,2225,PayPal,Recusado
+2226,2226,Boleto,Recusado
+2227,2227,PIX,Aprovado
+2228,2228,Boleto,Aprovado
+2229,2229,Boleto,Aprovado
+2230,2230,Cartão de Crédito,Recusado
+2231,2231,Boleto,Recusado
+2232,2232,Boleto,Recusado
+2233,2233,PIX,Aprovado
+2234,2234,Boleto,Recusado
+2235,2235,Cartão de Crédito,Recusado
+2236,2236,PayPal,Recusado
+2237,2237,PIX,Aprovado
+2238,2238,PIX,Aprovado
+2239,2239,Cartão de Crédito,Recusado
+2240,2240,PayPal,Recusado
+2241,2241,PIX,Aprovado
+2242,2242,Boleto,Recusado
+2243,2243,PayPal,Aprovado
+2244,2244,Boleto,Recusado
+2245,2245,Cartão de Crédito,Aprovado
+2246,2246,Boleto,Aprovado
+2247,2247,Cartão de Crédito,Aprovado
+2248,2248,Cartão de Crédito,Recusado
+2249,2249,Cartão de Crédito,Recusado
+2250,2250,PIX,Recusado
+2251,2251,Cartão de Crédito,Aprovado
+2252,2252,PayPal,Recusado
+2253,2253,PayPal,Recusado
+2254,2254,PayPal,Aprovado
+2255,2255,Boleto,Aprovado
+2256,2256,Boleto,Recusado
+2257,2257,PayPal,Aprovado
+2258,2258,PayPal,Aprovado
+2259,2259,PayPal,Aprovado
+2260,2260,PayPal,Aprovado
+2261,2261,PIX,Aprovado
+2262,2262,Cartão de Crédito,Recusado
+2263,2263,PIX,Recusado
+2264,2264,PayPal,Recusado
+2265,2265,PayPal,Recusado
+2266,2266,PayPal,Aprovado
+2267,2267,Cartão de Crédito,Recusado
+2268,2268,Boleto,Recusado
+2269,2269,PIX,Recusado
+2270,2270,PIX,Recusado
+2271,2271,Cartão de Crédito,Aprovado
+2272,2272,Boleto,Recusado
+2273,2273,Cartão de Crédito,Recusado
+2274,2274,PIX,Aprovado
+2275,2275,PayPal,Recusado
+2276,2276,PIX,Recusado
+2277,2277,PayPal,Aprovado
+2278,2278,PIX,Recusado
+2279,2279,PayPal,Aprovado
+2280,2280,PIX,Aprovado
+2281,2281,Cartão de Crédito,Aprovado
+2282,2282,PayPal,Recusado
+2283,2283,Cartão de Crédito,Recusado
+2284,2284,PIX,Recusado
+2285,2285,Cartão de Crédito,Aprovado
+2286,2286,PIX,Aprovado
+2287,2287,PIX,Aprovado
+2288,2288,PayPal,Recusado
+2289,2289,PIX,Aprovado
+2290,2290,PayPal,Aprovado
+2291,2291,Boleto,Aprovado
+2292,2292,Cartão de Crédito,Aprovado
+2293,2293,Boleto,Recusado
+2294,2294,Cartão de Crédito,Aprovado
+2295,2295,Cartão de Crédito,Aprovado
+2296,2296,PIX,Recusado
+2297,2297,Boleto,Recusado
+2298,2298,Boleto,Aprovado
+2299,2299,PIX,Aprovado
+2300,2300,PIX,Recusado
+2301,2301,Cartão de Crédito,Aprovado
+2302,2302,Cartão de Crédito,Recusado
+2303,2303,PayPal,Recusado
+2304,2304,Cartão de Crédito,Aprovado
+2305,2305,PIX,Recusado
+2306,2306,PIX,Aprovado
+2307,2307,PayPal,Aprovado
+2308,2308,Cartão de Crédito,Aprovado
+2309,2309,Cartão de Crédito,Recusado
+2310,2310,PayPal,Recusado
+2311,2311,PayPal,Recusado
+2312,2312,Boleto,Recusado
+2313,2313,Boleto,Aprovado
+2314,2314,PIX,Recusado
+2315,2315,PayPal,Aprovado
+2316,2316,Boleto,Aprovado
+2317,2317,PayPal,Aprovado
+2318,2318,PayPal,Recusado
+2319,2319,Boleto,Recusado
+2320,2320,PIX,Recusado
+2321,2321,Cartão de Crédito,Aprovado
+2322,2322,PIX,Aprovado
+2323,2323,PayPal,Recusado
+2324,2324,PIX,Recusado
+2325,2325,Cartão de Crédito,Recusado
+2326,2326,Cartão de Crédito,Aprovado
+2327,2327,PIX,Recusado
+2328,2328,PayPal,Recusado
+2329,2329,PayPal,Recusado
+2330,2330,Boleto,Aprovado
+2331,2331,PIX,Recusado
+2332,2332,Boleto,Aprovado
+2333,2333,Cartão de Crédito,Aprovado
+2334,2334,PIX,Recusado
+2335,2335,Boleto,Recusado
+2336,2336,Cartão de Crédito,Aprovado
+2337,2337,PIX,Recusado
+2338,2338,PIX,Aprovado
+2339,2339,Cartão de Crédito,Aprovado
+2340,2340,Cartão de Crédito,Aprovado
+2341,2341,PayPal,Aprovado
+2342,2342,Cartão de Crédito,Aprovado
+2343,2343,PayPal,Aprovado
+2344,2344,Cartão de Crédito,Recusado
+2345,2345,PayPal,Aprovado
+2346,2346,PayPal,Aprovado
+2347,2347,Cartão de Crédito,Recusado
+2348,2348,Boleto,Aprovado
+2349,2349,Cartão de Crédito,Recusado
+2350,2350,Boleto,Aprovado
+2351,2351,Boleto,Recusado
+2352,2352,PIX,Aprovado
+2353,2353,PayPal,Aprovado
+2354,2354,PayPal,Recusado
+2355,2355,PIX,Aprovado
+2356,2356,Cartão de Crédito,Recusado
+2357,2357,Cartão de Crédito,Aprovado
+2358,2358,Cartão de Crédito,Aprovado
+2359,2359,PIX,Aprovado
+2360,2360,Cartão de Crédito,Recusado
+2361,2361,Cartão de Crédito,Recusado
+2362,2362,PayPal,Aprovado
+2363,2363,Cartão de Crédito,Aprovado
+2364,2364,PayPal,Recusado
+2365,2365,Boleto,Recusado
+2366,2366,Cartão de Crédito,Aprovado
+2367,2367,PIX,Aprovado
+2368,2368,PIX,Aprovado
+2369,2369,PayPal,Aprovado
+2370,2370,PIX,Aprovado
+2371,2371,PayPal,Recusado
+2372,2372,PIX,Recusado
+2373,2373,Cartão de Crédito,Aprovado
+2374,2374,Boleto,Aprovado
+2375,2375,Cartão de Crédito,Recusado
+2376,2376,Boleto,Recusado
+2377,2377,PayPal,Recusado
+2378,2378,Cartão de Crédito,Aprovado
+2379,2379,PIX,Recusado
+2380,2380,Cartão de Crédito,Aprovado
+2381,2381,PayPal,Aprovado
+2382,2382,PIX,Aprovado
+2383,2383,Boleto,Recusado
+2384,2384,Boleto,Aprovado
+2385,2385,Cartão de Crédito,Recusado
+2386,2386,PIX,Recusado
+2387,2387,Boleto,Aprovado
+2388,2388,Boleto,Aprovado
+2389,2389,Boleto,Aprovado
+2390,2390,Boleto,Aprovado
+2391,2391,PIX,Recusado
+2392,2392,Boleto,Recusado
+2393,2393,Cartão de Crédito,Aprovado
+2394,2394,PayPal,Recusado
+2395,2395,Cartão de Crédito,Recusado
+2396,2396,Boleto,Aprovado
+2397,2397,PIX,Recusado
+2398,2398,Boleto,Recusado
+2399,2399,Boleto,Aprovado
+2400,2400,PIX,Aprovado
+2401,2401,Boleto,Aprovado
+2402,2402,PIX,Recusado
+2403,2403,Boleto,Aprovado
+2404,2404,Boleto,Recusado
+2405,2405,PIX,Aprovado
+2406,2406,Cartão de Crédito,Recusado
+2407,2407,Cartão de Crédito,Aprovado
+2408,2408,Cartão de Crédito,Recusado
+2409,2409,Cartão de Crédito,Aprovado
+2410,2410,Boleto,Aprovado
+2411,2411,Boleto,Recusado
+2412,2412,PayPal,Aprovado
+2413,2413,PayPal,Recusado
+2414,2414,Boleto,Recusado
+2415,2415,Cartão de Crédito,Aprovado
+2416,2416,Boleto,Recusado
+2417,2417,Boleto,Recusado
+2418,2418,PayPal,Aprovado
+2419,2419,PIX,Aprovado
+2420,2420,Boleto,Recusado
+2421,2421,PIX,Aprovado
+2422,2422,Cartão de Crédito,Recusado
+2423,2423,PIX,Aprovado
+2424,2424,Cartão de Crédito,Recusado
+2425,2425,Cartão de Crédito,Aprovado
+2426,2426,Boleto,Recusado
+2427,2427,Boleto,Recusado
+2428,2428,Cartão de Crédito,Aprovado
+2429,2429,PIX,Recusado
+2430,2430,Boleto,Recusado
+2431,2431,PIX,Recusado
+2432,2432,PayPal,Recusado
+2433,2433,PIX,Aprovado
+2434,2434,PIX,Recusado
+2435,2435,PayPal,Recusado
+2436,2436,PIX,Aprovado
+2437,2437,PIX,Aprovado
+2438,2438,Cartão de Crédito,Recusado
+2439,2439,Boleto,Recusado
+2440,2440,PIX,Aprovado
+2441,2441,PayPal,Aprovado
+2442,2442,PayPal,Recusado
+2443,2443,PIX,Aprovado
+2444,2444,Boleto,Recusado
+2445,2445,PIX,Aprovado
+2446,2446,Cartão de Crédito,Aprovado
+2447,2447,Boleto,Recusado
+2448,2448,PIX,Recusado
+2449,2449,PIX,Recusado
+2450,2450,PIX,Recusado
+2451,2451,PayPal,Aprovado
+2452,2452,PIX,Recusado
+2453,2453,PayPal,Recusado
+2454,2454,Boleto,Recusado
+2455,2455,PayPal,Recusado
+2456,2456,Boleto,Aprovado
+2457,2457,PIX,Recusado
+2458,2458,Boleto,Aprovado
+2459,2459,Boleto,Recusado
+2460,2460,Cartão de Crédito,Recusado
+2461,2461,Boleto,Aprovado
+2462,2462,PayPal,Recusado
+2463,2463,Cartão de Crédito,Aprovado
+2464,2464,PayPal,Recusado
+2465,2465,PayPal,Aprovado
+2466,2466,Cartão de Crédito,Recusado
+2467,2467,Boleto,Recusado
+2468,2468,PayPal,Recusado
+2469,2469,Cartão de Crédito,Recusado
+2470,2470,PIX,Aprovado
+2471,2471,PIX,Recusado
+2472,2472,PIX,Recusado
+2473,2473,Boleto,Aprovado
+2474,2474,PIX,Aprovado
+2475,2475,PayPal,Aprovado
+2476,2476,Boleto,Aprovado
+2477,2477,Cartão de Crédito,Recusado
+2478,2478,Cartão de Crédito,Recusado
+2479,2479,PayPal,Recusado
+2480,2480,PayPal,Recusado
+2481,2481,Cartão de Crédito,Aprovado
+2482,2482,Cartão de Crédito,Aprovado
+2483,2483,Cartão de Crédito,Recusado
+2484,2484,Cartão de Crédito,Recusado
+2485,2485,Cartão de Crédito,Aprovado
+2486,2486,Boleto,Recusado
+2487,2487,PayPal,Aprovado
+2488,2488,Boleto,Aprovado
+2489,2489,PIX,Recusado
+2490,2490,PayPal,Recusado
+2491,2491,Cartão de Crédito,Aprovado
+2492,2492,Boleto,Aprovado
+2493,2493,PayPal,Recusado
+2494,2494,Boleto,Aprovado
+2495,2495,PayPal,Aprovado
+2496,2496,PIX,Aprovado
+2497,2497,PIX,Recusado
+2498,2498,PIX,Aprovado
+2499,2499,PayPal,Recusado
+2500,2500,PayPal,Aprovado
+2501,2501,Boleto,Recusado
+2502,2502,PIX,Recusado
+2503,2503,PIX,Recusado
+2504,2504,PayPal,Aprovado
+2505,2505,Boleto,Recusado
+2506,2506,PIX,Aprovado
+2507,2507,PIX,Recusado
+2508,2508,PayPal,Recusado
+2509,2509,Cartão de Crédito,Aprovado
+2510,2510,Boleto,Aprovado
+2511,2511,Cartão de Crédito,Aprovado
+2512,2512,Cartão de Crédito,Aprovado
+2513,2513,PIX,Aprovado
+2514,2514,Boleto,Aprovado
+2515,2515,Boleto,Aprovado
+2516,2516,PIX,Aprovado
+2517,2517,Boleto,Recusado
+2518,2518,PIX,Recusado
+2519,2519,PIX,Aprovado
+2520,2520,PIX,Recusado
+2521,2521,Boleto,Recusado
+2522,2522,PayPal,Recusado
+2523,2523,PIX,Aprovado
+2524,2524,Cartão de Crédito,Aprovado
+2525,2525,Boleto,Aprovado
+2526,2526,Cartão de Crédito,Recusado
+2527,2527,Cartão de Crédito,Recusado
+2528,2528,PayPal,Recusado
+2529,2529,Boleto,Recusado
+2530,2530,PIX,Aprovado
+2531,2531,PayPal,Aprovado
+2532,2532,PIX,Recusado
+2533,2533,PIX,Recusado
+2534,2534,PayPal,Recusado
+2535,2535,PIX,Recusado
+2536,2536,Cartão de Crédito,Aprovado
+2537,2537,PIX,Aprovado
+2538,2538,PayPal,Aprovado
+2539,2539,PIX,Recusado
+2540,2540,Boleto,Aprovado
+2541,2541,Cartão de Crédito,Recusado
+2542,2542,PIX,Aprovado
+2543,2543,PIX,Aprovado
+2544,2544,PayPal,Aprovado
+2545,2545,Boleto,Recusado
+2546,2546,PIX,Aprovado
+2547,2547,PIX,Recusado
+2548,2548,PIX,Recusado
+2549,2549,PIX,Aprovado
+2550,2550,PIX,Aprovado
+2551,2551,PayPal,Recusado
+2552,2552,Boleto,Recusado
+2553,2553,Boleto,Aprovado
+2554,2554,PIX,Recusado
+2555,2555,PayPal,Aprovado
+2556,2556,PIX,Aprovado
+2557,2557,PIX,Recusado
+2558,2558,PIX,Aprovado
+2559,2559,PayPal,Recusado
+2560,2560,PayPal,Aprovado
+2561,2561,Cartão de Crédito,Recusado
+2562,2562,Cartão de Crédito,Recusado
+2563,2563,PIX,Recusado
+2564,2564,PIX,Recusado
+2565,2565,Boleto,Recusado
+2566,2566,PIX,Aprovado
+2567,2567,PIX,Aprovado
+2568,2568,PayPal,Aprovado
+2569,2569,PIX,Aprovado
+2570,2570,Cartão de Crédito,Recusado
+2571,2571,PayPal,Recusado
+2572,2572,PayPal,Aprovado
+2573,2573,Boleto,Recusado
+2574,2574,Boleto,Recusado
+2575,2575,PIX,Recusado
+2576,2576,PayPal,Aprovado
+2577,2577,PIX,Aprovado
+2578,2578,PayPal,Recusado
+2579,2579,Cartão de Crédito,Recusado
+2580,2580,Boleto,Aprovado
+2581,2581,Boleto,Aprovado
+2582,2582,Cartão de Crédito,Recusado
+2583,2583,Boleto,Recusado
+2584,2584,PIX,Recusado
+2585,2585,PIX,Aprovado
+2586,2586,PIX,Aprovado
+2587,2587,Boleto,Aprovado
+2588,2588,Boleto,Recusado
+2589,2589,PayPal,Recusado
+2590,2590,Boleto,Recusado
+2591,2591,Cartão de Crédito,Aprovado
+2592,2592,PIX,Aprovado
+2593,2593,Cartão de Crédito,Aprovado
+2594,2594,PayPal,Recusado
+2595,2595,Cartão de Crédito,Recusado
+2596,2596,PIX,Recusado
+2597,2597,Cartão de Crédito,Aprovado
+2598,2598,Cartão de Crédito,Recusado
+2599,2599,Cartão de Crédito,Aprovado
+2600,2600,PayPal,Aprovado
+2601,2601,PayPal,Recusado
+2602,2602,PayPal,Recusado
+2603,2603,PayPal,Recusado
+2604,2604,PIX,Recusado
+2605,2605,PIX,Recusado
+2606,2606,PayPal,Recusado
+2607,2607,Boleto,Recusado
+2608,2608,Cartão de Crédito,Aprovado
+2609,2609,PayPal,Aprovado
+2610,2610,PayPal,Recusado
+2611,2611,Boleto,Recusado
+2612,2612,Boleto,Aprovado
+2613,2613,Boleto,Recusado
+2614,2614,PIX,Recusado
+2615,2615,PayPal,Aprovado
+2616,2616,Cartão de Crédito,Aprovado
+2617,2617,Cartão de Crédito,Aprovado
+2618,2618,Boleto,Recusado
+2619,2619,PayPal,Aprovado
+2620,2620,Boleto,Aprovado
+2621,2621,Cartão de Crédito,Recusado
+2622,2622,PIX,Aprovado
+2623,2623,Boleto,Recusado
+2624,2624,PayPal,Aprovado
+2625,2625,PayPal,Recusado
+2626,2626,Cartão de Crédito,Aprovado
+2627,2627,PayPal,Recusado
+2628,2628,Boleto,Aprovado
+2629,2629,Boleto,Recusado
+2630,2630,PIX,Recusado
+2631,2631,PIX,Recusado
+2632,2632,PayPal,Aprovado
+2633,2633,PayPal,Recusado
+2634,2634,PIX,Aprovado
+2635,2635,PayPal,Aprovado
+2636,2636,PIX,Aprovado
+2637,2637,Cartão de Crédito,Recusado
+2638,2638,Cartão de Crédito,Aprovado
+2639,2639,Boleto,Aprovado
+2640,2640,PayPal,Recusado
+2641,2641,Cartão de Crédito,Recusado
+2642,2642,PayPal,Aprovado
+2643,2643,Cartão de Crédito,Aprovado
+2644,2644,Cartão de Crédito,Recusado
+2645,2645,PayPal,Recusado
+2646,2646,Boleto,Recusado
+2647,2647,Boleto,Recusado
+2648,2648,PIX,Recusado
+2649,2649,PayPal,Recusado
+2650,2650,PayPal,Recusado
+2651,2651,Boleto,Aprovado
+2652,2652,PayPal,Recusado
+2653,2653,PIX,Aprovado
+2654,2654,PIX,Recusado
+2655,2655,Boleto,Aprovado
+2656,2656,PIX,Aprovado
+2657,2657,Cartão de Crédito,Aprovado
+2658,2658,Cartão de Crédito,Aprovado
+2659,2659,PayPal,Recusado
+2660,2660,Cartão de Crédito,Aprovado
+2661,2661,PIX,Recusado
+2662,2662,Cartão de Crédito,Recusado
+2663,2663,PIX,Recusado
+2664,2664,Cartão de Crédito,Aprovado
+2665,2665,Cartão de Crédito,Recusado
+2666,2666,PayPal,Recusado
+2667,2667,Boleto,Recusado
+2668,2668,PayPal,Aprovado
+2669,2669,Cartão de Crédito,Aprovado
+2670,2670,Boleto,Recusado
+2671,2671,PayPal,Aprovado
+2672,2672,Boleto,Recusado
+2673,2673,PIX,Recusado
+2674,2674,Cartão de Crédito,Aprovado
+2675,2675,Boleto,Recusado
+2676,2676,PayPal,Recusado
+2677,2677,PayPal,Aprovado
+2678,2678,Cartão de Crédito,Recusado
+2679,2679,PayPal,Recusado
+2680,2680,PayPal,Recusado
+2681,2681,PIX,Aprovado
+2682,2682,Boleto,Aprovado
+2683,2683,Boleto,Recusado
+2684,2684,Cartão de Crédito,Recusado
+2685,2685,Cartão de Crédito,Recusado
+2686,2686,Boleto,Recusado
+2687,2687,PIX,Recusado
+2688,2688,Cartão de Crédito,Aprovado
+2689,2689,PIX,Recusado
+2690,2690,Cartão de Crédito,Aprovado
+2691,2691,Boleto,Recusado
+2692,2692,Boleto,Aprovado
+2693,2693,PayPal,Recusado
+2694,2694,Cartão de Crédito,Aprovado
+2695,2695,Cartão de Crédito,Aprovado
+2696,2696,PIX,Recusado
+2697,2697,PayPal,Aprovado
+2698,2698,Boleto,Aprovado
+2699,2699,Cartão de Crédito,Aprovado
+2700,2700,PayPal,Aprovado
+2701,2701,PIX,Aprovado
+2702,2702,PayPal,Aprovado
+2703,2703,PIX,Recusado
+2704,2704,PIX,Recusado
+2705,2705,PayPal,Aprovado
+2706,2706,PIX,Aprovado
+2707,2707,PIX,Recusado
+2708,2708,Cartão de Crédito,Recusado
+2709,2709,PIX,Aprovado
+2710,2710,PIX,Recusado
+2711,2711,Cartão de Crédito,Recusado
+2712,2712,PayPal,Aprovado
+2713,2713,PIX,Recusado
+2714,2714,PIX,Recusado
+2715,2715,PIX,Recusado
+2716,2716,Boleto,Aprovado
+2717,2717,PIX,Recusado
+2718,2718,Boleto,Aprovado
+2719,2719,Cartão de Crédito,Aprovado
+2720,2720,Boleto,Aprovado
+2721,2721,PIX,Recusado
+2722,2722,Cartão de Crédito,Recusado
+2723,2723,PayPal,Aprovado
+2724,2724,PIX,Aprovado
+2725,2725,Boleto,Aprovado
+2726,2726,PayPal,Aprovado
+2727,2727,Cartão de Crédito,Recusado
+2728,2728,Cartão de Crédito,Recusado
+2729,2729,PayPal,Aprovado
+2730,2730,Cartão de Crédito,Recusado
+2731,2731,Boleto,Recusado
+2732,2732,Boleto,Aprovado
+2733,2733,Cartão de Crédito,Aprovado
+2734,2734,Cartão de Crédito,Aprovado
+2735,2735,PayPal,Aprovado
+2736,2736,PayPal,Aprovado
+2737,2737,PIX,Recusado
+2738,2738,Cartão de Crédito,Recusado
+2739,2739,Cartão de Crédito,Aprovado
+2740,2740,PIX,Recusado
+2741,2741,Boleto,Aprovado
+2742,2742,PIX,Aprovado
+2743,2743,Boleto,Recusado
+2744,2744,PayPal,Aprovado
+2745,2745,Boleto,Recusado
+2746,2746,PIX,Recusado
+2747,2747,PIX,Recusado
+2748,2748,Cartão de Crédito,Aprovado
+2749,2749,Cartão de Crédito,Aprovado
+2750,2750,PayPal,Aprovado
+2751,2751,PIX,Recusado
+2752,2752,Cartão de Crédito,Recusado
+2753,2753,Boleto,Aprovado
+2754,2754,PIX,Aprovado
+2755,2755,Boleto,Aprovado
+2756,2756,PIX,Aprovado
+2757,2757,PIX,Aprovado
+2758,2758,PayPal,Aprovado
+2759,2759,PIX,Recusado
+2760,2760,PayPal,Recusado
+2761,2761,PayPal,Aprovado
+2762,2762,PIX,Recusado
+2763,2763,PIX,Recusado
+2764,2764,PIX,Recusado
+2765,2765,Boleto,Aprovado
+2766,2766,Cartão de Crédito,Aprovado
+2767,2767,Boleto,Aprovado
+2768,2768,PayPal,Recusado
+2769,2769,PIX,Aprovado
+2770,2770,PayPal,Aprovado
+2771,2771,PayPal,Recusado
+2772,2772,Boleto,Aprovado
+2773,2773,Boleto,Recusado
+2774,2774,PIX,Recusado
+2775,2775,PayPal,Recusado
+2776,2776,PayPal,Recusado
+2777,2777,PIX,Aprovado
+2778,2778,PayPal,Aprovado
+2779,2779,Cartão de Crédito,Recusado
+2780,2780,PIX,Recusado
+2781,2781,PIX,Aprovado
+2782,2782,PIX,Recusado
+2783,2783,Cartão de Crédito,Recusado
+2784,2784,PayPal,Recusado
+2785,2785,Cartão de Crédito,Aprovado
+2786,2786,PayPal,Recusado
+2787,2787,PIX,Aprovado
+2788,2788,PIX,Recusado
+2789,2789,PIX,Aprovado
+2790,2790,PIX,Recusado
+2791,2791,PayPal,Aprovado
+2792,2792,PayPal,Recusado
+2793,2793,PIX,Recusado
+2794,2794,Boleto,Recusado
+2795,2795,PIX,Recusado
+2796,2796,Boleto,Aprovado
+2797,2797,PIX,Recusado
+2798,2798,Boleto,Aprovado
+2799,2799,PIX,Aprovado
+2800,2800,Cartão de Crédito,Aprovado
+2801,2801,Cartão de Crédito,Recusado
+2802,2802,PIX,Aprovado
+2803,2803,Cartão de Crédito,Aprovado
+2804,2804,Boleto,Recusado
+2805,2805,PayPal,Recusado
+2806,2806,PayPal,Aprovado
+2807,2807,Cartão de Crédito,Aprovado
+2808,2808,Boleto,Recusado
+2809,2809,Cartão de Crédito,Recusado
+2810,2810,Cartão de Crédito,Aprovado
+2811,2811,PayPal,Aprovado
+2812,2812,Cartão de Crédito,Aprovado
+2813,2813,Cartão de Crédito,Aprovado
+2814,2814,PIX,Recusado
+2815,2815,Boleto,Aprovado
+2816,2816,PIX,Recusado
+2817,2817,PayPal,Aprovado
+2818,2818,PayPal,Aprovado
+2819,2819,PIX,Recusado
+2820,2820,Boleto,Aprovado
+2821,2821,Boleto,Aprovado
+2822,2822,PayPal,Aprovado
+2823,2823,PayPal,Recusado
+2824,2824,Boleto,Recusado
+2825,2825,Boleto,Aprovado
+2826,2826,PayPal,Recusado
+2827,2827,Cartão de Crédito,Recusado
+2828,2828,PIX,Recusado
+2829,2829,Boleto,Aprovado
+2830,2830,Boleto,Recusado
+2831,2831,Cartão de Crédito,Aprovado
+2832,2832,Cartão de Crédito,Recusado
+2833,2833,Cartão de Crédito,Aprovado
+2834,2834,Boleto,Recusado
+2835,2835,PIX,Aprovado
+2836,2836,PayPal,Aprovado
+2837,2837,PIX,Aprovado
+2838,2838,PIX,Recusado
+2839,2839,Boleto,Aprovado
+2840,2840,PayPal,Recusado
+2841,2841,PIX,Aprovado
+2842,2842,PayPal,Recusado
+2843,2843,Boleto,Recusado
+2844,2844,Cartão de Crédito,Aprovado
+2845,2845,Boleto,Aprovado
+2846,2846,PIX,Recusado
+2847,2847,PIX,Aprovado
+2848,2848,PayPal,Recusado
+2849,2849,PayPal,Recusado
+2850,2850,Boleto,Recusado
+2851,2851,Boleto,Aprovado
+2852,2852,Cartão de Crédito,Aprovado
+2853,2853,PIX,Recusado
+2854,2854,PayPal,Aprovado
+2855,2855,PayPal,Aprovado
+2856,2856,Cartão de Crédito,Aprovado
+2857,2857,Cartão de Crédito,Aprovado
+2858,2858,Cartão de Crédito,Recusado
+2859,2859,Boleto,Recusado
+2860,2860,PayPal,Aprovado
+2861,2861,Boleto,Recusado
+2862,2862,Cartão de Crédito,Recusado
+2863,2863,PIX,Aprovado
+2864,2864,PIX,Recusado
+2865,2865,Boleto,Recusado
+2866,2866,PayPal,Aprovado
+2867,2867,PayPal,Aprovado
+2868,2868,Cartão de Crédito,Recusado
+2869,2869,PIX,Recusado
+2870,2870,PIX,Recusado
+2871,2871,Boleto,Aprovado
+2872,2872,PayPal,Recusado
+2873,2873,PIX,Aprovado
+2874,2874,Cartão de Crédito,Recusado
+2875,2875,PayPal,Recusado
+2876,2876,PIX,Aprovado
+2877,2877,PIX,Aprovado
+2878,2878,PayPal,Recusado
+2879,2879,PayPal,Aprovado
+2880,2880,PIX,Recusado
+2881,2881,PayPal,Aprovado
+2882,2882,Cartão de Crédito,Aprovado
+2883,2883,PIX,Aprovado
+2884,2884,Cartão de Crédito,Recusado
+2885,2885,PayPal,Recusado
+2886,2886,PIX,Recusado
+2887,2887,PayPal,Recusado
+2888,2888,PayPal,Aprovado
+2889,2889,Boleto,Recusado
+2890,2890,PIX,Aprovado
+2891,2891,Cartão de Crédito,Aprovado
+2892,2892,Boleto,Recusado
+2893,2893,Cartão de Crédito,Aprovado
+2894,2894,Cartão de Crédito,Aprovado
+2895,2895,PayPal,Recusado
+2896,2896,PIX,Recusado
+2897,2897,Boleto,Recusado
+2898,2898,Cartão de Crédito,Aprovado
+2899,2899,Cartão de Crédito,Aprovado
+2900,2900,PIX,Aprovado
+2901,2901,Boleto,Recusado
+2902,2902,Cartão de Crédito,Recusado
+2903,2903,PIX,Aprovado
+2904,2904,Cartão de Crédito,Recusado
+2905,2905,PIX,Recusado
+2906,2906,Cartão de Crédito,Recusado
+2907,2907,Boleto,Aprovado
+2908,2908,PayPal,Recusado
+2909,2909,Boleto,Aprovado
+2910,2910,Boleto,Aprovado
+2911,2911,PayPal,Aprovado
+2912,2912,PIX,Recusado
+2913,2913,Cartão de Crédito,Aprovado
+2914,2914,PayPal,Aprovado
+2915,2915,Boleto,Recusado
+2916,2916,PIX,Aprovado
+2917,2917,PIX,Recusado
+2918,2918,Cartão de Crédito,Recusado
+2919,2919,PayPal,Recusado
+2920,2920,PayPal,Recusado
+2921,2921,PayPal,Aprovado
+2922,2922,PayPal,Recusado
+2923,2923,PIX,Recusado
+2924,2924,Boleto,Aprovado
+2925,2925,PIX,Aprovado
+2926,2926,Cartão de Crédito,Aprovado
+2927,2927,Cartão de Crédito,Aprovado
+2928,2928,PIX,Recusado
+2929,2929,PayPal,Aprovado
+2930,2930,Cartão de Crédito,Recusado
+2931,2931,Boleto,Aprovado
+2932,2932,Cartão de Crédito,Aprovado
+2933,2933,PIX,Recusado
+2934,2934,PayPal,Aprovado
+2935,2935,PayPal,Aprovado
+2936,2936,PIX,Recusado
+2937,2937,Cartão de Crédito,Aprovado
+2938,2938,Cartão de Crédito,Recusado
+2939,2939,Boleto,Aprovado
+2940,2940,PayPal,Recusado
+2941,2941,PIX,Recusado
+2942,2942,PayPal,Recusado
+2943,2943,Cartão de Crédito,Recusado
+2944,2944,Cartão de Crédito,Recusado
+2945,2945,PayPal,Recusado
+2946,2946,PayPal,Aprovado
+2947,2947,PayPal,Aprovado
+2948,2948,PayPal,Aprovado
+2949,2949,Cartão de Crédito,Aprovado
+2950,2950,PIX,Recusado
+2951,2951,PIX,Recusado
+2952,2952,Boleto,Recusado
+2953,2953,Cartão de Crédito,Recusado
+2954,2954,Cartão de Crédito,Recusado
+2955,2955,Cartão de Crédito,Recusado
+2956,2956,PIX,Recusado
+2957,2957,Boleto,Recusado
+2958,2958,PayPal,Aprovado
+2959,2959,PIX,Recusado
+2960,2960,PIX,Aprovado
+2961,2961,Cartão de Crédito,Aprovado
+2962,2962,Cartão de Crédito,Recusado
+2963,2963,Boleto,Aprovado
+2964,2964,Boleto,Recusado
+2965,2965,Boleto,Aprovado
+2966,2966,Cartão de Crédito,Aprovado
+2967,2967,PIX,Recusado
+2968,2968,Cartão de Crédito,Recusado
+2969,2969,PIX,Aprovado
+2970,2970,PIX,Aprovado
+2971,2971,PIX,Aprovado
+2972,2972,Cartão de Crédito,Aprovado
+2973,2973,Boleto,Recusado
+2974,2974,Cartão de Crédito,Recusado
+2975,2975,PayPal,Recusado
+2976,2976,PIX,Aprovado
+2977,2977,PIX,Aprovado
+2978,2978,Boleto,Recusado
+2979,2979,Boleto,Aprovado
+2980,2980,PIX,Recusado
+2981,2981,Boleto,Aprovado
+2982,2982,PIX,Aprovado
+2983,2983,Boleto,Aprovado
+2984,2984,PayPal,Aprovado
+2985,2985,Boleto,Aprovado
+2986,2986,PayPal,Aprovado
+2987,2987,PayPal,Recusado
+2988,2988,PIX,Aprovado
+2989,2989,Boleto,Recusado
+2990,2990,PayPal,Recusado
+2991,2991,Boleto,Aprovado
+2992,2992,Cartão de Crédito,Aprovado
+2993,2993,Cartão de Crédito,Aprovado
+2994,2994,PIX,Aprovado
+2995,2995,PIX,Aprovado
+2996,2996,PayPal,Recusado
+2997,2997,Boleto,Aprovado
+2998,2998,Boleto,Recusado
+2999,2999,Cartão de Crédito,Recusado
+3000,3000,PayPal,Aprovado
+3001,3001,Cartão de Crédito,Recusado
+3002,3002,Cartão de Crédito,Recusado
+3003,3003,PIX,Recusado
+3004,3004,Boleto,Recusado
+3005,3005,Boleto,Aprovado
+3006,3006,Cartão de Crédito,Aprovado
+3007,3007,PayPal,Recusado
+3008,3008,PayPal,Recusado
+3009,3009,Cartão de Crédito,Recusado
+3010,3010,Cartão de Crédito,Aprovado
+3011,3011,Cartão de Crédito,Recusado
+3012,3012,PIX,Recusado
+3013,3013,PayPal,Recusado
+3014,3014,Cartão de Crédito,Recusado
+3015,3015,Boleto,Recusado
+3016,3016,PIX,Recusado
+3017,3017,Boleto,Recusado
+3018,3018,PayPal,Aprovado
+3019,3019,Boleto,Aprovado
+3020,3020,PIX,Aprovado
+3021,3021,PayPal,Aprovado
+3022,3022,PayPal,Recusado
+3023,3023,PIX,Aprovado
+3024,3024,PIX,Recusado
+3025,3025,Cartão de Crédito,Recusado
+3026,3026,Boleto,Recusado
+3027,3027,Boleto,Aprovado
+3028,3028,PIX,Recusado
+3029,3029,PIX,Recusado
+3030,3030,Boleto,Recusado
+3031,3031,Cartão de Crédito,Aprovado
+3032,3032,PayPal,Recusado
+3033,3033,PayPal,Aprovado
+3034,3034,Boleto,Aprovado
+3035,3035,Cartão de Crédito,Aprovado
+3036,3036,PIX,Recusado
+3037,3037,PayPal,Recusado
+3038,3038,PayPal,Recusado
+3039,3039,Boleto,Recusado
+3040,3040,Boleto,Recusado
+3041,3041,PayPal,Recusado
+3042,3042,Boleto,Aprovado
+3043,3043,Boleto,Recusado
+3044,3044,PayPal,Aprovado
+3045,3045,PayPal,Aprovado
+3046,3046,Cartão de Crédito,Recusado
+3047,3047,PIX,Aprovado
+3048,3048,PIX,Aprovado
+3049,3049,Boleto,Recusado
+3050,3050,Boleto,Aprovado
+3051,3051,Cartão de Crédito,Aprovado
+3052,3052,PayPal,Recusado
+3053,3053,Cartão de Crédito,Aprovado
+3054,3054,Cartão de Crédito,Aprovado
+3055,3055,Boleto,Recusado
+3056,3056,PayPal,Aprovado
+3057,3057,Boleto,Aprovado
+3058,3058,Boleto,Aprovado
+3059,3059,Cartão de Crédito,Aprovado
+3060,3060,Cartão de Crédito,Recusado
+3061,3061,Boleto,Aprovado
+3062,3062,PIX,Aprovado
+3063,3063,PIX,Aprovado
+3064,3064,PayPal,Aprovado
+3065,3065,Boleto,Aprovado
+3066,3066,PayPal,Recusado
+3067,3067,Boleto,Recusado
+3068,3068,Boleto,Aprovado
+3069,3069,Boleto,Aprovado
+3070,3070,Cartão de Crédito,Recusado
+3071,3071,PayPal,Aprovado
+3072,3072,PayPal,Aprovado
+3073,3073,PayPal,Recusado
+3074,3074,Cartão de Crédito,Aprovado
+3075,3075,PayPal,Aprovado
+3076,3076,Boleto,Aprovado
+3077,3077,PayPal,Aprovado
+3078,3078,Boleto,Recusado
+3079,3079,Cartão de Crédito,Recusado
+3080,3080,PIX,Aprovado
+3081,3081,Boleto,Aprovado
+3082,3082,PayPal,Aprovado
+3083,3083,Cartão de Crédito,Aprovado
+3084,3084,PayPal,Recusado
+3085,3085,Boleto,Aprovado
+3086,3086,Cartão de Crédito,Aprovado
+3087,3087,Boleto,Aprovado
+3088,3088,Cartão de Crédito,Aprovado
+3089,3089,Cartão de Crédito,Recusado
+3090,3090,Boleto,Aprovado
+3091,3091,Boleto,Aprovado
+3092,3092,PayPal,Recusado
+3093,3093,Cartão de Crédito,Aprovado
+3094,3094,Cartão de Crédito,Aprovado
+3095,3095,Boleto,Recusado
+3096,3096,PIX,Recusado
+3097,3097,PayPal,Recusado
+3098,3098,PayPal,Recusado
+3099,3099,Cartão de Crédito,Recusado
+3100,3100,PayPal,Recusado
+3101,3101,PayPal,Recusado
+3102,3102,Boleto,Recusado
+3103,3103,PIX,Recusado
+3104,3104,Boleto,Aprovado
+3105,3105,PIX,Recusado
+3106,3106,Cartão de Crédito,Aprovado
+3107,3107,Boleto,Recusado
+3108,3108,Boleto,Recusado
+3109,3109,Cartão de Crédito,Aprovado
+3110,3110,PayPal,Aprovado
+3111,3111,Cartão de Crédito,Recusado
+3112,3112,PayPal,Aprovado
+3113,3113,Boleto,Recusado
+3114,3114,Boleto,Aprovado
+3115,3115,PIX,Recusado
+3116,3116,PayPal,Aprovado
+3117,3117,Boleto,Recusado
+3118,3118,Cartão de Crédito,Recusado
+3119,3119,Boleto,Aprovado
+3120,3120,Boleto,Recusado
+3121,3121,Cartão de Crédito,Aprovado
+3122,3122,Cartão de Crédito,Recusado
+3123,3123,Boleto,Recusado
+3124,3124,PIX,Aprovado
+3125,3125,PIX,Aprovado
+3126,3126,Boleto,Aprovado
+3127,3127,PIX,Aprovado
+3128,3128,Cartão de Crédito,Aprovado
+3129,3129,PayPal,Aprovado
+3130,3130,Boleto,Aprovado
+3131,3131,PIX,Aprovado
+3132,3132,Boleto,Recusado
+3133,3133,PayPal,Aprovado
+3134,3134,PayPal,Recusado
+3135,3135,PayPal,Recusado
+3136,3136,Cartão de Crédito,Aprovado
+3137,3137,PayPal,Recusado
+3138,3138,PIX,Aprovado
+3139,3139,PIX,Aprovado
+3140,3140,PIX,Recusado
+3141,3141,Cartão de Crédito,Recusado
+3142,3142,PIX,Aprovado
+3143,3143,Boleto,Recusado
+3144,3144,PayPal,Aprovado
+3145,3145,Cartão de Crédito,Aprovado
+3146,3146,Cartão de Crédito,Recusado
+3147,3147,Boleto,Recusado
+3148,3148,Boleto,Aprovado
+3149,3149,PIX,Recusado
+3150,3150,Boleto,Aprovado
+3151,3151,PIX,Aprovado
+3152,3152,Cartão de Crédito,Aprovado
+3153,3153,Cartão de Crédito,Recusado
+3154,3154,PayPal,Recusado
+3155,3155,Cartão de Crédito,Aprovado
+3156,3156,PayPal,Recusado
+3157,3157,PIX,Aprovado
+3158,3158,Boleto,Aprovado
+3159,3159,PayPal,Recusado
+3160,3160,Cartão de Crédito,Aprovado
+3161,3161,PIX,Aprovado
+3162,3162,Boleto,Recusado
+3163,3163,Boleto,Recusado
+3164,3164,PIX,Aprovado
+3165,3165,Cartão de Crédito,Recusado
+3166,3166,Boleto,Aprovado
+3167,3167,Cartão de Crédito,Aprovado
+3168,3168,Cartão de Crédito,Recusado
+3169,3169,Boleto,Aprovado
+3170,3170,PIX,Aprovado
+3171,3171,PayPal,Recusado
+3172,3172,PayPal,Aprovado
+3173,3173,Boleto,Aprovado
+3174,3174,Cartão de Crédito,Aprovado
+3175,3175,Boleto,Aprovado
+3176,3176,PayPal,Aprovado
+3177,3177,PIX,Aprovado
+3178,3178,PIX,Aprovado
+3179,3179,Boleto,Recusado
+3180,3180,Boleto,Aprovado
+3181,3181,Cartão de Crédito,Recusado
+3182,3182,PayPal,Recusado
+3183,3183,PayPal,Aprovado
+3184,3184,PayPal,Aprovado
+3185,3185,Cartão de Crédito,Recusado
+3186,3186,Cartão de Crédito,Aprovado
+3187,3187,PIX,Aprovado
+3188,3188,Boleto,Aprovado
+3189,3189,PayPal,Aprovado
+3190,3190,Cartão de Crédito,Aprovado
+3191,3191,Cartão de Crédito,Aprovado
+3192,3192,PayPal,Recusado
+3193,3193,Boleto,Recusado
+3194,3194,Cartão de Crédito,Aprovado
+3195,3195,PIX,Recusado
+3196,3196,Cartão de Crédito,Recusado
+3197,3197,PayPal,Aprovado
+3198,3198,Boleto,Aprovado
+3199,3199,Cartão de Crédito,Aprovado
+3200,3200,PIX,Recusado
+3201,3201,Cartão de Crédito,Recusado
+3202,3202,Cartão de Crédito,Aprovado
+3203,3203,Cartão de Crédito,Recusado
+3204,3204,PayPal,Aprovado
+3205,3205,Boleto,Aprovado
+3206,3206,PIX,Aprovado
+3207,3207,PIX,Aprovado
+3208,3208,Boleto,Aprovado
+3209,3209,PIX,Aprovado
+3210,3210,Boleto,Aprovado
+3211,3211,Boleto,Aprovado
+3212,3212,Boleto,Aprovado
+3213,3213,PIX,Aprovado
+3214,3214,PIX,Aprovado
+3215,3215,Cartão de Crédito,Recusado
+3216,3216,Cartão de Crédito,Aprovado
+3217,3217,Boleto,Aprovado
+3218,3218,Cartão de Crédito,Aprovado
+3219,3219,Cartão de Crédito,Aprovado
+3220,3220,PIX,Recusado
+3221,3221,PIX,Recusado
+3222,3222,PayPal,Aprovado
+3223,3223,Boleto,Recusado
+3224,3224,Boleto,Aprovado
+3225,3225,Cartão de Crédito,Recusado
+3226,3226,Boleto,Aprovado
+3227,3227,Boleto,Recusado
+3228,3228,PayPal,Aprovado
+3229,3229,Boleto,Aprovado
+3230,3230,Boleto,Aprovado
+3231,3231,Cartão de Crédito,Recusado
+3232,3232,PIX,Recusado
+3233,3233,PayPal,Recusado
+3234,3234,PayPal,Recusado
+3235,3235,PIX,Aprovado
+3236,3236,Boleto,Recusado
+3237,3237,Cartão de Crédito,Aprovado
+3238,3238,Cartão de Crédito,Recusado
+3239,3239,Cartão de Crédito,Recusado
+3240,3240,PIX,Aprovado
+3241,3241,Cartão de Crédito,Aprovado
+3242,3242,Cartão de Crédito,Aprovado
+3243,3243,Boleto,Recusado
+3244,3244,PayPal,Recusado
+3245,3245,Boleto,Aprovado
+3246,3246,Cartão de Crédito,Aprovado
+3247,3247,PayPal,Recusado
+3248,3248,Boleto,Recusado
+3249,3249,Cartão de Crédito,Aprovado
+3250,3250,Cartão de Crédito,Recusado
+3251,3251,PayPal,Recusado
+3252,3252,PayPal,Recusado
+3253,3253,Cartão de Crédito,Recusado
+3254,3254,Cartão de Crédito,Recusado
+3255,3255,PIX,Aprovado
+3256,3256,Cartão de Crédito,Aprovado
+3257,3257,PIX,Recusado
+3258,3258,PIX,Aprovado
+3259,3259,Boleto,Aprovado
+3260,3260,PayPal,Recusado
+3261,3261,PIX,Recusado
+3262,3262,Boleto,Aprovado
+3263,3263,PIX,Recusado
+3264,3264,PIX,Aprovado
+3265,3265,Cartão de Crédito,Aprovado
+3266,3266,Boleto,Recusado
+3267,3267,Cartão de Crédito,Aprovado
+3268,3268,Boleto,Recusado
+3269,3269,Boleto,Aprovado
+3270,3270,PIX,Aprovado
+3271,3271,Boleto,Aprovado
+3272,3272,Cartão de Crédito,Aprovado
+3273,3273,PIX,Recusado
+3274,3274,PayPal,Aprovado
+3275,3275,PIX,Aprovado
+3276,3276,PayPal,Recusado
+3277,3277,Cartão de Crédito,Aprovado
+3278,3278,PIX,Recusado
+3279,3279,PayPal,Recusado
+3280,3280,PIX,Aprovado
+3281,3281,PIX,Recusado
+3282,3282,PayPal,Recusado
+3283,3283,Boleto,Recusado
+3284,3284,PayPal,Aprovado
+3285,3285,Cartão de Crédito,Aprovado
+3286,3286,Cartão de Crédito,Recusado
+3287,3287,PIX,Aprovado
+3288,3288,Cartão de Crédito,Aprovado
+3289,3289,Cartão de Crédito,Recusado
+3290,3290,PayPal,Recusado
+3291,3291,Boleto,Aprovado
+3292,3292,Cartão de Crédito,Recusado
+3293,3293,PIX,Aprovado
+3294,3294,PayPal,Recusado
+3295,3295,Cartão de Crédito,Recusado
+3296,3296,Cartão de Crédito,Aprovado
+3297,3297,PayPal,Aprovado
+3298,3298,Boleto,Aprovado
+3299,3299,PIX,Aprovado
+3300,3300,PIX,Aprovado
+3301,3301,PayPal,Recusado
+3302,3302,Cartão de Crédito,Recusado
+3303,3303,Boleto,Aprovado
+3304,3304,PayPal,Recusado
+3305,3305,Boleto,Aprovado
+3306,3306,Cartão de Crédito,Recusado
+3307,3307,PayPal,Aprovado
+3308,3308,Boleto,Recusado
+3309,3309,PayPal,Aprovado
+3310,3310,PayPal,Recusado
+3311,3311,Cartão de Crédito,Recusado
+3312,3312,Cartão de Crédito,Recusado
+3313,3313,PayPal,Aprovado
+3314,3314,Cartão de Crédito,Recusado
+3315,3315,Boleto,Recusado
+3316,3316,Cartão de Crédito,Recusado
+3317,3317,PayPal,Aprovado
+3318,3318,PIX,Aprovado
+3319,3319,Boleto,Aprovado
+3320,3320,Cartão de Crédito,Aprovado
+3321,3321,PayPal,Aprovado
+3322,3322,PIX,Aprovado
+3323,3323,Boleto,Aprovado
+3324,3324,PayPal,Aprovado
+3325,3325,Cartão de Crédito,Aprovado
+3326,3326,PIX,Aprovado
+3327,3327,Cartão de Crédito,Aprovado
+3328,3328,Boleto,Recusado
+3329,3329,PayPal,Recusado
+3330,3330,Cartão de Crédito,Recusado
+3331,3331,PIX,Aprovado
+3332,3332,Boleto,Recusado
+3333,3333,PIX,Recusado
+3334,3334,Cartão de Crédito,Aprovado
+3335,3335,PIX,Recusado
+3336,3336,Boleto,Recusado
+3337,3337,Boleto,Aprovado
+3338,3338,Boleto,Recusado
+3339,3339,Cartão de Crédito,Aprovado
+3340,3340,PayPal,Recusado
+3341,3341,PayPal,Aprovado
+3342,3342,Boleto,Recusado
+3343,3343,Cartão de Crédito,Recusado
+3344,3344,Boleto,Aprovado
+3345,3345,Boleto,Recusado
+3346,3346,PayPal,Aprovado
+3347,3347,PayPal,Aprovado
+3348,3348,PIX,Aprovado
+3349,3349,Cartão de Crédito,Recusado
+3350,3350,PayPal,Recusado
+3351,3351,Cartão de Crédito,Aprovado
+3352,3352,Boleto,Aprovado
+3353,3353,PayPal,Recusado
+3354,3354,Boleto,Recusado
+3355,3355,PayPal,Recusado
+3356,3356,Cartão de Crédito,Recusado
+3357,3357,Boleto,Aprovado
+3358,3358,PIX,Aprovado
+3359,3359,Boleto,Recusado
+3360,3360,PayPal,Recusado
+3361,3361,PIX,Recusado
+3362,3362,PIX,Recusado
+3363,3363,Boleto,Aprovado
+3364,3364,PIX,Recusado
+3365,3365,Boleto,Recusado
+3366,3366,PayPal,Aprovado
+3367,3367,PayPal,Recusado
+3368,3368,Cartão de Crédito,Recusado
+3369,3369,PIX,Aprovado
+3370,3370,Cartão de Crédito,Aprovado
+3371,3371,Boleto,Recusado
+3372,3372,PayPal,Recusado
+3373,3373,PIX,Recusado
+3374,3374,PIX,Aprovado
+3375,3375,PIX,Aprovado
+3376,3376,PIX,Aprovado
+3377,3377,PayPal,Aprovado
+3378,3378,PIX,Recusado
+3379,3379,PayPal,Aprovado
+3380,3380,Boleto,Aprovado
+3381,3381,PIX,Aprovado
+3382,3382,PayPal,Recusado
+3383,3383,Cartão de Crédito,Aprovado
+3384,3384,Cartão de Crédito,Aprovado
+3385,3385,PayPal,Recusado
+3386,3386,PayPal,Recusado
+3387,3387,Cartão de Crédito,Aprovado
+3388,3388,Boleto,Recusado
+3389,3389,PayPal,Aprovado
+3390,3390,Boleto,Aprovado
+3391,3391,PIX,Aprovado
+3392,3392,PIX,Recusado
+3393,3393,Cartão de Crédito,Recusado
+3394,3394,PIX,Aprovado
+3395,3395,Boleto,Recusado
+3396,3396,PayPal,Aprovado
+3397,3397,Boleto,Recusado
+3398,3398,PayPal,Aprovado
+3399,3399,Cartão de Crédito,Aprovado
+3400,3400,PayPal,Recusado
+3401,3401,Boleto,Recusado
+3402,3402,PIX,Aprovado
+3403,3403,Boleto,Aprovado
+3404,3404,PayPal,Recusado
+3405,3405,Cartão de Crédito,Aprovado
+3406,3406,Boleto,Aprovado
+3407,3407,PIX,Recusado
+3408,3408,Cartão de Crédito,Aprovado
+3409,3409,PIX,Aprovado
+3410,3410,PIX,Aprovado
+3411,3411,Boleto,Aprovado
+3412,3412,Boleto,Recusado
+3413,3413,PIX,Aprovado
+3414,3414,PayPal,Recusado
+3415,3415,Cartão de Crédito,Aprovado
+3416,3416,Boleto,Aprovado
+3417,3417,PayPal,Recusado
+3418,3418,Boleto,Aprovado
+3419,3419,Cartão de Crédito,Aprovado
+3420,3420,Cartão de Crédito,Recusado
+3421,3421,PayPal,Aprovado
+3422,3422,Cartão de Crédito,Recusado
+3423,3423,Cartão de Crédito,Recusado
+3424,3424,Boleto,Recusado
+3425,3425,PayPal,Recusado
+3426,3426,Cartão de Crédito,Aprovado
+3427,3427,Boleto,Aprovado
+3428,3428,Boleto,Aprovado
+3429,3429,Boleto,Recusado
+3430,3430,Boleto,Recusado
+3431,3431,Cartão de Crédito,Recusado
+3432,3432,Boleto,Aprovado
+3433,3433,PayPal,Aprovado
+3434,3434,PayPal,Recusado
+3435,3435,Boleto,Aprovado
+3436,3436,PIX,Aprovado
+3437,3437,Boleto,Aprovado
+3438,3438,Boleto,Recusado
+3439,3439,Cartão de Crédito,Recusado
+3440,3440,Cartão de Crédito,Recusado
+3441,3441,PayPal,Recusado
+3442,3442,PIX,Recusado
+3443,3443,Boleto,Recusado
+3444,3444,PayPal,Aprovado
+3445,3445,Cartão de Crédito,Aprovado
+3446,3446,Cartão de Crédito,Aprovado
+3447,3447,Cartão de Crédito,Recusado
+3448,3448,Cartão de Crédito,Recusado
+3449,3449,PIX,Aprovado
+3450,3450,Cartão de Crédito,Aprovado
+3451,3451,Boleto,Aprovado
+3452,3452,PIX,Aprovado
+3453,3453,Boleto,Recusado
+3454,3454,Boleto,Recusado
+3455,3455,Cartão de Crédito,Recusado
+3456,3456,Cartão de Crédito,Recusado
+3457,3457,Cartão de Crédito,Aprovado
+3458,3458,PayPal,Recusado
+3459,3459,PIX,Recusado
+3460,3460,PayPal,Aprovado
+3461,3461,PIX,Aprovado
+3462,3462,PayPal,Aprovado
+3463,3463,Cartão de Crédito,Aprovado
+3464,3464,PIX,Aprovado
+3465,3465,Cartão de Crédito,Aprovado
+3466,3466,PayPal,Recusado
+3467,3467,PayPal,Aprovado
+3468,3468,PayPal,Aprovado
+3469,3469,PayPal,Recusado
+3470,3470,PayPal,Aprovado
+3471,3471,Cartão de Crédito,Aprovado
+3472,3472,Cartão de Crédito,Aprovado
+3473,3473,Boleto,Recusado
+3474,3474,PIX,Recusado
+3475,3475,PayPal,Aprovado
+3476,3476,Cartão de Crédito,Recusado
+3477,3477,Cartão de Crédito,Recusado
+3478,3478,Cartão de Crédito,Aprovado
+3479,3479,PIX,Aprovado
+3480,3480,PayPal,Aprovado
+3481,3481,PIX,Recusado
+3482,3482,PIX,Aprovado
+3483,3483,PIX,Aprovado
+3484,3484,PayPal,Aprovado
+3485,3485,Cartão de Crédito,Recusado
+3486,3486,Cartão de Crédito,Recusado
+3487,3487,PIX,Aprovado
+3488,3488,Boleto,Recusado
+3489,3489,Cartão de Crédito,Recusado
+3490,3490,PIX,Recusado
+3491,3491,PIX,Aprovado
+3492,3492,Boleto,Aprovado
+3493,3493,PayPal,Recusado
+3494,3494,PIX,Aprovado
+3495,3495,Cartão de Crédito,Recusado
+3496,3496,Boleto,Recusado
+3497,3497,Boleto,Aprovado
+3498,3498,PayPal,Aprovado
+3499,3499,Boleto,Recusado
+3500,3500,Cartão de Crédito,Aprovado
+3501,3501,Cartão de Crédito,Aprovado
+3502,3502,Boleto,Recusado
+3503,3503,PayPal,Recusado
+3504,3504,PIX,Recusado
+3505,3505,PayPal,Recusado
+3506,3506,Boleto,Recusado
+3507,3507,Boleto,Aprovado
+3508,3508,PayPal,Aprovado
+3509,3509,PIX,Recusado
+3510,3510,PIX,Aprovado
+3511,3511,Cartão de Crédito,Aprovado
+3512,3512,Boleto,Recusado
+3513,3513,PIX,Recusado
+3514,3514,PIX,Aprovado
+3515,3515,PayPal,Aprovado
+3516,3516,PayPal,Aprovado
+3517,3517,PayPal,Aprovado
+3518,3518,Boleto,Recusado
+3519,3519,PayPal,Recusado
+3520,3520,PayPal,Aprovado
+3521,3521,Cartão de Crédito,Recusado
+3522,3522,PIX,Recusado
+3523,3523,PayPal,Aprovado
+3524,3524,Boleto,Recusado
+3525,3525,Cartão de Crédito,Aprovado
+3526,3526,PIX,Aprovado
+3527,3527,Cartão de Crédito,Aprovado
+3528,3528,Cartão de Crédito,Recusado
+3529,3529,PayPal,Recusado
+3530,3530,Boleto,Recusado
+3531,3531,Boleto,Recusado
+3532,3532,Boleto,Aprovado
+3533,3533,Boleto,Recusado
+3534,3534,Boleto,Recusado
+3535,3535,Cartão de Crédito,Aprovado
+3536,3536,Boleto,Aprovado
+3537,3537,PayPal,Aprovado
+3538,3538,Cartão de Crédito,Aprovado
+3539,3539,PIX,Recusado
+3540,3540,PayPal,Aprovado
+3541,3541,PIX,Recusado
+3542,3542,PIX,Recusado
+3543,3543,Boleto,Recusado
+3544,3544,PIX,Recusado
+3545,3545,PIX,Aprovado
+3546,3546,PayPal,Recusado
+3547,3547,Boleto,Aprovado
+3548,3548,PayPal,Recusado
+3549,3549,Boleto,Aprovado
+3550,3550,PIX,Recusado
+3551,3551,PayPal,Aprovado
+3552,3552,Boleto,Aprovado
+3553,3553,PIX,Aprovado
+3554,3554,PIX,Aprovado
+3555,3555,PayPal,Recusado
+3556,3556,PIX,Aprovado
+3557,3557,Cartão de Crédito,Aprovado
+3558,3558,Cartão de Crédito,Aprovado
+3559,3559,Cartão de Crédito,Recusado
+3560,3560,Cartão de Crédito,Aprovado
+3561,3561,PayPal,Aprovado
+3562,3562,Cartão de Crédito,Recusado
+3563,3563,Cartão de Crédito,Recusado
+3564,3564,Boleto,Recusado
+3565,3565,PayPal,Recusado
+3566,3566,PIX,Aprovado
+3567,3567,Cartão de Crédito,Aprovado
+3568,3568,PayPal,Recusado
+3569,3569,PayPal,Aprovado
+3570,3570,Cartão de Crédito,Aprovado
+3571,3571,PIX,Recusado
+3572,3572,PayPal,Recusado
+3573,3573,Boleto,Recusado
+3574,3574,Boleto,Recusado
+3575,3575,PIX,Recusado
+3576,3576,PayPal,Aprovado
+3577,3577,PIX,Aprovado
+3578,3578,PIX,Recusado
+3579,3579,Boleto,Recusado
+3580,3580,Cartão de Crédito,Recusado
+3581,3581,Cartão de Crédito,Recusado
+3582,3582,Boleto,Aprovado
+3583,3583,PIX,Recusado
+3584,3584,PIX,Recusado
+3585,3585,Boleto,Aprovado
+3586,3586,PayPal,Recusado
+3587,3587,Cartão de Crédito,Aprovado
+3588,3588,PIX,Recusado
+3589,3589,PayPal,Recusado
+3590,3590,PayPal,Recusado
+3591,3591,PIX,Recusado
+3592,3592,PIX,Recusado
+3593,3593,Cartão de Crédito,Aprovado
+3594,3594,PIX,Aprovado
+3595,3595,PIX,Aprovado
+3596,3596,PIX,Recusado
+3597,3597,PayPal,Recusado
+3598,3598,PIX,Aprovado
+3599,3599,PIX,Recusado
+3600,3600,Cartão de Crédito,Recusado
+3601,3601,Boleto,Aprovado
+3602,3602,PayPal,Recusado
+3603,3603,PIX,Aprovado
+3604,3604,PIX,Aprovado
+3605,3605,PIX,Recusado
+3606,3606,Boleto,Aprovado
+3607,3607,Cartão de Crédito,Recusado
+3608,3608,Boleto,Aprovado
+3609,3609,Boleto,Aprovado
+3610,3610,Boleto,Recusado
+3611,3611,PayPal,Aprovado
+3612,3612,PayPal,Aprovado
+3613,3613,Cartão de Crédito,Aprovado
+3614,3614,PayPal,Recusado
+3615,3615,PayPal,Recusado
+3616,3616,Boleto,Recusado
+3617,3617,PIX,Aprovado
+3618,3618,Cartão de Crédito,Recusado
+3619,3619,PIX,Aprovado
+3620,3620,PayPal,Aprovado
+3621,3621,PayPal,Aprovado
+3622,3622,PIX,Recusado
+3623,3623,Boleto,Recusado
+3624,3624,Cartão de Crédito,Aprovado
+3625,3625,Boleto,Aprovado
+3626,3626,PIX,Aprovado
+3627,3627,Cartão de Crédito,Recusado
+3628,3628,Boleto,Recusado
+3629,3629,Cartão de Crédito,Aprovado
+3630,3630,PIX,Aprovado
+3631,3631,Boleto,Aprovado
+3632,3632,Cartão de Crédito,Aprovado
+3633,3633,Boleto,Recusado
+3634,3634,PayPal,Aprovado
+3635,3635,PIX,Aprovado
+3636,3636,PIX,Recusado
+3637,3637,PayPal,Aprovado
+3638,3638,Boleto,Aprovado
+3639,3639,PayPal,Recusado
+3640,3640,Boleto,Aprovado
+3641,3641,PayPal,Aprovado
+3642,3642,PIX,Recusado
+3643,3643,Cartão de Crédito,Recusado
+3644,3644,PayPal,Aprovado
+3645,3645,PayPal,Recusado
+3646,3646,PayPal,Aprovado
+3647,3647,PayPal,Aprovado
+3648,3648,PIX,Aprovado
+3649,3649,PIX,Recusado
+3650,3650,PIX,Aprovado
+3651,3651,Boleto,Recusado
+3652,3652,PayPal,Recusado
+3653,3653,PIX,Recusado
+3654,3654,Cartão de Crédito,Aprovado
+3655,3655,PIX,Aprovado
+3656,3656,PIX,Aprovado
+3657,3657,PIX,Recusado
+3658,3658,PayPal,Aprovado
+3659,3659,PIX,Aprovado
+3660,3660,Cartão de Crédito,Aprovado
+3661,3661,PayPal,Recusado
+3662,3662,Boleto,Recusado
+3663,3663,PIX,Aprovado
+3664,3664,PayPal,Aprovado
+3665,3665,PIX,Recusado
+3666,3666,PIX,Recusado
+3667,3667,PayPal,Aprovado
+3668,3668,Cartão de Crédito,Recusado
+3669,3669,PIX,Aprovado
+3670,3670,PayPal,Recusado
+3671,3671,Cartão de Crédito,Aprovado
+3672,3672,Boleto,Aprovado
+3673,3673,PayPal,Aprovado
+3674,3674,Cartão de Crédito,Aprovado
+3675,3675,Cartão de Crédito,Aprovado
+3676,3676,PIX,Aprovado
+3677,3677,PIX,Aprovado
+3678,3678,PIX,Recusado
+3679,3679,Cartão de Crédito,Recusado
+3680,3680,Cartão de Crédito,Aprovado
+3681,3681,Cartão de Crédito,Aprovado
+3682,3682,PayPal,Aprovado
+3683,3683,Boleto,Recusado
+3684,3684,PIX,Recusado
+3685,3685,Boleto,Recusado
+3686,3686,Cartão de Crédito,Recusado
+3687,3687,Boleto,Aprovado
+3688,3688,Boleto,Recusado
+3689,3689,Boleto,Recusado
+3690,3690,Cartão de Crédito,Aprovado
+3691,3691,PIX,Recusado
+3692,3692,PIX,Aprovado
+3693,3693,PIX,Aprovado
+3694,3694,Boleto,Aprovado
+3695,3695,Cartão de Crédito,Aprovado
+3696,3696,PayPal,Recusado
+3697,3697,Cartão de Crédito,Aprovado
+3698,3698,PIX,Recusado
+3699,3699,Boleto,Recusado
+3700,3700,Boleto,Recusado
+3701,3701,PIX,Recusado
+3702,3702,Cartão de Crédito,Recusado
+3703,3703,PIX,Recusado
+3704,3704,PIX,Aprovado
+3705,3705,PayPal,Aprovado
+3706,3706,PayPal,Recusado
+3707,3707,PayPal,Aprovado
+3708,3708,PayPal,Recusado
+3709,3709,PayPal,Recusado
+3710,3710,Boleto,Recusado
+3711,3711,PayPal,Aprovado
+3712,3712,PayPal,Recusado
+3713,3713,PIX,Recusado
+3714,3714,PayPal,Recusado
+3715,3715,PIX,Aprovado
+3716,3716,PayPal,Aprovado
+3717,3717,PIX,Aprovado
+3718,3718,PayPal,Recusado
+3719,3719,PayPal,Aprovado
+3720,3720,Cartão de Crédito,Aprovado
+3721,3721,Boleto,Recusado
+3722,3722,Boleto,Aprovado
+3723,3723,PayPal,Recusado
+3724,3724,Cartão de Crédito,Aprovado
+3725,3725,PayPal,Aprovado
+3726,3726,PayPal,Recusado
+3727,3727,PIX,Aprovado
+3728,3728,Boleto,Aprovado
+3729,3729,Boleto,Aprovado
+3730,3730,Cartão de Crédito,Aprovado
+3731,3731,Boleto,Recusado
+3732,3732,PIX,Aprovado
+3733,3733,Boleto,Aprovado
+3734,3734,Boleto,Recusado
+3735,3735,Cartão de Crédito,Recusado
+3736,3736,PayPal,Aprovado
+3737,3737,PIX,Recusado
+3738,3738,PIX,Aprovado
+3739,3739,PayPal,Aprovado
+3740,3740,Cartão de Crédito,Recusado
+3741,3741,Cartão de Crédito,Aprovado
+3742,3742,Cartão de Crédito,Aprovado
+3743,3743,PayPal,Recusado
+3744,3744,Cartão de Crédito,Aprovado
+3745,3745,PayPal,Recusado
+3746,3746,PayPal,Aprovado
+3747,3747,PIX,Recusado
+3748,3748,Boleto,Recusado
+3749,3749,Boleto,Aprovado
+3750,3750,Boleto,Recusado
+3751,3751,PayPal,Aprovado
+3752,3752,PIX,Recusado
+3753,3753,Boleto,Aprovado
+3754,3754,Cartão de Crédito,Aprovado
+3755,3755,Cartão de Crédito,Aprovado
+3756,3756,PayPal,Aprovado
+3757,3757,Cartão de Crédito,Aprovado
+3758,3758,PayPal,Aprovado
+3759,3759,Cartão de Crédito,Recusado
+3760,3760,PIX,Aprovado
+3761,3761,Boleto,Recusado
+3762,3762,PIX,Aprovado
+3763,3763,Boleto,Aprovado
+3764,3764,PayPal,Recusado
+3765,3765,PIX,Recusado
+3766,3766,PIX,Recusado
+3767,3767,PIX,Recusado
+3768,3768,Cartão de Crédito,Aprovado
+3769,3769,Boleto,Aprovado
+3770,3770,Boleto,Aprovado
+3771,3771,PayPal,Aprovado
+3772,3772,PayPal,Aprovado
+3773,3773,PIX,Recusado
+3774,3774,Boleto,Recusado
+3775,3775,PayPal,Aprovado
+3776,3776,Cartão de Crédito,Aprovado
+3777,3777,PIX,Recusado
+3778,3778,Cartão de Crédito,Recusado
+3779,3779,PayPal,Recusado
+3780,3780,Cartão de Crédito,Aprovado
+3781,3781,PIX,Aprovado
+3782,3782,PIX,Aprovado
+3783,3783,PIX,Aprovado
+3784,3784,PIX,Aprovado
+3785,3785,Cartão de Crédito,Aprovado
+3786,3786,Cartão de Crédito,Recusado
+3787,3787,Cartão de Crédito,Recusado
+3788,3788,Boleto,Aprovado
+3789,3789,PIX,Recusado
+3790,3790,PayPal,Recusado
+3791,3791,PIX,Aprovado
+3792,3792,Cartão de Crédito,Aprovado
+3793,3793,PayPal,Aprovado
+3794,3794,PayPal,Recusado
+3795,3795,Cartão de Crédito,Aprovado
+3796,3796,Boleto,Recusado
+3797,3797,Cartão de Crédito,Aprovado
+3798,3798,Cartão de Crédito,Aprovado
+3799,3799,PIX,Aprovado
+3800,3800,PIX,Aprovado
+3801,3801,PIX,Aprovado
+3802,3802,PayPal,Recusado
+3803,3803,Cartão de Crédito,Recusado
+3804,3804,Cartão de Crédito,Aprovado
+3805,3805,PIX,Recusado
+3806,3806,PayPal,Recusado
+3807,3807,Boleto,Recusado
+3808,3808,Cartão de Crédito,Aprovado
+3809,3809,Cartão de Crédito,Aprovado
+3810,3810,PIX,Aprovado
+3811,3811,Boleto,Recusado
+3812,3812,Cartão de Crédito,Recusado
+3813,3813,Cartão de Crédito,Aprovado
+3814,3814,Cartão de Crédito,Recusado
+3815,3815,PIX,Recusado
+3816,3816,Boleto,Aprovado
+3817,3817,PayPal,Recusado
+3818,3818,PIX,Aprovado
+3819,3819,Boleto,Aprovado
+3820,3820,Boleto,Aprovado
+3821,3821,Boleto,Aprovado
+3822,3822,Cartão de Crédito,Recusado
+3823,3823,Cartão de Crédito,Recusado
+3824,3824,PIX,Recusado
+3825,3825,Cartão de Crédito,Recusado
+3826,3826,PayPal,Aprovado
+3827,3827,PayPal,Aprovado
+3828,3828,PIX,Aprovado
+3829,3829,Boleto,Recusado
+3830,3830,PayPal,Aprovado
+3831,3831,PIX,Recusado
+3832,3832,PIX,Recusado
+3833,3833,Boleto,Recusado
+3834,3834,Boleto,Aprovado
+3835,3835,Cartão de Crédito,Aprovado
+3836,3836,PayPal,Aprovado
+3837,3837,Cartão de Crédito,Recusado
+3838,3838,Cartão de Crédito,Recusado
+3839,3839,PayPal,Recusado
+3840,3840,PayPal,Aprovado
+3841,3841,PIX,Recusado
+3842,3842,Cartão de Crédito,Recusado
+3843,3843,PayPal,Aprovado
+3844,3844,PayPal,Aprovado
+3845,3845,PayPal,Aprovado
+3846,3846,PIX,Recusado
+3847,3847,PayPal,Aprovado
+3848,3848,Cartão de Crédito,Recusado
+3849,3849,PIX,Aprovado
+3850,3850,Cartão de Crédito,Recusado
+3851,3851,PayPal,Aprovado
+3852,3852,Cartão de Crédito,Aprovado
+3853,3853,PIX,Aprovado
+3854,3854,Cartão de Crédito,Recusado
+3855,3855,PIX,Aprovado
+3856,3856,PayPal,Recusado
+3857,3857,Cartão de Crédito,Aprovado
+3858,3858,PayPal,Aprovado
+3859,3859,PIX,Recusado
+3860,3860,Cartão de Crédito,Aprovado
+3861,3861,Boleto,Recusado
+3862,3862,PayPal,Recusado
+3863,3863,Boleto,Aprovado
+3864,3864,PayPal,Aprovado
+3865,3865,Boleto,Recusado
+3866,3866,Cartão de Crédito,Recusado
+3867,3867,PIX,Aprovado
+3868,3868,PayPal,Recusado
+3869,3869,PIX,Recusado
+3870,3870,Cartão de Crédito,Recusado
+3871,3871,Cartão de Crédito,Aprovado
+3872,3872,PayPal,Aprovado
+3873,3873,Cartão de Crédito,Recusado
+3874,3874,Cartão de Crédito,Aprovado
+3875,3875,PayPal,Recusado
+3876,3876,PayPal,Recusado
+3877,3877,PIX,Aprovado
+3878,3878,PayPal,Aprovado
+3879,3879,Boleto,Recusado
+3880,3880,PIX,Aprovado
+3881,3881,Cartão de Crédito,Recusado
+3882,3882,PIX,Recusado
+3883,3883,Boleto,Recusado
+3884,3884,PIX,Aprovado
+3885,3885,PayPal,Recusado
+3886,3886,Boleto,Recusado
+3887,3887,PIX,Recusado
+3888,3888,PayPal,Recusado
+3889,3889,PIX,Aprovado
+3890,3890,Cartão de Crédito,Recusado
+3891,3891,Cartão de Crédito,Recusado
+3892,3892,PayPal,Aprovado
+3893,3893,PIX,Recusado
+3894,3894,PIX,Recusado
+3895,3895,Cartão de Crédito,Aprovado
+3896,3896,PIX,Recusado
+3897,3897,Boleto,Aprovado
+3898,3898,Boleto,Aprovado
+3899,3899,Boleto,Recusado
+3900,3900,PayPal,Aprovado
+3901,3901,Cartão de Crédito,Recusado
+3902,3902,PIX,Aprovado
+3903,3903,PayPal,Recusado
+3904,3904,Boleto,Aprovado
+3905,3905,Cartão de Crédito,Recusado
+3906,3906,PIX,Aprovado
+3907,3907,Boleto,Aprovado
+3908,3908,Cartão de Crédito,Aprovado
+3909,3909,Boleto,Aprovado
+3910,3910,Cartão de Crédito,Recusado
+3911,3911,PIX,Recusado
+3912,3912,PIX,Aprovado
+3913,3913,PIX,Aprovado
+3914,3914,Cartão de Crédito,Recusado
+3915,3915,PayPal,Recusado
+3916,3916,PIX,Aprovado
+3917,3917,PIX,Recusado
+3918,3918,Boleto,Recusado
+3919,3919,Cartão de Crédito,Recusado
+3920,3920,PIX,Aprovado
+3921,3921,Cartão de Crédito,Aprovado
+3922,3922,PIX,Aprovado
+3923,3923,Cartão de Crédito,Aprovado
+3924,3924,Boleto,Recusado
+3925,3925,Boleto,Recusado
+3926,3926,PIX,Recusado
+3927,3927,Cartão de Crédito,Aprovado
+3928,3928,PayPal,Aprovado
+3929,3929,PayPal,Aprovado
+3930,3930,Boleto,Recusado
+3931,3931,Boleto,Aprovado
+3932,3932,PIX,Aprovado
+3933,3933,PIX,Recusado
+3934,3934,Cartão de Crédito,Recusado
+3935,3935,PIX,Aprovado
+3936,3936,PayPal,Aprovado
+3937,3937,Boleto,Recusado
+3938,3938,PIX,Aprovado
+3939,3939,Cartão de Crédito,Aprovado
+3940,3940,Boleto,Aprovado
+3941,3941,Boleto,Aprovado
+3942,3942,Cartão de Crédito,Recusado
+3943,3943,PayPal,Recusado
+3944,3944,Boleto,Recusado
+3945,3945,Boleto,Recusado
+3946,3946,PayPal,Aprovado
+3947,3947,Boleto,Aprovado
+3948,3948,Boleto,Recusado
+3949,3949,PayPal,Aprovado
+3950,3950,Boleto,Recusado
+3951,3951,PayPal,Aprovado
+3952,3952,Cartão de Crédito,Recusado
+3953,3953,Cartão de Crédito,Aprovado
+3954,3954,Cartão de Crédito,Aprovado
+3955,3955,PayPal,Recusado
+3956,3956,PIX,Recusado
+3957,3957,PIX,Aprovado
+3958,3958,PIX,Aprovado
+3959,3959,PIX,Recusado
+3960,3960,PIX,Aprovado
+3961,3961,Boleto,Recusado
+3962,3962,PayPal,Aprovado
+3963,3963,PayPal,Aprovado
+3964,3964,Boleto,Aprovado
+3965,3965,PIX,Recusado
+3966,3966,Boleto,Recusado
+3967,3967,PIX,Recusado
+3968,3968,Boleto,Aprovado
+3969,3969,Cartão de Crédito,Recusado
+3970,3970,Cartão de Crédito,Recusado
+3971,3971,PayPal,Recusado
+3972,3972,PayPal,Recusado
+3973,3973,PayPal,Recusado
+3974,3974,PayPal,Aprovado
+3975,3975,Cartão de Crédito,Recusado
+3976,3976,PIX,Recusado
+3977,3977,PIX,Recusado
+3978,3978,Cartão de Crédito,Aprovado
+3979,3979,Boleto,Aprovado
+3980,3980,Cartão de Crédito,Recusado
+3981,3981,Cartão de Crédito,Aprovado
+3982,3982,Cartão de Crédito,Recusado
+3983,3983,PIX,Recusado
+3984,3984,PIX,Recusado
+3985,3985,Boleto,Aprovado
+3986,3986,Boleto,Aprovado
+3987,3987,Boleto,Recusado
+3988,3988,PayPal,Aprovado
+3989,3989,Boleto,Recusado
+3990,3990,Cartão de Crédito,Aprovado
+3991,3991,Cartão de Crédito,Recusado
+3992,3992,Boleto,Aprovado
+3993,3993,Boleto,Recusado
+3994,3994,Cartão de Crédito,Recusado
+3995,3995,Cartão de Crédito,Recusado
+3996,3996,PIX,Recusado
+3997,3997,Boleto,Aprovado
+3998,3998,PayPal,Recusado
+3999,3999,Boleto,Aprovado
+4000,4000,PIX,Recusado
+4001,4001,Boleto,Aprovado
+4002,4002,Cartão de Crédito,Aprovado
+4003,4003,Cartão de Crédito,Recusado
+4004,4004,Cartão de Crédito,Aprovado
+4005,4005,Cartão de Crédito,Aprovado
+4006,4006,PIX,Recusado
+4007,4007,Boleto,Recusado
+4008,4008,Boleto,Recusado
+4009,4009,Boleto,Aprovado
+4010,4010,Boleto,Recusado
+4011,4011,Boleto,Aprovado
+4012,4012,Cartão de Crédito,Aprovado
+4013,4013,PayPal,Aprovado
+4014,4014,PayPal,Aprovado
+4015,4015,Cartão de Crédito,Recusado
+4016,4016,PayPal,Recusado
+4017,4017,Cartão de Crédito,Aprovado
+4018,4018,Boleto,Recusado
+4019,4019,PayPal,Recusado
+4020,4020,PIX,Recusado
+4021,4021,Cartão de Crédito,Aprovado
+4022,4022,Boleto,Recusado
+4023,4023,PayPal,Recusado
+4024,4024,PIX,Aprovado
+4025,4025,Boleto,Aprovado
+4026,4026,PayPal,Aprovado
+4027,4027,PayPal,Recusado
+4028,4028,Cartão de Crédito,Recusado
+4029,4029,PayPal,Aprovado
+4030,4030,PIX,Aprovado
+4031,4031,PayPal,Aprovado
+4032,4032,Boleto,Aprovado
+4033,4033,PIX,Recusado
+4034,4034,Boleto,Recusado
+4035,4035,PIX,Aprovado
+4036,4036,Boleto,Aprovado
+4037,4037,Cartão de Crédito,Aprovado
+4038,4038,Boleto,Aprovado
+4039,4039,PayPal,Aprovado
+4040,4040,PIX,Aprovado
+4041,4041,PIX,Recusado
+4042,4042,PIX,Recusado
+4043,4043,PayPal,Recusado
+4044,4044,PayPal,Recusado
+4045,4045,PIX,Aprovado
+4046,4046,Cartão de Crédito,Aprovado
+4047,4047,Cartão de Crédito,Aprovado
+4048,4048,Cartão de Crédito,Recusado
+4049,4049,Boleto,Aprovado
+4050,4050,Boleto,Recusado
+4051,4051,PayPal,Recusado
+4052,4052,PayPal,Recusado
+4053,4053,PayPal,Aprovado
+4054,4054,Cartão de Crédito,Recusado
+4055,4055,Cartão de Crédito,Recusado
+4056,4056,PIX,Recusado
+4057,4057,PayPal,Aprovado
+4058,4058,PIX,Aprovado
+4059,4059,Cartão de Crédito,Aprovado
+4060,4060,PIX,Aprovado
+4061,4061,Boleto,Aprovado
+4062,4062,Cartão de Crédito,Aprovado
+4063,4063,PayPal,Aprovado
+4064,4064,PIX,Aprovado
+4065,4065,PIX,Aprovado
+4066,4066,PayPal,Aprovado
+4067,4067,PayPal,Recusado
+4068,4068,PIX,Aprovado
+4069,4069,Boleto,Aprovado
+4070,4070,PayPal,Aprovado
+4071,4071,PayPal,Recusado
+4072,4072,PIX,Aprovado
+4073,4073,Boleto,Recusado
+4074,4074,PIX,Recusado
+4075,4075,PIX,Recusado
+4076,4076,PIX,Recusado
+4077,4077,PayPal,Aprovado
+4078,4078,PIX,Aprovado
+4079,4079,PIX,Aprovado
+4080,4080,Boleto,Aprovado
+4081,4081,Cartão de Crédito,Recusado
+4082,4082,Boleto,Recusado
+4083,4083,Boleto,Recusado
+4084,4084,PIX,Aprovado
+4085,4085,Boleto,Recusado
+4086,4086,Cartão de Crédito,Recusado
+4087,4087,Cartão de Crédito,Recusado
+4088,4088,Cartão de Crédito,Recusado
+4089,4089,Boleto,Recusado
+4090,4090,PayPal,Aprovado
+4091,4091,PayPal,Recusado
+4092,4092,PIX,Aprovado
+4093,4093,PIX,Aprovado
+4094,4094,Boleto,Recusado
+4095,4095,PayPal,Aprovado
+4096,4096,PIX,Recusado
+4097,4097,PIX,Aprovado
+4098,4098,PayPal,Aprovado
+4099,4099,Boleto,Recusado
+4100,4100,Cartão de Crédito,Aprovado
+4101,4101,PIX,Aprovado
+4102,4102,Boleto,Recusado
+4103,4103,Cartão de Crédito,Recusado
+4104,4104,PayPal,Recusado
+4105,4105,PayPal,Recusado
+4106,4106,Cartão de Crédito,Recusado
+4107,4107,Cartão de Crédito,Recusado
+4108,4108,Cartão de Crédito,Recusado
+4109,4109,Boleto,Recusado
+4110,4110,PayPal,Recusado
+4111,4111,Cartão de Crédito,Aprovado
+4112,4112,Cartão de Crédito,Recusado
+4113,4113,PayPal,Aprovado
+4114,4114,Boleto,Aprovado
+4115,4115,Boleto,Recusado
+4116,4116,Cartão de Crédito,Recusado
+4117,4117,PIX,Aprovado
+4118,4118,PayPal,Aprovado
+4119,4119,PIX,Recusado
+4120,4120,Cartão de Crédito,Aprovado
+4121,4121,PayPal,Aprovado
+4122,4122,PayPal,Aprovado
+4123,4123,PIX,Recusado
+4124,4124,PIX,Aprovado
+4125,4125,PIX,Recusado
+4126,4126,PayPal,Recusado
+4127,4127,Cartão de Crédito,Aprovado
+4128,4128,PayPal,Recusado
+4129,4129,PayPal,Recusado
+4130,4130,Cartão de Crédito,Recusado
+4131,4131,PIX,Aprovado
+4132,4132,Cartão de Crédito,Recusado
+4133,4133,Boleto,Aprovado
+4134,4134,PayPal,Aprovado
+4135,4135,Cartão de Crédito,Aprovado
+4136,4136,PIX,Recusado
+4137,4137,Cartão de Crédito,Recusado
+4138,4138,Boleto,Recusado
+4139,4139,Cartão de Crédito,Aprovado
+4140,4140,Boleto,Aprovado
+4141,4141,Boleto,Recusado
+4142,4142,Boleto,Recusado
+4143,4143,Boleto,Recusado
+4144,4144,Cartão de Crédito,Aprovado
+4145,4145,Boleto,Aprovado
+4146,4146,PayPal,Recusado
+4147,4147,PayPal,Aprovado
+4148,4148,Cartão de Crédito,Recusado
+4149,4149,PIX,Aprovado
+4150,4150,Boleto,Recusado
+4151,4151,Cartão de Crédito,Aprovado
+4152,4152,PayPal,Aprovado
+4153,4153,Boleto,Recusado
+4154,4154,Boleto,Aprovado
+4155,4155,PayPal,Aprovado
+4156,4156,PayPal,Recusado
+4157,4157,Boleto,Recusado
+4158,4158,PayPal,Recusado
+4159,4159,Cartão de Crédito,Recusado
+4160,4160,PIX,Recusado
+4161,4161,Cartão de Crédito,Recusado
+4162,4162,PayPal,Aprovado
+4163,4163,PIX,Aprovado
+4164,4164,PIX,Recusado
+4165,4165,Cartão de Crédito,Aprovado
+4166,4166,Boleto,Recusado
+4167,4167,PIX,Recusado
+4168,4168,Cartão de Crédito,Aprovado
+4169,4169,Cartão de Crédito,Aprovado
+4170,4170,Boleto,Aprovado
+4171,4171,Boleto,Aprovado
+4172,4172,PIX,Aprovado
+4173,4173,Boleto,Aprovado
+4174,4174,Cartão de Crédito,Aprovado
+4175,4175,Boleto,Aprovado
+4176,4176,Cartão de Crédito,Aprovado
+4177,4177,Boleto,Recusado
+4178,4178,PayPal,Aprovado
+4179,4179,PIX,Aprovado
+4180,4180,Boleto,Recusado
+4181,4181,Cartão de Crédito,Aprovado
+4182,4182,Boleto,Aprovado
+4183,4183,Cartão de Crédito,Aprovado
+4184,4184,PIX,Recusado
+4185,4185,PIX,Aprovado
+4186,4186,PIX,Aprovado
+4187,4187,Boleto,Aprovado
+4188,4188,PIX,Aprovado
+4189,4189,Cartão de Crédito,Recusado
+4190,4190,Boleto,Recusado
+4191,4191,Cartão de Crédito,Aprovado
+4192,4192,PayPal,Aprovado
+4193,4193,PayPal,Aprovado
+4194,4194,Cartão de Crédito,Aprovado
+4195,4195,Boleto,Aprovado
+4196,4196,Boleto,Recusado
+4197,4197,PayPal,Recusado
+4198,4198,Boleto,Aprovado
+4199,4199,Boleto,Recusado
+4200,4200,PIX,Recusado
+4201,4201,PIX,Aprovado
+4202,4202,PIX,Aprovado
+4203,4203,PayPal,Recusado
+4204,4204,Cartão de Crédito,Recusado
+4205,4205,PayPal,Aprovado
+4206,4206,PIX,Aprovado
+4207,4207,PIX,Recusado
+4208,4208,PIX,Aprovado
+4209,4209,PIX,Recusado
+4210,4210,PIX,Aprovado
+4211,4211,PIX,Aprovado
+4212,4212,PayPal,Aprovado
+4213,4213,Cartão de Crédito,Aprovado
+4214,4214,Boleto,Recusado
+4215,4215,Boleto,Recusado
+4216,4216,Cartão de Crédito,Aprovado
+4217,4217,PIX,Aprovado
+4218,4218,PIX,Aprovado
+4219,4219,Cartão de Crédito,Recusado
+4220,4220,Cartão de Crédito,Recusado
+4221,4221,PayPal,Recusado
+4222,4222,Boleto,Aprovado
+4223,4223,PayPal,Recusado
+4224,4224,Boleto,Recusado
+4225,4225,Cartão de Crédito,Aprovado
+4226,4226,Boleto,Aprovado
+4227,4227,PIX,Recusado
+4228,4228,Boleto,Aprovado
+4229,4229,Cartão de Crédito,Recusado
+4230,4230,Boleto,Recusado
+4231,4231,PayPal,Recusado
+4232,4232,Boleto,Recusado
+4233,4233,Cartão de Crédito,Aprovado
+4234,4234,Cartão de Crédito,Recusado
+4235,4235,PayPal,Recusado
+4236,4236,PayPal,Aprovado
+4237,4237,Boleto,Recusado
+4238,4238,PIX,Aprovado
+4239,4239,Cartão de Crédito,Aprovado
+4240,4240,Boleto,Recusado
+4241,4241,Boleto,Aprovado
+4242,4242,PIX,Aprovado
+4243,4243,Boleto,Recusado
+4244,4244,Cartão de Crédito,Recusado
+4245,4245,Cartão de Crédito,Aprovado
+4246,4246,PIX,Aprovado
+4247,4247,Cartão de Crédito,Aprovado
+4248,4248,Cartão de Crédito,Aprovado
+4249,4249,Cartão de Crédito,Recusado
+4250,4250,Cartão de Crédito,Aprovado
+4251,4251,PayPal,Aprovado
+4252,4252,Boleto,Recusado
+4253,4253,Boleto,Recusado
+4254,4254,Boleto,Recusado
+4255,4255,PayPal,Aprovado
+4256,4256,Cartão de Crédito,Recusado
+4257,4257,PayPal,Aprovado
+4258,4258,PayPal,Aprovado
+4259,4259,Cartão de Crédito,Recusado
+4260,4260,PIX,Aprovado
+4261,4261,Boleto,Aprovado
+4262,4262,Cartão de Crédito,Aprovado
+4263,4263,Cartão de Crédito,Aprovado
+4264,4264,Cartão de Crédito,Aprovado
+4265,4265,PIX,Recusado
+4266,4266,Boleto,Aprovado
+4267,4267,Boleto,Recusado
+4268,4268,Cartão de Crédito,Recusado
+4269,4269,Boleto,Aprovado
+4270,4270,PIX,Aprovado
+4271,4271,PIX,Aprovado
+4272,4272,PIX,Recusado
+4273,4273,Boleto,Recusado
+4274,4274,PIX,Recusado
+4275,4275,PayPal,Recusado
+4276,4276,Boleto,Recusado
+4277,4277,PIX,Recusado
+4278,4278,Cartão de Crédito,Aprovado
+4279,4279,PayPal,Recusado
+4280,4280,Cartão de Crédito,Aprovado
+4281,4281,PayPal,Aprovado
+4282,4282,PayPal,Recusado
+4283,4283,Boleto,Aprovado
+4284,4284,Cartão de Crédito,Aprovado
+4285,4285,Cartão de Crédito,Aprovado
+4286,4286,Cartão de Crédito,Recusado
+4287,4287,PIX,Recusado
+4288,4288,PayPal,Recusado
+4289,4289,Cartão de Crédito,Aprovado
+4290,4290,PayPal,Aprovado
+4291,4291,PIX,Aprovado
+4292,4292,Cartão de Crédito,Recusado
+4293,4293,Cartão de Crédito,Aprovado
+4294,4294,Cartão de Crédito,Aprovado
+4295,4295,Cartão de Crédito,Aprovado
+4296,4296,PIX,Recusado
+4297,4297,PIX,Recusado
+4298,4298,Boleto,Aprovado
+4299,4299,PIX,Aprovado
+4300,4300,Boleto,Aprovado
+4301,4301,PIX,Recusado
+4302,4302,Boleto,Aprovado
+4303,4303,Boleto,Recusado
+4304,4304,Boleto,Recusado
+4305,4305,PayPal,Recusado
+4306,4306,Boleto,Recusado
+4307,4307,Boleto,Recusado
+4308,4308,PIX,Aprovado
+4309,4309,Boleto,Recusado
+4310,4310,PIX,Aprovado
+4311,4311,Boleto,Recusado
+4312,4312,PIX,Recusado
+4313,4313,PayPal,Aprovado
+4314,4314,PIX,Recusado
+4315,4315,PayPal,Aprovado
+4316,4316,PIX,Recusado
+4317,4317,Cartão de Crédito,Aprovado
+4318,4318,Boleto,Recusado
+4319,4319,PayPal,Recusado
+4320,4320,PayPal,Aprovado
+4321,4321,Boleto,Aprovado
+4322,4322,PIX,Aprovado
+4323,4323,Boleto,Aprovado
+4324,4324,PayPal,Recusado
+4325,4325,Boleto,Recusado
+4326,4326,PIX,Recusado
+4327,4327,Boleto,Aprovado
+4328,4328,PIX,Recusado
+4329,4329,PIX,Aprovado
+4330,4330,PayPal,Recusado
+4331,4331,PIX,Recusado
+4332,4332,PIX,Aprovado
+4333,4333,PayPal,Recusado
+4334,4334,Boleto,Recusado
+4335,4335,PIX,Recusado
+4336,4336,PIX,Aprovado
+4337,4337,Cartão de Crédito,Recusado
+4338,4338,Boleto,Aprovado
+4339,4339,Cartão de Crédito,Aprovado
+4340,4340,PayPal,Aprovado
+4341,4341,Cartão de Crédito,Aprovado
+4342,4342,Cartão de Crédito,Recusado
+4343,4343,PIX,Aprovado
+4344,4344,PayPal,Aprovado
+4345,4345,Cartão de Crédito,Recusado
+4346,4346,PayPal,Aprovado
+4347,4347,PayPal,Recusado
+4348,4348,PayPal,Recusado
+4349,4349,PIX,Aprovado
+4350,4350,PIX,Aprovado
+4351,4351,PIX,Aprovado
+4352,4352,PayPal,Aprovado
+4353,4353,PayPal,Recusado
+4354,4354,Cartão de Crédito,Aprovado
+4355,4355,Boleto,Aprovado
+4356,4356,PayPal,Aprovado
+4357,4357,PIX,Aprovado
+4358,4358,Cartão de Crédito,Aprovado
+4359,4359,Cartão de Crédito,Recusado
+4360,4360,PayPal,Recusado
+4361,4361,PIX,Aprovado
+4362,4362,PayPal,Recusado
+4363,4363,Cartão de Crédito,Recusado
+4364,4364,Boleto,Recusado
+4365,4365,Cartão de Crédito,Aprovado
+4366,4366,PayPal,Aprovado
+4367,4367,Boleto,Recusado
+4368,4368,Cartão de Crédito,Recusado
+4369,4369,Cartão de Crédito,Aprovado
+4370,4370,PayPal,Aprovado
+4371,4371,Boleto,Aprovado
+4372,4372,Cartão de Crédito,Recusado
+4373,4373,PayPal,Recusado
+4374,4374,PayPal,Aprovado
+4375,4375,PayPal,Aprovado
+4376,4376,PIX,Aprovado
+4377,4377,Cartão de Crédito,Aprovado
+4378,4378,PayPal,Recusado
+4379,4379,Cartão de Crédito,Recusado
+4380,4380,Boleto,Recusado
+4381,4381,Cartão de Crédito,Recusado
+4382,4382,PayPal,Recusado
+4383,4383,PIX,Aprovado
+4384,4384,PayPal,Aprovado
+4385,4385,Boleto,Recusado
+4386,4386,PayPal,Recusado
+4387,4387,PayPal,Recusado
+4388,4388,PIX,Aprovado
+4389,4389,PIX,Recusado
+4390,4390,PIX,Aprovado
+4391,4391,PayPal,Aprovado
+4392,4392,Boleto,Aprovado
+4393,4393,Boleto,Aprovado
+4394,4394,Cartão de Crédito,Recusado
+4395,4395,Cartão de Crédito,Recusado
+4396,4396,Cartão de Crédito,Recusado
+4397,4397,Cartão de Crédito,Aprovado
+4398,4398,PIX,Recusado
+4399,4399,Boleto,Recusado
+4400,4400,Boleto,Recusado
+4401,4401,PIX,Aprovado
+4402,4402,PayPal,Aprovado
+4403,4403,Cartão de Crédito,Recusado
+4404,4404,Cartão de Crédito,Aprovado
+4405,4405,PIX,Aprovado
+4406,4406,PayPal,Recusado
+4407,4407,PayPal,Recusado
+4408,4408,Boleto,Aprovado
+4409,4409,PayPal,Aprovado
+4410,4410,PayPal,Recusado
+4411,4411,PayPal,Recusado
+4412,4412,PIX,Recusado
+4413,4413,PayPal,Recusado
+4414,4414,Boleto,Recusado
+4415,4415,PayPal,Aprovado
+4416,4416,PayPal,Recusado
+4417,4417,Cartão de Crédito,Recusado
+4418,4418,Cartão de Crédito,Aprovado
+4419,4419,PIX,Aprovado
+4420,4420,Boleto,Recusado
+4421,4421,Boleto,Aprovado
+4422,4422,Boleto,Aprovado
+4423,4423,PIX,Recusado
+4424,4424,PayPal,Aprovado
+4425,4425,PIX,Aprovado
+4426,4426,PIX,Aprovado
+4427,4427,Cartão de Crédito,Recusado
+4428,4428,PIX,Recusado
+4429,4429,Boleto,Recusado
+4430,4430,Cartão de Crédito,Aprovado
+4431,4431,Cartão de Crédito,Recusado
+4432,4432,Cartão de Crédito,Recusado
+4433,4433,Cartão de Crédito,Recusado
+4434,4434,Cartão de Crédito,Aprovado
+4435,4435,Cartão de Crédito,Recusado
+4436,4436,PIX,Recusado
+4437,4437,PIX,Recusado
+4438,4438,PayPal,Aprovado
+4439,4439,Boleto,Aprovado
+4440,4440,Cartão de Crédito,Aprovado
+4441,4441,Boleto,Recusado
+4442,4442,Boleto,Aprovado
+4443,4443,Boleto,Recusado
+4444,4444,PayPal,Aprovado
+4445,4445,Boleto,Recusado
+4446,4446,Cartão de Crédito,Recusado
+4447,4447,Boleto,Aprovado
+4448,4448,Cartão de Crédito,Aprovado
+4449,4449,PIX,Aprovado
+4450,4450,Cartão de Crédito,Recusado
+4451,4451,PayPal,Aprovado
+4452,4452,Boleto,Recusado
+4453,4453,Cartão de Crédito,Aprovado
+4454,4454,PIX,Recusado
+4455,4455,Cartão de Crédito,Aprovado
+4456,4456,Boleto,Aprovado
+4457,4457,PIX,Aprovado
+4458,4458,PIX,Aprovado
+4459,4459,Cartão de Crédito,Aprovado
+4460,4460,Boleto,Recusado
+4461,4461,Boleto,Aprovado
+4462,4462,Boleto,Recusado
+4463,4463,PIX,Aprovado
+4464,4464,Cartão de Crédito,Aprovado
+4465,4465,PayPal,Recusado
+4466,4466,PayPal,Aprovado
+4467,4467,Cartão de Crédito,Aprovado
+4468,4468,Boleto,Recusado
+4469,4469,Cartão de Crédito,Recusado
+4470,4470,PIX,Recusado
+4471,4471,Cartão de Crédito,Recusado
+4472,4472,PIX,Recusado
+4473,4473,PIX,Aprovado
+4474,4474,PayPal,Recusado
+4475,4475,Cartão de Crédito,Recusado
+4476,4476,PayPal,Aprovado
+4477,4477,PayPal,Aprovado
+4478,4478,PIX,Aprovado
+4479,4479,PayPal,Aprovado
+4480,4480,Cartão de Crédito,Aprovado
+4481,4481,PIX,Aprovado
+4482,4482,Cartão de Crédito,Recusado
+4483,4483,PayPal,Recusado
+4484,4484,PIX,Aprovado
+4485,4485,Boleto,Recusado
+4486,4486,PIX,Aprovado
+4487,4487,Cartão de Crédito,Recusado
+4488,4488,Boleto,Aprovado
+4489,4489,Cartão de Crédito,Aprovado
+4490,4490,PIX,Aprovado
+4491,4491,PIX,Recusado
+4492,4492,PayPal,Aprovado
+4493,4493,Cartão de Crédito,Aprovado
+4494,4494,PIX,Aprovado
+4495,4495,PayPal,Recusado
+4496,4496,PIX,Recusado
+4497,4497,PIX,Recusado
+4498,4498,Boleto,Recusado
+4499,4499,Boleto,Aprovado
+4500,4500,Cartão de Crédito,Recusado
+4501,4501,Boleto,Aprovado
+4502,4502,PIX,Aprovado
+4503,4503,PIX,Recusado
+4504,4504,Cartão de Crédito,Aprovado
+4505,4505,Cartão de Crédito,Aprovado
+4506,4506,Boleto,Aprovado
+4507,4507,PIX,Recusado
+4508,4508,Cartão de Crédito,Recusado
+4509,4509,PayPal,Recusado
+4510,4510,PIX,Recusado
+4511,4511,PayPal,Aprovado
+4512,4512,Boleto,Aprovado
+4513,4513,Boleto,Recusado
+4514,4514,PIX,Aprovado
+4515,4515,Boleto,Aprovado
+4516,4516,Boleto,Aprovado
+4517,4517,Cartão de Crédito,Recusado
+4518,4518,Cartão de Crédito,Aprovado
+4519,4519,Boleto,Recusado
+4520,4520,PayPal,Aprovado
+4521,4521,PayPal,Recusado
+4522,4522,PayPal,Recusado
+4523,4523,Boleto,Recusado
+4524,4524,PIX,Aprovado
+4525,4525,Cartão de Crédito,Recusado
+4526,4526,Cartão de Crédito,Aprovado
+4527,4527,Boleto,Recusado
+4528,4528,PIX,Aprovado
+4529,4529,Boleto,Recusado
+4530,4530,Boleto,Aprovado
+4531,4531,PayPal,Recusado
+4532,4532,Boleto,Recusado
+4533,4533,Cartão de Crédito,Aprovado
+4534,4534,Boleto,Recusado
+4535,4535,PayPal,Aprovado
+4536,4536,Cartão de Crédito,Recusado
+4537,4537,PIX,Aprovado
+4538,4538,Boleto,Recusado
+4539,4539,PIX,Aprovado
+4540,4540,Cartão de Crédito,Aprovado
+4541,4541,Cartão de Crédito,Aprovado
+4542,4542,PIX,Aprovado
+4543,4543,PayPal,Recusado
+4544,4544,Cartão de Crédito,Aprovado
+4545,4545,Boleto,Recusado
+4546,4546,PIX,Aprovado
+4547,4547,Cartão de Crédito,Aprovado
+4548,4548,Boleto,Aprovado
+4549,4549,PIX,Aprovado
+4550,4550,PayPal,Aprovado
+4551,4551,PayPal,Recusado
+4552,4552,Boleto,Recusado
+4553,4553,PayPal,Aprovado
+4554,4554,PIX,Aprovado
+4555,4555,Boleto,Aprovado
+4556,4556,Cartão de Crédito,Aprovado
+4557,4557,Boleto,Aprovado
+4558,4558,PIX,Recusado
+4559,4559,PIX,Recusado
+4560,4560,PIX,Aprovado
+4561,4561,PayPal,Aprovado
+4562,4562,PayPal,Recusado
+4563,4563,Boleto,Aprovado
+4564,4564,Boleto,Aprovado
+4565,4565,Boleto,Aprovado
+4566,4566,Cartão de Crédito,Recusado
+4567,4567,PayPal,Recusado
+4568,4568,PIX,Aprovado
+4569,4569,Cartão de Crédito,Aprovado
+4570,4570,PIX,Aprovado
+4571,4571,PayPal,Recusado
+4572,4572,PayPal,Aprovado
+4573,4573,Boleto,Aprovado
+4574,4574,PayPal,Aprovado
+4575,4575,PayPal,Recusado
+4576,4576,Boleto,Aprovado
+4577,4577,Cartão de Crédito,Aprovado
+4578,4578,Boleto,Recusado
+4579,4579,Boleto,Recusado
+4580,4580,PayPal,Aprovado
+4581,4581,PayPal,Aprovado
+4582,4582,Cartão de Crédito,Recusado
+4583,4583,PIX,Aprovado
+4584,4584,Cartão de Crédito,Aprovado
+4585,4585,PayPal,Recusado
+4586,4586,Boleto,Recusado
+4587,4587,PayPal,Recusado
+4588,4588,PayPal,Aprovado
+4589,4589,Cartão de Crédito,Aprovado
+4590,4590,PIX,Recusado
+4591,4591,Cartão de Crédito,Recusado
+4592,4592,Boleto,Recusado
+4593,4593,Boleto,Aprovado
+4594,4594,PIX,Aprovado
+4595,4595,Boleto,Recusado
+4596,4596,PayPal,Aprovado
+4597,4597,Boleto,Recusado
+4598,4598,PIX,Aprovado
+4599,4599,Cartão de Crédito,Aprovado
+4600,4600,PayPal,Aprovado
+4601,4601,PIX,Aprovado
+4602,4602,PayPal,Aprovado
+4603,4603,PIX,Recusado
+4604,4604,PIX,Recusado
+4605,4605,PayPal,Aprovado
+4606,4606,PIX,Aprovado
+4607,4607,Boleto,Aprovado
+4608,4608,PIX,Aprovado
+4609,4609,PIX,Aprovado
+4610,4610,PIX,Aprovado
+4611,4611,PayPal,Recusado
+4612,4612,Cartão de Crédito,Recusado
+4613,4613,PIX,Aprovado
+4614,4614,Boleto,Recusado
+4615,4615,Boleto,Aprovado
+4616,4616,PayPal,Recusado
+4617,4617,PayPal,Aprovado
+4618,4618,PayPal,Aprovado
+4619,4619,PIX,Aprovado
+4620,4620,Boleto,Aprovado
+4621,4621,Cartão de Crédito,Aprovado
+4622,4622,PayPal,Recusado
+4623,4623,Boleto,Aprovado
+4624,4624,Boleto,Recusado
+4625,4625,PIX,Recusado
+4626,4626,Cartão de Crédito,Recusado
+4627,4627,PIX,Aprovado
+4628,4628,Boleto,Aprovado
+4629,4629,PIX,Aprovado
+4630,4630,Cartão de Crédito,Aprovado
+4631,4631,Boleto,Recusado
+4632,4632,PayPal,Aprovado
+4633,4633,PIX,Aprovado
+4634,4634,Cartão de Crédito,Recusado
+4635,4635,PIX,Aprovado
+4636,4636,Cartão de Crédito,Recusado
+4637,4637,PayPal,Recusado
+4638,4638,PayPal,Aprovado
+4639,4639,Boleto,Aprovado
+4640,4640,Boleto,Recusado
+4641,4641,PIX,Aprovado
+4642,4642,PIX,Aprovado
+4643,4643,Cartão de Crédito,Aprovado
+4644,4644,Boleto,Aprovado
+4645,4645,Cartão de Crédito,Aprovado
+4646,4646,Cartão de Crédito,Recusado
+4647,4647,Cartão de Crédito,Recusado
+4648,4648,PIX,Aprovado
+4649,4649,Boleto,Recusado
+4650,4650,PIX,Recusado
+4651,4651,Boleto,Recusado
+4652,4652,Boleto,Aprovado
+4653,4653,PayPal,Aprovado
+4654,4654,Boleto,Recusado
+4655,4655,Boleto,Aprovado
+4656,4656,Cartão de Crédito,Aprovado
+4657,4657,PayPal,Recusado
+4658,4658,PIX,Aprovado
+4659,4659,Cartão de Crédito,Recusado
+4660,4660,PIX,Recusado
+4661,4661,Boleto,Recusado
+4662,4662,PIX,Aprovado
+4663,4663,PayPal,Aprovado
+4664,4664,PayPal,Aprovado
+4665,4665,Cartão de Crédito,Aprovado
+4666,4666,PIX,Aprovado
+4667,4667,Cartão de Crédito,Aprovado
+4668,4668,Cartão de Crédito,Recusado
+4669,4669,Cartão de Crédito,Aprovado
+4670,4670,Boleto,Aprovado
+4671,4671,PIX,Recusado
+4672,4672,Boleto,Aprovado
+4673,4673,PIX,Recusado
+4674,4674,PIX,Aprovado
+4675,4675,Boleto,Aprovado
+4676,4676,Cartão de Crédito,Aprovado
+4677,4677,PIX,Recusado
+4678,4678,PIX,Aprovado
+4679,4679,Cartão de Crédito,Recusado
+4680,4680,PayPal,Recusado
+4681,4681,Boleto,Aprovado
+4682,4682,PayPal,Aprovado
+4683,4683,PIX,Aprovado
+4684,4684,Boleto,Aprovado
+4685,4685,Boleto,Aprovado
+4686,4686,PIX,Aprovado
+4687,4687,PIX,Aprovado
+4688,4688,Boleto,Recusado
+4689,4689,PayPal,Aprovado
+4690,4690,Boleto,Recusado
+4691,4691,Cartão de Crédito,Recusado
+4692,4692,PayPal,Recusado
+4693,4693,Cartão de Crédito,Aprovado
+4694,4694,Cartão de Crédito,Recusado
+4695,4695,Boleto,Aprovado
+4696,4696,PIX,Recusado
+4697,4697,PayPal,Aprovado
+4698,4698,PIX,Aprovado
+4699,4699,Cartão de Crédito,Aprovado
+4700,4700,PayPal,Aprovado
+4701,4701,PayPal,Aprovado
+4702,4702,Boleto,Recusado
+4703,4703,Boleto,Aprovado
+4704,4704,Cartão de Crédito,Aprovado
+4705,4705,Boleto,Recusado
+4706,4706,Cartão de Crédito,Recusado
+4707,4707,PIX,Recusado
+4708,4708,PayPal,Recusado
+4709,4709,PIX,Aprovado
+4710,4710,Cartão de Crédito,Aprovado
+4711,4711,Cartão de Crédito,Recusado
+4712,4712,PIX,Recusado
+4713,4713,PIX,Aprovado
+4714,4714,PayPal,Aprovado
+4715,4715,PayPal,Aprovado
+4716,4716,PayPal,Aprovado
+4717,4717,Boleto,Aprovado
+4718,4718,PayPal,Recusado
+4719,4719,Boleto,Aprovado
+4720,4720,PayPal,Aprovado
+4721,4721,Boleto,Aprovado
+4722,4722,Boleto,Recusado
+4723,4723,Cartão de Crédito,Aprovado
+4724,4724,Boleto,Recusado
+4725,4725,Cartão de Crédito,Recusado
+4726,4726,Cartão de Crédito,Recusado
+4727,4727,PayPal,Aprovado
+4728,4728,Boleto,Aprovado
+4729,4729,PayPal,Aprovado
+4730,4730,PayPal,Aprovado
+4731,4731,PIX,Aprovado
+4732,4732,PayPal,Aprovado
+4733,4733,PIX,Recusado
+4734,4734,PIX,Recusado
+4735,4735,PIX,Recusado
+4736,4736,PayPal,Recusado
+4737,4737,PIX,Recusado
+4738,4738,Boleto,Recusado
+4739,4739,Boleto,Aprovado
+4740,4740,Cartão de Crédito,Aprovado
+4741,4741,PayPal,Aprovado
+4742,4742,Boleto,Recusado
+4743,4743,PIX,Aprovado
+4744,4744,Cartão de Crédito,Aprovado
+4745,4745,Cartão de Crédito,Recusado
+4746,4746,PIX,Aprovado
+4747,4747,Cartão de Crédito,Recusado
+4748,4748,Boleto,Aprovado
+4749,4749,PayPal,Recusado
+4750,4750,PayPal,Recusado
+4751,4751,PIX,Aprovado
+4752,4752,Cartão de Crédito,Aprovado
+4753,4753,PIX,Recusado
+4754,4754,PIX,Recusado
+4755,4755,PIX,Recusado
+4756,4756,Boleto,Recusado
+4757,4757,Cartão de Crédito,Recusado
+4758,4758,Boleto,Aprovado
+4759,4759,PayPal,Aprovado
+4760,4760,PayPal,Aprovado
+4761,4761,PIX,Aprovado
+4762,4762,PayPal,Recusado
+4763,4763,PayPal,Recusado
+4764,4764,Cartão de Crédito,Recusado
+4765,4765,Cartão de Crédito,Aprovado
+4766,4766,Cartão de Crédito,Recusado
+4767,4767,PayPal,Aprovado
+4768,4768,Boleto,Aprovado
+4769,4769,Boleto,Recusado
+4770,4770,PayPal,Recusado
+4771,4771,PIX,Recusado
+4772,4772,PayPal,Aprovado
+4773,4773,PIX,Aprovado
+4774,4774,Boleto,Aprovado
+4775,4775,PIX,Recusado
+4776,4776,PIX,Recusado
+4777,4777,Cartão de Crédito,Recusado
+4778,4778,PIX,Recusado
+4779,4779,PayPal,Aprovado
+4780,4780,Cartão de Crédito,Recusado
+4781,4781,Cartão de Crédito,Recusado
+4782,4782,PIX,Aprovado
+4783,4783,PIX,Recusado
+4784,4784,Boleto,Aprovado
+4785,4785,Cartão de Crédito,Recusado
+4786,4786,PIX,Aprovado
+4787,4787,Cartão de Crédito,Aprovado
+4788,4788,Boleto,Recusado
+4789,4789,PIX,Aprovado
+4790,4790,Cartão de Crédito,Recusado
+4791,4791,Boleto,Recusado
+4792,4792,Cartão de Crédito,Aprovado
+4793,4793,Boleto,Recusado
+4794,4794,PIX,Recusado
+4795,4795,PIX,Recusado
+4796,4796,Cartão de Crédito,Recusado
+4797,4797,Boleto,Recusado
+4798,4798,PIX,Recusado
+4799,4799,PIX,Aprovado
+4800,4800,PIX,Recusado
+4801,4801,Cartão de Crédito,Aprovado
+4802,4802,PayPal,Recusado
+4803,4803,Cartão de Crédito,Recusado
+4804,4804,PIX,Aprovado
+4805,4805,PIX,Recusado
+4806,4806,PIX,Recusado
+4807,4807,PayPal,Recusado
+4808,4808,PIX,Aprovado
+4809,4809,Cartão de Crédito,Recusado
+4810,4810,PayPal,Recusado
+4811,4811,Boleto,Recusado
+4812,4812,Cartão de Crédito,Aprovado
+4813,4813,Cartão de Crédito,Aprovado
+4814,4814,Boleto,Aprovado
+4815,4815,PayPal,Aprovado
+4816,4816,PIX,Aprovado
+4817,4817,PayPal,Aprovado
+4818,4818,Cartão de Crédito,Aprovado
+4819,4819,Boleto,Recusado
+4820,4820,PIX,Recusado
+4821,4821,PIX,Aprovado
+4822,4822,Boleto,Aprovado
+4823,4823,PayPal,Aprovado
+4824,4824,PayPal,Recusado
+4825,4825,Boleto,Aprovado
+4826,4826,Boleto,Recusado
+4827,4827,PIX,Recusado
+4828,4828,PIX,Recusado
+4829,4829,Cartão de Crédito,Aprovado
+4830,4830,PayPal,Aprovado
+4831,4831,PIX,Recusado
+4832,4832,PayPal,Recusado
+4833,4833,PIX,Recusado
+4834,4834,Boleto,Recusado
+4835,4835,PIX,Recusado
+4836,4836,PIX,Recusado
+4837,4837,PayPal,Aprovado
+4838,4838,PIX,Aprovado
+4839,4839,PayPal,Recusado
+4840,4840,PayPal,Recusado
+4841,4841,PIX,Recusado
+4842,4842,PayPal,Recusado
+4843,4843,PIX,Aprovado
+4844,4844,PIX,Aprovado
+4845,4845,PIX,Recusado
+4846,4846,PIX,Aprovado
+4847,4847,PayPal,Aprovado
+4848,4848,PIX,Recusado
+4849,4849,Cartão de Crédito,Recusado
+4850,4850,PIX,Recusado
+4851,4851,Cartão de Crédito,Aprovado
+4852,4852,PIX,Aprovado
+4853,4853,Boleto,Aprovado
+4854,4854,PayPal,Recusado
+4855,4855,PIX,Recusado
+4856,4856,PIX,Aprovado
+4857,4857,PayPal,Recusado
+4858,4858,Boleto,Recusado
+4859,4859,Cartão de Crédito,Recusado
+4860,4860,PIX,Recusado
+4861,4861,PIX,Aprovado
+4862,4862,Boleto,Recusado
+4863,4863,PayPal,Aprovado
+4864,4864,PayPal,Aprovado
+4865,4865,Boleto,Aprovado
+4866,4866,Cartão de Crédito,Aprovado
+4867,4867,Boleto,Recusado
+4868,4868,Cartão de Crédito,Aprovado
+4869,4869,Boleto,Recusado
+4870,4870,Cartão de Crédito,Recusado
+4871,4871,Cartão de Crédito,Aprovado
+4872,4872,PIX,Recusado
+4873,4873,Boleto,Recusado
+4874,4874,PIX,Aprovado
+4875,4875,PayPal,Aprovado
+4876,4876,Boleto,Aprovado
+4877,4877,PIX,Aprovado
+4878,4878,PayPal,Aprovado
+4879,4879,Cartão de Crédito,Aprovado
+4880,4880,PIX,Aprovado
+4881,4881,Boleto,Aprovado
+4882,4882,Cartão de Crédito,Aprovado
+4883,4883,Boleto,Aprovado
+4884,4884,PayPal,Recusado
+4885,4885,Boleto,Recusado
+4886,4886,Cartão de Crédito,Aprovado
+4887,4887,PayPal,Recusado
+4888,4888,PIX,Aprovado
+4889,4889,PIX,Aprovado
+4890,4890,PIX,Aprovado
+4891,4891,Boleto,Recusado
+4892,4892,Boleto,Recusado
+4893,4893,PIX,Recusado
+4894,4894,PIX,Aprovado
+4895,4895,PayPal,Aprovado
+4896,4896,PIX,Aprovado
+4897,4897,Cartão de Crédito,Recusado
+4898,4898,PayPal,Aprovado
+4899,4899,PIX,Recusado
+4900,4900,Boleto,Recusado
+4901,4901,Cartão de Crédito,Recusado
+4902,4902,PIX,Aprovado
+4903,4903,PayPal,Aprovado
+4904,4904,Cartão de Crédito,Aprovado
+4905,4905,PayPal,Aprovado
+4906,4906,PayPal,Aprovado
+4907,4907,PayPal,Recusado
+4908,4908,Boleto,Recusado
+4909,4909,PIX,Aprovado
+4910,4910,Boleto,Recusado
+4911,4911,Boleto,Recusado
+4912,4912,Boleto,Aprovado
+4913,4913,PIX,Aprovado
+4914,4914,PIX,Recusado
+4915,4915,PayPal,Recusado
+4916,4916,Boleto,Aprovado
+4917,4917,PayPal,Aprovado
+4918,4918,PIX,Aprovado
+4919,4919,Cartão de Crédito,Aprovado
+4920,4920,PayPal,Recusado
+4921,4921,Boleto,Recusado
+4922,4922,PayPal,Aprovado
+4923,4923,PayPal,Recusado
+4924,4924,Cartão de Crédito,Aprovado
+4925,4925,PIX,Recusado
+4926,4926,PayPal,Aprovado
+4927,4927,Boleto,Aprovado
+4928,4928,PIX,Recusado
+4929,4929,PayPal,Recusado
+4930,4930,PIX,Aprovado
+4931,4931,Cartão de Crédito,Aprovado
+4932,4932,Boleto,Recusado
+4933,4933,PIX,Recusado
+4934,4934,Boleto,Recusado
+4935,4935,Boleto,Aprovado
+4936,4936,PIX,Aprovado
+4937,4937,Cartão de Crédito,Recusado
+4938,4938,Boleto,Recusado
+4939,4939,PIX,Recusado
+4940,4940,PayPal,Recusado
+4941,4941,PayPal,Aprovado
+4942,4942,Boleto,Recusado
+4943,4943,Boleto,Recusado
+4944,4944,Cartão de Crédito,Recusado
+4945,4945,PIX,Recusado
+4946,4946,PIX,Aprovado
+4947,4947,PayPal,Recusado
+4948,4948,Cartão de Crédito,Aprovado
+4949,4949,PIX,Recusado
+4950,4950,Boleto,Recusado
+4951,4951,PayPal,Recusado
+4952,4952,Cartão de Crédito,Aprovado
+4953,4953,PayPal,Recusado
+4954,4954,PayPal,Recusado
+4955,4955,Boleto,Recusado
+4956,4956,Boleto,Aprovado
+4957,4957,Boleto,Aprovado
+4958,4958,PayPal,Recusado
+4959,4959,Boleto,Recusado
+4960,4960,PIX,Aprovado
+4961,4961,Boleto,Aprovado
+4962,4962,Boleto,Aprovado
+4963,4963,PIX,Recusado
+4964,4964,Boleto,Recusado
+4965,4965,Cartão de Crédito,Recusado
+4966,4966,Cartão de Crédito,Recusado
+4967,4967,Cartão de Crédito,Recusado
+4968,4968,PayPal,Recusado
+4969,4969,Cartão de Crédito,Recusado
+4970,4970,Cartão de Crédito,Recusado
+4971,4971,PIX,Recusado
+4972,4972,Boleto,Recusado
+4973,4973,PIX,Aprovado
+4974,4974,Cartão de Crédito,Aprovado
+4975,4975,Boleto,Aprovado
+4976,4976,Boleto,Aprovado
+4977,4977,Boleto,Aprovado
+4978,4978,PayPal,Recusado
+4979,4979,PIX,Aprovado
+4980,4980,Boleto,Aprovado
+4981,4981,PayPal,Recusado
+4982,4982,PIX,Recusado
+4983,4983,Boleto,Recusado
+4984,4984,Cartão de Crédito,Aprovado
+4985,4985,PIX,Recusado
+4986,4986,Cartão de Crédito,Recusado
+4987,4987,PayPal,Recusado
+4988,4988,Cartão de Crédito,Aprovado
+4989,4989,PIX,Aprovado
+4990,4990,Boleto,Aprovado
+4991,4991,PIX,Recusado
+4992,4992,PayPal,Recusado
+4993,4993,PayPal,Recusado
+4994,4994,Boleto,Recusado
+4995,4995,PIX,Aprovado
+4996,4996,Boleto,Aprovado
+4997,4997,PIX,Recusado
+4998,4998,Cartão de Crédito,Aprovado
+4999,4999,PIX,Recusado
+5000,5000,Cartão de Crédito,Aprovado
